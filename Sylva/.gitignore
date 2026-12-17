@@ -1,0 +1,7 @@
+__pycache__/
+/build/
+/out/
+/preview/
+/gallery/
+/.pytest_cache/
+*.zip

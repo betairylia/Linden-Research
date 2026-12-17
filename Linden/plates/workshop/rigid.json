@@ -1,0 +1,101 @@
+{
+  "Counter": {
+    "total": 1536,
+    "peak": 0,
+    "split": 0,
+    "islands": 0,
+    "replaced": 0,
+    "new": 0,
+    "remaining": 0
+  },
+  "Anvil": {
+    "total": 1536,
+    "peak": 1,
+    "split": 70,
+    "islands": 70,
+    "replaced": 0,
+    "new": 70,
+    "remaining": 0
+  },
+  "Furnace": {
+    "total": 1536,
+    "peak": 0,
+    "split": 0,
+    "islands": 0,
+    "replaced": 0,
+    "new": 0,
+    "remaining": 0
+  },
+  "Bellows": {
+    "total": 1536,
+    "peak": 0,
+    "split": 0,
+    "islands": 0,
+    "replaced": 0,
+    "new": 0,
+    "remaining": 0
+  },
+  "Water": {
+    "total": 1536,
+    "peak": 0,
+    "split": 0,
+    "islands": 0,
+    "replaced": 0,
+    "new": 0,
+    "remaining": 0
+  },
+  "Bench": {
+    "total": 1536,
+    "peak": 0,
+    "split": 0,
+    "islands": 0,
+    "replaced": 0,
+    "new": 0,
+    "remaining": 0
+  },
+  "Desk": {
+    "total": 1536,
+    "peak": 4,
+    "split": 277,
+    "islands": 342,
+    "replaced": 0,
+    "new": 678,
+    "remaining": 0
+  },
+  "Crates": {
+    "total": 1536,
+    "peak": 0,
+    "split": 0,
+    "islands": 0,
+    "replaced": 0,
+    "new": 0,
+    "remaining": 0
+  },
+  "Showcase": {
+    "total": 1536,
+    "peak": 0,
+    "split": 0,
+    "islands": 0,
+    "replaced": 0,
+    "new": 0,
+    "remaining": 0
+  },
+  "Shelf": {
+    "total": 1536,
+    "peak": 8,
+    "split": 483,
+    "islands": 883,
+    "replaced": 0,
+    "new": 883,
+    "remaining": 0
+  },
+  "Garden": {
+    "total": 1536,
+    "peak": 5,
+    "split": 591,
+    "islands": 943,
+    "replaced": 0,
+    "new": 943,
+    "remaining": 0
+  }
+}

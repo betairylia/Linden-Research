@@ -1,0 +1,997 @@
+{
+  "seed": 2,
+  "kind": "arcade",
+  "style": {
+    "ground": 139,
+    "spread": 1.0,
+    "tension": 0.76,
+    "kind": "coast",
+    "leaves": "spring",
+    "scale": 1.47,
+    "years": 10,
+    "fine": 2,
+    "flower": 0.21,
+    "budget": 5490,
+    "volume": 1.0,
+    "pipes": true,
+    "relief": 210
+  },
+  "groves": [
+    [
+      0,
+      13
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      7,
+      8
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      6
+    ],
+    [
+      9,
+      11,
+      12
+    ]
+  ],
+  "openings": [
+    {
+      "district": 13,
+      "center": [
+        2065.381564613055,
+        1126.0034121512113,
+        761.0
+      ],
+      "gap": 139.6374390621329,
+      "kind": "outside",
+      "order": 0
+    },
+    {
+      "district": 0,
+      "center": [
+        1348.0,
+        1091.0,
+        724.0
+      ],
+      "gap": 66.07185337561219,
+      "kind": "well",
+      "order": 1
+    },
+    {
+      "district": 2,
+      "center": [
+        1569.0,
+        2078.0,
+        924.0
+      ],
+      "gap": 57.917831840982394,
+      "kind": "well",
+      "order": 0
+    },
+    {
+      "district": 1,
+      "center": [
+        1840.0,
+        1499.0,
+        825.0
+      ],
+      "gap": 40.589279415849525,
+      "kind": "well",
+      "order": 1
+    },
+    {
+      "district": 8,
+      "center": [
+        2409.732572557929,
+        3366.610113246692,
+        1185.0
+      ],
+      "gap": 170.71295306686167,
+      "kind": "outside",
+      "order": 0
+    },
+    {
+      "district": 3,
+      "center": [
+        2222.0,
+        2244.0,
+        1036.0
+      ],
+      "gap": 65.1286068871417,
+      "kind": "well",
+      "order": 1
+    },
+    {
+      "district": 5,
+      "center": [
+        3417.0,
+        3171.0,
+        1423.0
+      ],
+      "gap": 57.5966494357341,
+      "kind": "well",
+      "order": 0
+    },
+    {
+      "district": 10,
+      "center": [
+        3387.0,
+        2517.0,
+        1287.0
+      ],
+      "gap": 48.0869712353899,
+      "kind": "well",
+      "order": 1
+    },
+    {
+      "district": 6,
+      "center": [
+        2242.128015661765,
+        1884.9511090653536,
+        929.0
+      ],
+      "gap": 96.91270577929339,
+      "kind": "outside",
+      "order": 0
+    },
+    {
+      "district": 11,
+      "center": [
+        1013.060124405149,
+        3331.743129574373,
+        995.0
+      ],
+      "gap": 127.26658418570948,
+      "kind": "outside",
+      "order": 0
+    },
+    {
+      "district": 9,
+      "center": [
+        1396.2111906790894,
+        2877.4979519501144,
+        998.0
+      ],
+      "gap": 101.85676604931905,
+      "kind": "outside",
+      "order": 1
+    }
+  ],
+  "canopy": {
+    "ends": 86,
+    "bare": 1,
+    "stubs": 0,
+    "thickest": 1.416286261863962,
+    "leaves": 7311,
+    "branches": 59531,
+    "founders": 166
+  },
+  "solve": {
+    "bound": {
+      "wood": 143308813.0765527,
+      "initial": 143308813.07655266,
+      "water": 634042.6645572115,
+      "energy": 21638.92179238547,
+      "start_energy": 42907.14546200438,
+      "start_water": 929574.7312493221,
+      "roots": [
+        2546.88523,
+        2862.18556,
+        7050.53618,
+        3951.78598,
+        1878.08385,
+        3812.52706
+      ],
+      "vertical_error": 9.848372428677976e-08,
+      "minimum": 1.416286261863962,
+      "maximum": 97.72527202037043,
+      "peak": 6.3745679055690845,
+      "stress95": 1.9328119847849803,
+      "worst": 3.116715256521691,
+      "down": 0.9384335265162232,
+      "nonvertical": 4.392149002905993,
+      "joints": 42,
+      "ties": 0
+    },
+    "bend1": {
+      "wood": 143308813.0765526,
+      "initial": 143308813.0765526,
+      "water": 637554.9668089756,
+      "energy": 21784.214798519788,
+      "start_energy": 43240.52311830176,
+      "start_water": 943694.7706145169,
+      "roots": [
+        2545.33438,
+        2860.35037,
+        7044.73027,
+        3966.01557,
+        1877.70715,
+        3807.86611
+      ],
+      "vertical_error": 6.945992936380208e-08,
+      "minimum": 1.416286261863962,
+      "maximum": 97.63707664677608,
+      "peak": 6.387688649812445,
+      "stress95": 1.9395687333060998,
+      "worst": 3.1285673705138444,
+      "down": 0.9434827770082939,
+      "nonvertical": 4.429532486131212,
+      "joints": 42,
+      "ties": 1
+    },
+    "bend3": {
+      "wood": 143308813.0765526,
+      "initial": 143308813.07655257,
+      "water": 642955.7207804126,
+      "energy": 22019.63195072707,
+      "start_energy": 41307.50938928033,
+      "start_water": 967376.5752806517,
+      "roots": [
+        2608.8149,
+        2814.43062,
+        7041.61588,
+        3958.7895,
+        1877.16543,
+        3801.18753
+      ],
+      "vertical_error": 7.570633897557855e-09,
+      "minimum": 1.416286261863962,
+      "maximum": 97.26841774137725,
+      "peak": 6.406820073086632,
+      "stress95": 1.939766935131145,
+      "worst": 3.210806962057017,
+      "down": 0.9544430397115797,
+      "nonvertical": 4.495537300106531,
+      "joints": 42,
+      "ties": 3
+    },
+    "distance1": {
+      "wood": 143308813.07655263,
+      "initial": 143308813.0765527,
+      "water": 636107.3485610029,
+      "energy": 21728.287113307673,
+      "start_energy": 43579.69411910484,
+      "start_water": 937969.6438588293,
+      "roots": [
+        2552.5181,
+        2866.37543,
+        7046.63669,
+        3948.7904,
+        1877.8647,
+        3809.81854
+      ],
+      "vertical_error": 1.4708348317071795e-08,
+      "minimum": 1.416286261863962,
+      "maximum": 97.57863942343273,
+      "peak": 6.380722270355136,
+      "stress95": 1.9374530314320877,
+      "worst": 3.1345432850630077,
+      "down": 0.9422380333002978,
+      "nonvertical": 4.418084360916932,
+      "joints": 42,
+      "ties": 1
+    },
+    "distance3": {
+      "wood": 143308813.0765527,
+      "initial": 143308813.0765526,
+      "water": 640877.2599283303,
+      "energy": 21942.707328985463,
+      "start_energy": 42021.667109831265,
+      "start_water": 958075.336970983,
+      "roots": [
+        2550.24418,
+        2866.32052,
+        7041.6396,
+        3942.12046,
+        1897.89035,
+        3803.78874
+      ],
+      "vertical_error": 6.4319465309381485e-09,
+      "minimum": 1.416286261863962,
+      "maximum": 97.25004389941218,
+      "peak": 6.397778909659412,
+      "stress95": 1.9468369340316536,
+      "worst": 3.1994923861361553,
+      "down": 0.9516101814842918,
+      "nonvertical": 4.4768724208817945,
+      "joints": 42,
+      "ties": 3
+    }
+  },
+  "choice": "bound",
+  "contacts": {
+    "conflicts": 0,
+    "sleeves": 42,
+    "bark": 10918,
+    "seat": 13701
+  },
+  "water": 4335589,
+  "terrain": [
+    {
+      "fragments": 301,
+      "dropped": 33128,
+      "biggest": 3039,
+      "lost": 0,
+      "height": 238,
+      "radius": 73,
+      "center": [
+        1762,
+        991
+      ],
+      "cave": 243,
+      "drop": 157,
+      "trees": [
+        {
+          "seed": 4623604,
+          "kind": "cherry",
+          "leaf": "cherry",
+          "base": [
+            1452,
+            950,
+            241
+          ],
+          "height": 74.6
+        },
+        {
+          "seed": 6807699,
+          "kind": "coast",
+          "leaf": "spring",
+          "base": [
+            1448,
+            891,
+            253
+          ],
+          "height": 47.5
+        },
+        {
+          "seed": 8693555,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            1576,
+            992,
+            247
+          ],
+          "height": 98.0
+        },
+        {
+          "seed": 4509815,
+          "kind": "coast",
+          "leaf": "coast",
+          "base": [
+            2056,
+            1088,
+            159
+          ],
+          "height": 72.8
+        },
+        {
+          "seed": 329922,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            2098,
+            1039,
+            153
+          ],
+          "height": 98.0
+        },
+        {
+          "seed": 5293671,
+          "kind": "cypress",
+          "leaf": "cypress",
+          "base": [
+            2023,
+            1029,
+            181
+          ],
+          "height": 66.3
+        },
+        {
+          "seed": 5607471,
+          "kind": "cherry",
+          "leaf": "spring",
+          "base": [
+            1936,
+            1092,
+            169
+          ],
+          "height": 56.6
+        }
+      ],
+      "gardens": {
+        "shrubs": 120,
+        "flowers": 682,
+        "fern": 31
+      },
+      "roots": {
+        "tips": 30,
+        "planar": 5,
+        "anchored": 30,
+        "unavailable": 0,
+        "shorter": 4,
+        "rotated": 1,
+        "floating": 221.88,
+        "after": 0.0
+      }
+    },
+    {
+      "fragments": 369,
+      "dropped": 42557,
+      "biggest": 10315,
+      "lost": 0,
+      "height": 249,
+      "radius": 79,
+      "center": [
+        1703,
+        1845
+      ],
+      "cave": 243,
+      "drop": 0,
+      "trees": [
+        {
+          "seed": 3054353,
+          "kind": "cherry",
+          "leaf": "cherry",
+          "base": [
+            1456,
+            2033,
+            243
+          ],
+          "height": 89.2
+        },
+        {
+          "seed": 5471630,
+          "kind": "coast",
+          "leaf": "spring",
+          "base": [
+            1413,
+            1999,
+            228
+          ],
+          "height": 58.6
+        },
+        {
+          "seed": 5967402,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            1569,
+            1999,
+            200
+          ],
+          "height": 97.2
+        },
+        {
+          "seed": 3128641,
+          "kind": "coast",
+          "leaf": "coast",
+          "base": [
+            1980,
+            1706,
+            220
+          ],
+          "height": 85.3
+        },
+        {
+          "seed": 5711897,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            1972,
+            1640,
+            218
+          ],
+          "height": 98.0
+        },
+        {
+          "seed": 862204,
+          "kind": "cypress",
+          "leaf": "cypress",
+          "base": [
+            1936,
+            1684,
+            226
+          ],
+          "height": 75.0
+        },
+        {
+          "seed": 4514537,
+          "kind": "cherry",
+          "leaf": "spring",
+          "base": [
+            1875,
+            1793,
+            224
+          ],
+          "height": 51.6
+        }
+      ],
+      "gardens": {
+        "shrubs": 120,
+        "flowers": 792,
+        "fern": 34
+      },
+      "roots": {
+        "tips": 30,
+        "planar": 2,
+        "anchored": 30,
+        "unavailable": 0,
+        "shorter": 2,
+        "rotated": 0,
+        "floating": 112.18,
+        "after": 0.0
+      }
+    },
+    {
+      "fragments": 192,
+      "dropped": 208424,
+      "biggest": 174745,
+      "lost": 0,
+      "height": 294,
+      "radius": 89,
+      "center": [
+        2407,
+        2598
+      ],
+      "cave": 243,
+      "drop": 198,
+      "trees": [
+        {
+          "seed": 9553011,
+          "kind": "cherry",
+          "leaf": "cherry",
+          "base": [
+            2097,
+            2624,
+            232
+          ],
+          "height": 73.0
+        },
+        {
+          "seed": 1967913,
+          "kind": "coast",
+          "leaf": "spring",
+          "base": [
+            2077,
+            2564,
+            249
+          ],
+          "height": 53.1
+        },
+        {
+          "seed": 2565730,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            2221,
+            2651,
+            251
+          ],
+          "height": 98.0
+        },
+        {
+          "seed": 5923789,
+          "kind": "coast",
+          "leaf": "coast",
+          "base": [
+            2715,
+            2630,
+            256
+          ],
+          "height": 71.1
+        },
+        {
+          "seed": 8063709,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            2746,
+            2571,
+            254
+          ],
+          "height": 78.3
+        },
+        {
+          "seed": 6920839,
+          "kind": "cypress",
+          "leaf": "cypress",
+          "base": [
+            2675,
+            2589,
+            243
+          ],
+          "height": 83.3
+        },
+        {
+          "seed": 5549028,
+          "kind": "cherry",
+          "leaf": "spring",
+          "base": [
+            2598,
+            2660,
+            233
+          ],
+          "height": 48.6
+        }
+      ],
+      "gardens": {
+        "shrubs": 121,
+        "flowers": 607,
+        "fern": 37
+      },
+      "roots": {
+        "tips": 36,
+        "planar": 1,
+        "anchored": 36,
+        "unavailable": 0,
+        "shorter": 6,
+        "rotated": 0,
+        "floating": 288.1,
+        "after": 0.0
+      }
+    },
+    {
+      "fragments": 355,
+      "dropped": 285213,
+      "biggest": 217768,
+      "lost": 0,
+      "height": 307,
+      "radius": 96,
+      "center": [
+        3538,
+        2778
+      ],
+      "cave": 243,
+      "drop": 207,
+      "trees": [
+        {
+          "seed": 6445557,
+          "kind": "cherry",
+          "leaf": "cherry",
+          "base": [
+            3229,
+            2809,
+            254
+          ],
+          "height": 80.7
+        },
+        {
+          "seed": 9799766,
+          "kind": "coast",
+          "leaf": "spring",
+          "base": [
+            3212,
+            2753,
+            270
+          ],
+          "height": 48.7
+        },
+        {
+          "seed": 5238305,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            3351,
+            2824,
+            275
+          ],
+          "height": 98.0
+        },
+        {
+          "seed": 4350399,
+          "kind": "coast",
+          "leaf": "coast",
+          "base": [
+            3846,
+            2805,
+            199
+          ],
+          "height": 64.4
+        },
+        {
+          "seed": 6101781,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            3875,
+            2749,
+            204
+          ],
+          "height": 80.7
+        },
+        {
+          "seed": 6411553,
+          "kind": "cypress",
+          "leaf": "cypress",
+          "base": [
+            3801,
+            2762,
+            201
+          ],
+          "height": 89.6
+        },
+        {
+          "seed": 8923615,
+          "kind": "cherry",
+          "leaf": "spring",
+          "base": [
+            3730,
+            2836,
+            198
+          ],
+          "height": 52.0
+        }
+      ],
+      "gardens": {
+        "shrubs": 119,
+        "flowers": 843,
+        "fern": 34
+      },
+      "roots": {
+        "tips": 42,
+        "planar": 1,
+        "anchored": 42,
+        "unavailable": 0,
+        "shorter": 9,
+        "rotated": 2,
+        "floating": 289.94,
+        "after": 0.0
+      }
+    },
+    {
+      "fragments": 240,
+      "dropped": 24346,
+      "biggest": 7310,
+      "lost": 0,
+      "height": 198,
+      "radius": 69,
+      "center": [
+        2428,
+        1725
+      ],
+      "cave": 243,
+      "drop": 0,
+      "trees": [
+        {
+          "seed": 1143517,
+          "kind": "cherry",
+          "leaf": "cherry",
+          "base": [
+            2128,
+            1643,
+            183
+          ],
+          "height": 66.8
+        },
+        {
+          "seed": 6706820,
+          "kind": "coast",
+          "leaf": "spring",
+          "base": [
+            2132,
+            1585,
+            178
+          ],
+          "height": 56.3
+        },
+        {
+          "seed": 7922183,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            2225,
+            1709,
+            175
+          ],
+          "height": 98.0
+        },
+        {
+          "seed": 9018893,
+          "kind": "coast",
+          "leaf": "coast",
+          "base": [
+            2706,
+            1861,
+            152
+          ],
+          "height": 74.0
+        },
+        {
+          "seed": 6794345,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            2753,
+            1819,
+            129
+          ],
+          "height": 79.9
+        },
+        {
+          "seed": 1160213,
+          "kind": "cypress",
+          "leaf": "cypress",
+          "base": [
+            2676,
+            1790,
+            145
+          ],
+          "height": 72.1
+        },
+        {
+          "seed": 9008880,
+          "kind": "cherry",
+          "leaf": "spring",
+          "base": [
+            2587,
+            1848,
+            151
+          ],
+          "height": 53.8
+        }
+      ],
+      "gardens": {
+        "shrubs": 117,
+        "flowers": 786,
+        "fern": 37
+      },
+      "roots": {
+        "tips": 39,
+        "planar": 3,
+        "anchored": 39,
+        "unavailable": 0,
+        "shorter": 3,
+        "rotated": 1,
+        "floating": 174.64,
+        "after": 0.0
+      }
+    },
+    {
+      "fragments": 450,
+      "dropped": 54503,
+      "biggest": 8442,
+      "lost": 0,
+      "height": 323,
+      "radius": 86,
+      "center": [
+        960,
+        2821
+      ],
+      "cave": 243,
+      "drop": 219,
+      "trees": [
+        {
+          "seed": 3617107,
+          "kind": "cherry",
+          "leaf": "cherry",
+          "base": [
+            650,
+            2813,
+            259
+          ],
+          "height": 72.5
+        },
+        {
+          "seed": 3204746,
+          "kind": "coast",
+          "leaf": "spring",
+          "base": [
+            640,
+            2750,
+            267
+          ],
+          "height": 52.0
+        },
+        {
+          "seed": 3337406,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            757,
+            2856,
+            253
+          ],
+          "height": 87.0
+        },
+        {
+          "seed": 9939581,
+          "kind": "coast",
+          "leaf": "coast",
+          "base": [
+            1262,
+            2888,
+            191
+          ],
+          "height": 65.5
+        },
+        {
+          "seed": 7949484,
+          "kind": "cypress",
+          "leaf": "teal",
+          "base": [
+            1298,
+            2836,
+            182
+          ],
+          "height": 98.0
+        },
+        {
+          "seed": 7479219,
+          "kind": "cypress",
+          "leaf": "cypress",
+          "base": [
+            1223,
+            2834,
+            205
+          ],
+          "height": 88.1
+        },
+        {
+          "seed": 8948687,
+          "kind": "cherry",
+          "leaf": "spring",
+          "base": [
+            1146,
+            2905,
+            220
+          ],
+          "height": 42.0
+        }
+      ],
+      "gardens": {
+        "shrubs": 121,
+        "flowers": 728,
+        "fern": 37
+      },
+      "roots": {
+        "tips": 36,
+        "planar": 0,
+        "anchored": 36,
+        "unavailable": 0,
+        "shorter": 12,
+        "rotated": 0,
+        "floating": 300.29,
+        "after": 0.0
+      }
+    }
+  ],
+  "collision": 0,
+  "moves": [],
+  "audit": {
+    "stands": 95,
+    "exits": 34,
+    "reaches": 879363,
+    "missing": [],
+    "changed": [],
+    "steps": [
+      0,
+      700,
+      1656,
+      2099,
+      2902,
+      4743,
+      1533,
+      3017,
+      3609,
+      2336,
+      3737,
+      3084,
+      3242,
+      782
+    ],
+    "parts": 1,
+    "outside": 0,
+    "mass": 818355873
+  }
+}

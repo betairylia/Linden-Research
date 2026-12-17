@@ -1,0 +1,30 @@
+// The Night of Chimes needs a casting, a score and a living flower.
+// The three must be carried from different branches to the same belfry.
+// The graph only names dependencies, accesses and possible loops.
+start: l:Arrive - q:Festival
+
+// A bifurcating path, two linked courts, or a street with a back lane.
+[4] q:Festival => q:Inn - j:Heart - m:Mint - a:Stage - b:Ring, j - s:Scriptorium - a, j - h:Hothouse - d:Return - a, m - k:Small
+[3] q:Festival => q:Inn - m:Mint - j:Heart - h:Hothouse - a:Stage - b:Ring, q - s:Scriptorium - j, j - d:Return - a, h - k:Small
+[3] q:Festival => q:Inn - s:Scriptorium - j:Heart - a:Stage - b:Ring, q - m:Mint - j, j - h:Hothouse - d:Return - a, s - k:Small
+
+// A short cut, a slower route with a view, or both.
+[4] d:Return => d:Observatory
+[2] d:Return => d:Apiary - p:Orchard
+[3] d:Return - a:Stage => d:Orchard - p:Observatory - a, d - a
+[1] d:Return - a:Stage => d:Observatory - p:Orchard - a, d - t:Bakery
+
+// Additional homes, market stalls or a wharf for supplies.
+[5] k:Small => k:Tailor
+[3] k:Small => k:Bakery - r:House
+[2] k:Small => k:Exchange - e:House - v:House - k
+
+// Both short and long approaches to the festival.
+[5] l:Arrive - q:Inn => l:Landing - p:Post - q, p - a:Quay
+[3] l:Arrive - q:Inn => l:Landing - p:Post - q, l - q
+[2] l:Arrive - q:Inn => l:Landing - p:Post - q
+
+// The top is either a quiet bell or a tiny neighborhood.
+[2] a:Stage - b:Ring => a - z:Chapel - b:Belfry, b - v:House
+[3] a:Stage - b:Ring => a - z:Chapel - b:Belfry, a - b
+[5] a:Stage - b:Ring => a - z:Chapel - b:Belfry

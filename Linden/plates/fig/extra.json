@@ -1,0 +1,206 @@
+[
+ {
+  "seed": 31,
+  "side": "left",
+  "record": {
+   "tried": 1039,
+   "retained": 104,
+   "failed": [
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge"
+   ],
+   "result": {
+    "at": [
+     115,
+     134,
+     192
+    ],
+    "roots": [
+     5,
+     6
+    ],
+    "energy": 9.142418,
+    "score": 1.4094,
+    "down": 0.269819,
+    "angle": 0.009827,
+    "reach": 33.4845,
+    "vertical": [
+     6.507,
+     81.678,
+     3.9058
+    ],
+    "early_cost": 5.25485,
+    "edges": 4572,
+    "near": 265,
+    "inside": 166,
+    "motion": {
+     "steps": 69,
+     "calls": 74,
+     "start": 57442.392,
+     "final": 3364.992,
+     "avg_move": 2.502,
+     "peak_move": 42.798,
+     "angle95": 15.355,
+     "angle_max": 44.508,
+     "max_stretch": 5.240252676230739e-14
+    }
+   }
+  }
+ },
+ {
+  "seed": 110,
+  "side": "left",
+  "record": {
+   "tried": 855,
+   "retained": 104,
+   "failed": [
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge"
+   ],
+   "result": {
+    "at": [
+     139,
+     147,
+     199
+    ],
+    "roots": [
+     2,
+     3
+    ],
+    "energy": 0.869529,
+    "score": 0.3219,
+    "down": 0.020108,
+    "angle": 0.00169,
+    "reach": 13.7762,
+    "vertical": [
+     20.175,
+     52.7983,
+     7.1326
+    ],
+    "early_cost": 5.13258,
+    "edges": 3723,
+    "near": 464,
+    "inside": 303,
+    "motion": {
+     "steps": 69,
+     "calls": 71,
+     "start": 111399.201,
+     "final": 6514.246,
+     "avg_move": 5.134,
+     "peak_move": 42.461,
+     "angle95": 24.694,
+     "angle_max": 42.905,
+     "max_stretch": 5.240252676230739e-14
+    }
+   }
+  }
+ },
+ {
+  "seed": 179,
+  "side": "right",
+  "record": {
+   "tried": 820,
+   "retained": 104,
+   "failed": [
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge"
+   ],
+   "result": {
+    "at": [
+     298,
+     160,
+     135
+    ],
+    "roots": [
+     4,
+     6
+    ],
+    "energy": 9.570309,
+    "score": 2.3524,
+    "down": 0.327393,
+    "angle": 0.009342,
+    "reach": 49.7318,
+    "vertical": [
+     10.049,
+     49.7063,
+     16.3684
+    ],
+    "early_cost": 6.02052,
+    "edges": 3611,
+    "near": 256,
+    "inside": 131,
+    "motion": {
+     "steps": 69,
+     "calls": 77,
+     "start": 57402.675,
+     "final": 4240.674,
+     "avg_move": 3.689,
+     "peak_move": 43.297,
+     "angle95": 18.961,
+     "angle_max": 43.238,
+     "max_stretch": 5.3734794391857577e-14
+    }
+   }
+  }
+ },
+ {
+  "seed": 181,
+  "side": "left",
+  "record": {
+   "tried": 1407,
+   "retained": 104,
+   "failed": [
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge",
+    "New growth fouls the lodge"
+   ],
+   "result": {
+    "at": [
+     129,
+     162,
+     177
+    ],
+    "roots": [
+     2,
+     5
+    ],
+    "energy": 2.970998,
+    "score": 0.8913,
+    "down": 0.098949,
+    "angle": 0.005125,
+    "reach": 27.0192,
+    "vertical": [
+     9.192,
+     48.897,
+     21.9163
+    ],
+    "early_cost": 5.72612,
+    "edges": 3378,
+    "near": 331,
+    "inside": 214,
+    "motion": {
+     "steps": 69,
+     "calls": 87,
+     "start": 104155.344,
+     "final": 8509.785,
+     "avg_move": 6.431,
+     "peak_move": 56.01,
+     "angle95": 29.199,
+     "angle_max": 44.825,
+     "max_stretch": 4.973799150320701e-14
+    }
+   }
+  }
+ }
+]

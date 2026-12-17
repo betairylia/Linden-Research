@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sylva · 枝上街市图鉴</title>
+<style>
+:root{--paper:#faf8ef;--ink:#163c35;--green:#165743;--ash:#5d6e62;--line:#ccd5c6;--gold:#99602a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+a{color:inherit;text-underline-offset:4px}
+header,nav,.row,.tools,.tabs,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,footer{justify-content:space-between;padding:14px 4vw;border-bottom:1px solid var(--line)}
+header a,nav a,footer a{text-decoration:none}
+.brand{font:italic 37px Georgia,serif;letter-spacing:-1px}
+.brand span{font:14px system-ui;letter-spacing:5px;padding-left:16px;vertical-align:middle}
+nav a{font-size:14px;margin-left:10px}a:hover{color:var(--gold)}
+main{width:min(1540px,92vw);margin:22px auto 40px}
+.tabs{gap:4px;margin-bottom:22px}
+select,button{cursor:pointer;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:6px;padding:7px 12px}
+button:hover,select:hover{background:#e7eee5}
+.tabs button{border:0;padding:8px 17px}
+button[aria-pressed=true]{background:var(--green);color:white}
+h1,h2,p{margin:0}
+h1{font:600 clamp(22px,2.3vw,32px)/1.4 "STSong","Songti SC",SimSun,serif}
+#desc{margin-top:6px;max-width:69em;color:#415a51}
+.tools{justify-content:space-between;margin:20px 0 16px}
+.tools .row{gap:6px}
+.tools label{display:flex;gap:8px;align-items:center}
+#cards{display:grid;gap:18px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+article{min-width:0}
+.art{display:block;overflow:hidden;border-radius:9px;background:#efece1}
+.art img{width:100%;height:auto;display:block;aspect-ratio:1;transition:transform .3s ease}
+.duo{max-width:1040px;margin:auto}
+.duo.plan .art img{aspect-ratio:1.35;object-fit:cover;object-position:center 82%}
+.art:hover img{transform:scale(1.035)}
+h2{font-size:19px;font-weight:600}
+.head{display:flex;gap:6px;align-items:baseline;justify-content:space-between;margin:11px 0 7px;flex-wrap:wrap}
+.metric{color:var(--green);font-size:14px;font-variant-numeric:tabular-nums}
+.flow{font-size:14px;margin-bottom:8px;min-height:1.7em}
+.small{color:var(--ash);font-size:13px}
+.actions{display:flex;gap:17px;margin-top:10px;font-size:14px}
+.actions a:first-child{font-weight:600}
+#note{border-top:1px solid var(--line);margin-top:24px;padding:18px 0;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+#note b{color:var(--gold)}#note span{max-width:76em;flex:1 1 330px}
+#seeds button{min-width:35px;padding:6px 10px}
+#key{color:var(--ash);font-size:13px;margin:0 0 12px}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--ash)}
+@media(max-width:1000px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}main{width:94vw}}
+@media(max-width:610px){#cards{grid-template-columns:1fr}.tabs button{padding:7px 10px}nav a{margin:0}main{width:92vw}.tools{align-items:flex-start}.brand{font-size:31px}.small{font-size:13px}.head{margin-top:9px}#cards{gap:24px}}
+</style>
+<header>
+<a href="index.html" class="brand">Sylva<span>枝上街市</span></a>
+<nav><a href="art/catalogue.png">工坊图鉴</a><a href="orbit.html?id=relax-flower-smith-1">3D 花房 ↗</a><a href="README.md">实验记录</a><a href="results.csv">原始数据</a></nav>
+</header>
+<main>
+<div class="tabs" id="modes"></div>
+<h1></h1><p id="desc"></p>
+<div class="tools">
+<div class="row" id="pickers"></div>
+<div class="row" id="seeds"></div>
+<div class="row"><button id="picture">外观</button><button id="plan">剖面与路线</button></div>
+</div>
+<div id="key" hidden>绿线是工位之间的可行路线。每一步沿 X 或 Y 移动一个体素。灰褐色轮廓标出树干和岩石。</div>
+<section id="cards"></section>
+<div id="note" aria-live="polite"></div>
+</main>
+<footer><span>144 个体素场景　·　3 种规划方法　·　6 组种子</span><span>图中步数按 8 × 8 × 14 体素的角色计算。货梯仅演示运动。</span></footer>
+<script src="out/index.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const modes={
+ site:["换场地","同一家铁匠铺，搬到四种环境","保持工位和使用关系一致。古树提供支点，海崖和岩洞长出石托，花丛则把屋顶变成倒挂的花冠。"],
+ job:["换职业","把同一棵树交给三位店主","地形和主枝固定。入口、工位配对和往返频率会随职业改变。切换到剖面，看看店主每天要走的路。"],
+ co:["共同生长","让树枝回应房间的位置","左边用现成的树枝架起木梁。右边从同一个树干出发，允许新枝托住楼板、沿墙攀到屋檐。"],
+ rush:["加急订单","当铁匠更频繁地往返锻炉和铁砧","只改一条关系的权重，从 4 改到 16。通过实际工位前的站立点计算单程最短距离。"],
+ method:["换算法","让三种方法各交一份设计","分枝生长逐间找落点，全局搜索比较分组和桥路，弹簧松弛让有联系的房间相互靠近。"],
+ seed:["换种子","六次独立生长","使用同一套规则和资产。改变种子会同时改变自然环境和建筑决策。"]
+};
+const methods=["growth","search","relax"], sites=["tree","cliff","flower","cave"];
+const cases=["tree-smith","tree-inn","tree-post","co-smith","cliff-smith","flower-smith","cave-smith","tree-rush"];
+const names={growth:"分枝生长",search:"全局搜索",relax:"弹簧松弛",tree:"古树",cliff:"海崖",flower:"花丛",cave:"岩洞",co:"共生树",smith:"铁匠铺",inn:"旅店",post:"邮局",rush:"铁匠铺 · 加急",forge:"锻炉",anvil:"铁砧",counter:"前台",bellows:"风箱",bed:"床铺",stove:"炉灶",desk:"邮务台",table:"长桌",sacks:"邮袋",mail:"信柜",chest:"箱子",flowers:"花盆",barrel:"木桶"};
+const all=Object.fromEntries(window.SCENES.map(r=>[r.id,r]));
+const params=new URLSearchParams(location.search);
+let mode=Object.keys(modes).includes(params.get('mode'))?params.get('mode'):'site';
+let method=methods.includes(params.get('method'))?params.get('method'):'growth';
+let which=cases.includes(params.get('case'))?params.get('case'):cases[0];
+let seed=[1,2,3,4,5,6].includes(+params.get('seed'))?+params.get('seed'):3;
+let plan=params.get("view")==="plan";
+function button(host,title,chosen,click){
+ const b=document.createElement("button");b.textContent=title;b.setAttribute("aria-pressed",chosen);
+ b.onclick=()=>{click();refresh()};host.append(b)
+}
+function select(label,values,active,update){
+ const p=document.createElement("label");p.textContent=label;
+ const input=document.createElement('select');
+ for(const v of values)input.add(new Option(v.split("-").map(k=>names[k]).join(' · '),v));
+ input.value=active;input.onchange=()=>{update(input.value);refresh()};
+ p.append(input);$("pickers").append(p)
+}
+function refresh(){
+ const qs=new URLSearchParams({mode,method,case:which,seed,view:plan?"plan":"hero"});
+ try{history.replaceState(null,"","?"+qs)}catch(e){}
+ for(const key of ['modes','seeds','pickers','cards'])$(key).replaceChildren();
+ for(const [k,m] of Object.entries(modes))button($('modes'),m[0],k===mode,()=>{
+  mode=k;
+  if(k==="rush"){plan=true;method="search";seed=1}
+  if(k==="co"){plan=false;method="growth";seed=2}
+  if(k==="job"){plan=true;method="search";seed=1}
+ });
+ document.querySelector("h1").textContent=modes[mode][1];$("desc").textContent=modes[mode][2];
+ if(mode!=="method")select("方法",methods,method,v=>method=v);
+ if(["method","seed"].includes(mode))select("场景",cases,which,v=>which=v);
+ if(mode!=="seed"){
+  $("seeds").textContent="种子　";
+  for(let i=1;i<=6;i++)button($("seeds"),i,seed===i,()=>seed=i)
+ }
+ $("picture").setAttribute("aria-pressed",!plan);$("plan").setAttribute("aria-pressed",plan);
+ $("key").hidden=!plan;
+ const tiles=[];
+ const add=(m,c,s,t)=>tiles.push([all[[m,c,s].join("-")],t]);
+ if(mode==="site")for(const s of sites)add(method,s+"-smith",seed,names[s]);
+ if(mode==="job")for(const j of ["smith","inn","post"])add(method,"tree-"+j,seed,names[j]);
+ if(mode==="co")for(const s of ["tree","co"])add(method,s+"-smith",seed,s==="tree"?"借用旧枝":"长出新枝");
+ if(mode==="rush")for(const j of ["smith","rush"])add(method,"tree-"+j,seed,j==="smith"?"平日 · 权重 4":"加急 · 权重 16");
+ if(mode==="method")for(const m of methods)add(m,which,seed,names[m]);
+ if(mode==="seed")for(let i=1;i<=6;i++)add(method,which,i,"种子 "+i);
+ $("cards").style.setProperty("--n",tiles.length===6?3:tiles.length);
+ $("cards").className=tiles.length===2?"duo"+(plan&&tiles.every(([r])=>r.layout.pods.every(p=>p.y+p.r<198))?" plan":""):"";
+ const distances=[];
+ for(const [r,title] of tiles){
+  const a=document.createElement("article"),url="orbit.html?id="+r.id;
+  const route=r.workflow.find(w=>w.src==="forge"&&w.dst==="anvil")||r.workflow[0];
+  distances.push(route.steps);
+  const sign=r.places[route.src].pod===r.places[route.dst].pod?"同室":"跨房间";
+  const caption=r.layout.pods.map(q=>q.tasks.map(t=>names[t]).join("、")).join("　/　");
+  a.innerHTML='<a class="art" href="'+url+'"><img src="preview/'+r.id+(plan?'-plan':'')+'.png" alt="'+title+'"></a>'+
+   '<div class="head"><h2>'+title+'</h2><span class="metric">'+r.layout.pods.length+' 间 · '+r.routes.length+' 段连接</span></div>'+
+   '<div class="flow">'+names[route.src]+' → '+names[route.dst]+'　'+route.steps+' 步 · '+sign+'</div>'+
+   '<div class="small">'+caption+'</div><div class="actions"><a href="'+url+'">旋转与剖切 ↗</a><a href="out/'+r.id+'.vox" download>VOX ↓</a><a href="out/'+r.id+'.json">布局数据</a></div>';
+  $("cards").append(a)
+ }
+ let title="观察点",txt="";
+ if(mode==="rush"){
+  const saved=distances[0]-distances[1];
+  title=saved===0?"路程相同":(saved>0?"少走 ":"多走 ")+Math.abs(saved)+" 步";
+  txt="同一算法下可以用上方按钮切换六组样本。";
+  if(method==="growth"&&seed===3)txt="铁砧早已分到前台，生长法不会重新分房。加急后，炉房半径从 27 增至 31，锻炉移到更远的一侧。";
+  else if(method==="relax")txt="这组方法固定了候选分房方式。拉近两座楼，未必能缩短门内的路。";
+  else if(method==="search")txt="比较分组时允许把炉房和铁砧合并。前台的客流也可能因此改变。";
+ }else txt={job:"斜线分隔房间。可以在 3D 视图中单独选一对工位查看路线。",co:"主干的起始位置相同。生长只反馈到支撑枝和沿墙的枝梢，整棵树仍保留原始骨架。",site:"四个场景采用同一个观察角。若枝叶遮住工坊，可进入 3D 视图转到背面。",method:"三种方法共享货梯、楼板高度、家具和通行测试。屋顶偏好和分房自由度各不相同。",seed:"每组都展示种子 1 至 6 的连续输出。交互路线按存盘后的体素重新测量。"}[mode];
+ $("note").innerHTML="<b>"+title+"</b><span>"+txt+"</span>";
+}
+$("picture").onclick=()=>{plan=false;refresh()};$("plan").onclick=()=>{plan=true;refresh()};
+refresh()
+</script>
+</html>

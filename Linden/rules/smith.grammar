@@ -1,0 +1,21 @@
+// The door and the trade stay the same. The rest of the shop may grow.
+start: e:Entrance - s:Smith
+s:Smith => s:Counter - a:Anvil - f:Furnace - b:Bellows, s - x:Goods, a - y:Yard, f - z:Supply
+
+// Public branch. The front can be small, have a display, or form a loop.
+[3] c:Counter-x:Goods => c
+[4] x:Goods => x:Showcase
+[2] c:Counter-x:Goods, c-a:Anvil => c-x:Showcase - t:Bench - a, c-a
+[1] c:Counter-x:Goods => c-x:Showcase - t:Desk
+
+// The courtyard may add a fountain and a stop for deliveries.
+[3] a:Anvil-y:Yard => a
+[4] y:Yard => y:Water
+[2] y:Yard => y:Water - c:Crates
+[1] y:Yard => y:Bench
+
+// Sometimes two tasks can share the back of the same loop.
+[3] f:Furnace-z:Supply => f
+[3] z:Supply => z:Shelf
+[2] z:Supply => z:Crates
+[2] z:Supply-f:Furnace-b:Bellows => f-z:Shelf-b, f-b

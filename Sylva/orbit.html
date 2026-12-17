@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sylva · 枝上街市</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#233f39;background:#faf8ef;font:15px/1.55 system-ui,"Microsoft Yahei",sans-serif;--line:#c9d4c8;--green:#195545}
+body{margin:0;display:grid;grid-template-rows:auto 1fr auto;height:100dvh}
+header,footer,.group{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,footer{justify-content:space-between;gap:14px;padding:15px 2.2vw}
+header{border-bottom:1px solid var(--line)}
+a,button,select{color:inherit;font:inherit;text-decoration:none}
+a:hover{color:#896528}
+.brand{font:italic 32px Georgia,serif;letter-spacing:-1px}
+.brand span{font:14px system-ui;letter-spacing:3px;padding-left:16px;vertical-align:middle}
+button,select{border:1px solid var(--line);border-radius:6px;cursor:pointer;background:#fffdf8;padding:8px 12px;white-space:nowrap}
+button:hover,select:hover{background:#e7eee5}
+button[aria-pressed=true],#run{background:var(--green);color:#fff;border-color:var(--green)}
+select{padding-right:6px}label{display:flex;align-items:center;gap:7px}
+main{position:relative;background:linear-gradient(#dbeae9,#f9edd9);min-height:300px}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+#file,#help,#tools,#status{position:absolute;padding:6px 10px;border-radius:6px;background:#fffef3df}
+#file,#help{pointer-events:none;color:#405d56;font-size:13px}
+#file{left:18px;top:16px;letter-spacing:.35px;font:13px/1.55 monospace}
+#help{bottom:16px;left:18px}
+#tools{right:18px;bottom:16px;padding:4px;gap:3px}
+#tools button{background:transparent;border:none;padding:6px 12px}
+#tools button:hover{background:#e1ebde}
+#status{left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;padding:14px 21px}
+footer{border-top:1px solid var(--line)}
+input{accent-color:var(--green);width:clamp(85px,17vw,270px);cursor:pointer}
+output{min-width:3.1em;font-variant-numeric:tabular-nums}
+small{color:#546c61}
+@media(max-width:990px){
+ body{font-size:14px}header,footer{padding:10px 14px;gap:8px}
+ footer{justify-content:center}#help{display:none}
+ button,select{padding:7px 8px}.group{gap:6px}.brand{font-size:25px}
+ header .group{order:1;width:100%;justify-content:center}
+ #tools{right:9px;bottom:9px}#file{left:9px;top:9px}
+}
+@media(max-width:460px){
+ header .group{display:grid;grid-template-columns:1fr 1fr}
+ select,label{min-width:0}label select{flex:1}
+ footer .group{font-size:13px;justify-content:center}
+}
+</style>
+<header>
+ <div class="brand">Sylva<span>枝上街市</span></div>
+ <div class="group">
+   <select id="site" aria-label="场地"></select>
+   <select id="job" aria-label="职业"></select>
+   <select id="method" aria-label="生成方式"></select>
+   <label>种子 <select id="seed" aria-label="种子"></select></label>
+ </div>
+ <a href="index.html">← 返回图鉴</a>
+</header>
+<main>
+ <canvas id="orbit" aria-label="体素场景。拖动旋转，滚轮缩放，右键拖动平移。"></canvas>
+ <div id="file"></div>
+ <div id="help">拖动旋转　·　滚轮缩放　·　右键拖动平移</div>
+ <div id="tools" class="group">
+   <button id="less" aria-label="缩小">−</button><button id="reset">还原视角</button>
+   <button id="rear">背面</button><button id="more" aria-label="放大">＋</button>
+ </div>
+ <div id="status" role="status">正在加载场景…</div>
+</main>
+<footer>
+ <div class="group">
+   <button id="inside">看室内</button>
+   <label>水平剖切 <input id="slice" type="range" min="1" max="255" value="255"></label>
+   <output for="slice" id="level">完整</output>
+   <small>地板 Z94</small>
+   <select id="path" aria-label="工位步行路线"></select>
+ </div>
+ <div class="group">
+   <small>货梯演示</small>
+   <button id="close">近看</button>
+   <button id="run">下降 ↓</button>
+   <output id="height">Z94</output>
+ </div>
+</footer>
+<script src="out/index.js"></script>
+<script id="vertex" type="x-shader/x-vertex">#version 300 es
+void main(){
+ vec2 v=vec2((gl_VertexID<<1)&2, gl_VertexID&2);
+ gl_Position=vec4(v*2.-1.,0.,1.);
+}</script>
+<script id="fragment" type="x-shader/x-fragment">#version 300 es
+precision highp float;
+precision highp int;
+precision highp usampler3D;
+uniform usampler3D volume;
+uniform sampler2D pal;
+uniform highp usampler2D route;
+uniform bool paths;
+uniform vec3 focus;
+uniform vec2 size;
+uniform vec2 angles;
+uniform float span;
+uniform int cut;
+uniform bool draft;
+uniform int drop;
+out vec4 color;
+
+int voxel(ivec3 c){
+ if(any(lessThan(c,ivec3(0)))||any(greaterThanEqual(c,ivec3(256,256,cut))))return 0;
+ if(paths && c.z==95){
+   int marker=int(texelFetch(route,c.xy,0).r);
+   if(marker>0)return marker+255;
+ }
+ // The cargo platform moves as one slab. Source data stays on the GPU.
+ if(c.x>=121 && c.x<=135 && c.y>=24 && c.y<=38){
+   if(c.z>=92-drop && c.z<=94-drop)c.z+=drop;
+   else if(c.z>=92 && c.z<=94)return 0;
+ }
+ // Numpy C order stores the z coordinate fastest.
+ return int(texelFetch(volume,c.zyx,0).r);
+}
+int hit(vec3 o,vec3 d, out vec3 n, out vec3 pos ) {
+ vec3 stepDir=sign(d);
+ vec3 inv=1.0/(d+vec3(0.0000001));
+ vec3 a=-o*inv,b=(vec3(256,256,cut)-o)*inv;
+ vec3 nearV=min(a,b),farV=max(a,b);
+ float lo=max(0.,max(max(nearV.x,nearV.y),nearV.z));
+ float hi=min(min(farV.x,farV.y),farV.z);
+ if(hi<=lo)return 0;
+ ivec3 c=ivec3(floor(o+(lo+.002)*d));
+ vec3 edge=(vec3(c)+max(stepDir,vec3(0))-o)*inv;
+ n=-stepDir*step(vec3(lo),nearV);
+ for(int i=0;i<780;i++){
+   int v=voxel(c);
+   if(v!=0){pos=o+d*lo;return v;}
+   lo=min(edge.x,min(edge.y,edge.z));
+   if(lo>hi)break;
+   vec3 sel=step(edge,vec3(lo));
+   n=-stepDir*sel;
+   c-=ivec3(n);
+   edge+=sel*abs(inv);
+ }
+ return 0;
+}
+void main(){
+ vec2 uv=gl_FragCoord.xy/size;
+ float yaw=angles.x, el=angles.y;
+ vec3 d=vec3(-sin(yaw)*cos(el),cos(yaw)*cos(el),-sin(el));
+ vec3 right=vec3(cos(yaw),sin(yaw),0.);
+ vec3 up=cross(right,d);
+ vec2 xy=(gl_FragCoord.xy-.5*size)*span/size.y;
+ vec3 o=focus+xy.x*right+xy.y*up-d*490.;
+ vec3 n,p,ns,ps;
+ int id=hit(o,d,n,p);
+ if(id==0){
+   vec3 sky=mix(vec3(.997,.952,.875),vec3(.786,.898,.904),uv.y);
+   color=vec4(sky,1.);return;
+ }
+ if(id>=256){
+   vec3 swatch=id==256?vec3(.047,.68,.79):vec3(1.,.71,.16);
+   if(id==258)swatch=vec3(.043,.373,.43);
+   color=vec4(swatch*(.82+.18*n.z),1.);
+   return;
+ }
+ vec3 base=texelFetch(pal,ivec2(id,0),0).rgb;
+ vec3 sun=normalize(vec3(-.52,-.62,.83));
+ float light=max(0.,dot(n,sun));
+ vec3 at=p+.008*n;
+ float ao=1.;
+ if(!draft){
+   if(light>0.&&hit(at,sun,ns,ps)!=0)light=0.;
+   vec3 t=abs(n.z)>.5?vec3(1,0,0):vec3(0,0,1);
+   vec3 q=cross(n,t);
+   for(int i=0;i<4;i++){
+      vec3 dir=i==0?t:i==1?-t:i==2?q:-q;
+      if(voxel(ivec3(floor(at+dir)))>0)ao-=.114;
+      if(voxel(ivec3(floor(at+2.*dir+n)))>0)ao-=.054;
+   }
+ }
+ vec3 env=vec3(.52,.62,.78)*(.87+.17*n.z)*ao;
+ vec3 c=base*base*(env+light*vec3(1.12,.96,.72));
+ if(id>=128&&id<=132)c+=base*base*1.12;
+ if(id>=103&&id<=107)c+=vec3(.7,.47,.14)*(.045+light*pow(max(0.,dot(n,normalize(sun-d))),10.));
+ color=vec4(sqrt(c),1.);
+}</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const labels = {
+  tree:'古树', co:'共生树', cliff:'海崖', flower:'花丛', cave:'岩洞',
+  growth:'分枝生长', search:'全局搜索', relax:'弹簧松弛',
+  smith:'铁匠铺', rush:'铁匠铺 · 加急', inn:'旅店', post:'邮局',
+  counter:'柜台', forge:'炉膛', anvil:'铁砧', bellows:'风箱',
+  bed:'床', table:'桌子', stove:'灶台', desk:'前台', mail:'信件', sacks:'邮袋'
+};
+const canvas=$('orbit'), slice=$('slice'), path=$('path');
+const gl=canvas.getContext('webgl2',{alpha:false,preserveDrawingBuffer:true});
+const rad=Math.PI/180;
+let current, generation=0, ready=false, program, drawTimer, drawRequest;
+let yaw, tilt, zoom, offsetX, offsetY, center;
+let drop=0, target=78, animation;
+const clamp=(value,a,b)=>Math.max(a,Math.min(b,value));
+const loc=name=>gl.getUniformLocation(program,name);
+
+function bind(index,target,name){
+  gl.activeTexture(gl.TEXTURE0+index);
+  gl.bindTexture(target,gl.createTexture());
+  for(const key of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER]){
+    gl.texParameteri(target,key,gl.NEAREST);
+  }
+  gl.uniform1i(loc(name),index);
+}
+function setup(){
+  if(!gl||!window.DecompressionStream)throw Error('请用启用 WebGL 2 的新版浏览器打开。');
+  program=gl.createProgram();
+  for(const id of ['vertex','fragment']){
+    const shader=gl.createShader(id==='vertex'?gl.VERTEX_SHADER:gl.FRAGMENT_SHADER);
+    gl.shaderSource(shader,$(id).textContent);
+    gl.compileShader(shader);
+    if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(shader));
+    gl.attachShader(program,shader);
+  }
+  gl.linkProgram(program);
+  if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+  gl.useProgram(program);
+  bind(0,gl.TEXTURE_3D,'volume');
+  bind(1,gl.TEXTURE_2D,'pal');
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,1,0,gl.RGBA,gl.UNSIGNED_BYTE,
+                new Uint8Array(window.PALETTE.flat()));
+  bind(2,gl.TEXTURE_2D,'route');
+}
+function span(){
+  return Math.max(310,326*canvas.clientHeight/canvas.clientWidth)/zoom;
+}
+function paint(fast=false){
+  if(!ready)return;
+  const w=canvas.clientWidth,h=canvas.clientHeight;
+  const scale=Math.min(window.devicePixelRatio,(fast?620:1680)/Math.max(w,h));
+  const width=Math.round(w*scale),height=Math.round(h*scale);
+  if(canvas.width!==width||canvas.height!==height){
+    canvas.width=width;
+    canvas.height=height;
+    gl.viewport(0,0,width,height);
+  }
+  const a=yaw*rad,e=tilt*rad;
+  const [x,y,z]=center;
+  gl.uniform3f(loc('focus'),x+offsetX*Math.cos(a)-offsetY*Math.sin(a)*Math.sin(e),
+      y+offsetX*Math.sin(a)+offsetY*Math.cos(a)*Math.sin(e),z+offsetY*Math.cos(e));
+  gl.uniform2f(loc('size'),width,height);
+  gl.uniform2f(loc('angles'),a,e);
+  gl.uniform1f(loc('span'),span());
+  gl.uniform1i(loc('cut'),Number(slice.value)+1);
+  gl.uniform1i(loc('drop'),drop);
+  gl.uniform1i(loc('draft'),fast);
+  gl.uniform1i(loc('paths'),path.value!=='');
+  gl.drawArrays(gl.TRIANGLES,0,3);
+}
+function interact(){
+  if(!drawRequest)drawRequest=requestAnimationFrame(()=>{drawRequest=0;paint(true)});
+  clearTimeout(drawTimer);
+  drawTimer=setTimeout(()=>paint(),180);
+}
+function level(z){
+  slice.value=z;
+  $('level').value=z===255?'完整':'Z'+z;
+  $('inside').textContent=z===255?'看室内':'看全景';
+}
+function camera(position,azimuth,elevation,scale,cut){
+  center=position;
+  yaw=azimuth;
+  tilt=elevation;
+  zoom=scale;
+  offsetX=offsetY=0;
+  level(cut);
+}
+function home(rear=false){
+  path.value='';
+  camera([128,128,108],rear?198:18,25,1,255);
+}
+function inside(){
+  const p=Object.values(current.places||{}).filter(s=>s.pos);
+  const mean=i=>p.reduce((s,v)=>s+v.pos[i],0)/p.length;
+  camera(p.length?[mean(0),mean(1),94]:[128,92,94],0,68,1.25,110);
+}
+
+// A separate one-voxel overlay marks the measured walk between workstations.
+function routeData(points=[]){
+  const data=new Uint8Array(256*256);
+  function mark([x,y],radius,value){
+    for(let i=-radius;i<=radius;i++)for(let j=-radius;j<=radius;j++){
+      if(i*i+j*j<=radius*radius)data[(y+j)*256+x+i]=value;
+    }
+  }
+  if(points.length){
+    points.forEach(p=>mark(p,2,3));
+    points.forEach(p=>mark(p,1,1));
+    mark(points[0],4,1);
+    mark(points.at(-1),4,2);
+  }
+  gl.activeTexture(gl.TEXTURE2);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.R8UI,256,256,0,gl.RED_INTEGER,gl.UNSIGNED_BYTE,data);
+}
+function installRoutes(){
+  path.replaceChildren(new Option('工位路线',''));
+  (current.workflow||[]).forEach(({src,dst,points,steps},i)=>{
+    if(!points?.length)return;
+    const text=(labels[src]||src)+' → '+(labels[dst]||dst)+' · '+(steps??points.length-1)+' 步';
+    path.add(new Option(text,String(i)));
+  });
+  path.hidden=path.options.length===1;
+  routeData();
+}
+path.onchange=()=>{
+  if(path.value!==''){
+    routeData(current.workflow[path.value].points);
+    inside();
+  }
+  paint();
+};
+
+function liftHeight(offset){
+  drop=offset;
+  $('height').value='Z'+(94-drop);
+}
+function liftButton(){
+  $('run').textContent=animation?'暂停':target===78?'下降 ↓':'上升 ↑';
+}
+function park(){
+  cancelAnimationFrame(animation);
+  animation=0;
+  target=78;
+  liftHeight(0);
+  liftButton();
+}
+$('run').onclick=()=>{
+  if(animation){
+    cancelAnimationFrame(animation);
+    animation=0;
+    liftButton();
+    paint();
+    return;
+  }
+  if(+slice.value<94)level(255);
+  const from=drop,begin=performance.now();
+  const duration=Math.max(350,Math.abs(from-target)*44);
+  function tick(now){
+    const t=clamp((now-begin)/duration,0,1);
+    const was=drop;
+    liftHeight(Math.round(from+(target-from)*t*t*(3-2*t)));
+    if(drop!==target){
+      if(drop!==was)paint(true);
+      animation=requestAnimationFrame(tick);
+    }else{
+      animation=0;
+      target=78-target;
+      liftButton();
+      paint();
+    }
+  }
+  animation=requestAnimationFrame(tick);
+  liftButton();
+};
+$('close').onclick=()=>{
+  path.value='';
+  camera([128,31,56],25,16,2.3,110);
+  paint();
+};
+$('reset').onclick=()=>{park();home();paint()};
+$('rear').onclick=()=>{home(true);paint()};
+$('inside').onclick=()=>{
+  if(+slice.value<255)home();
+  else inside();
+  paint();
+};
+slice.oninput=()=>{level(+slice.value);interact()};
+function scaleBy(factor){zoom=clamp(zoom*factor,.52,12);interact()}
+$('more').onclick=()=>scaleBy(1.3);
+$('less').onclick=()=>scaleBy(1/1.3);
+let drag;
+canvas.oncontextmenu=e=>e.preventDefault();
+canvas.onpointerdown=e=>{
+  canvas.setPointerCapture(e.pointerId);
+  drag={x:e.clientX,y:e.clientY,pan:e.button!==0||e.shiftKey};
+};
+canvas.onlostpointercapture=()=>drag=null;
+canvas.onpointermove=e=>{
+  if(!drag)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  if(drag.pan){
+    offsetX-=dx*span()/canvas.clientHeight;
+    offsetY+=dy*span()/canvas.clientHeight;
+  }else{
+    yaw-=dx*.4;
+    tilt=clamp(tilt+dy*.35,-88,88);
+  }
+  drag.x=e.clientX;
+  drag.y=e.clientY;
+  interact();
+};
+canvas.onwheel=e=>{e.preventDefault();scaleBy(Math.exp(-e.deltaY*.0012))};
+
+// Local script tags work from file:// without a server.
+function readScene(id){
+  return new Promise((resolve,reject)=>{
+    const script=document.createElement('script');
+    script.src='out/'+encodeURIComponent(id)+'.js';
+    script.onload=()=>{
+      script.remove();
+      const data=window.SYLVA_DATA;
+      window.SYLVA_DATA=null;
+      resolve(data);
+    };
+    script.onerror=()=>{
+      script.remove();
+      reject(Error('找不到文件 out/'+id+'.js'));
+    };
+    document.head.append(script);
+  });
+}
+function status(text){
+  $('status').textContent=text;
+  $('status').hidden=!text;
+}
+const keys=['site','job','method','seed'];
+async function show(scene){
+  const serial=++generation;
+  const preserve=current && current.site===scene.site;
+  current=scene;
+  ready=false;
+  status('正在加载场景…');
+  // Sparse collections may pair a profession with only one kind of site.
+  // Show any linked change in the option label before the user picks it.
+  for(const key of keys){
+    const select=$(key);
+    for(const option of select.options){
+      const target=closestScene(key,option.value);
+      const changes=keys.filter(k=>k!==key && target[k]!==scene[k]);
+      option.text=[key,...changes].map(k=>labels[target[k]]||target[k]).join(' · ');
+    }
+    select.value=String(scene[key]);
+  }
+  $('file').textContent=scene.id+'.vox';
+  document.title=labels[scene.site]+' · '+labels[scene.job]+' | Sylva';
+  $('run').disabled=scene.shaft===false;
+  park();
+  installRoutes();
+  if(!preserve)home();
+  try{
+    const url=new URL(location.href);
+    url.searchParams.set('id',scene.id);
+    history.replaceState(null,'',url);
+  }catch{} // Some browsers restrict file:// history.
+  try{
+    const b64=await readScene(scene.id);
+    if(serial!==generation)return;
+    const bytes=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
+    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    const data=new Uint8Array(await new Response(stream).arrayBuffer());
+    if(serial!==generation)return;
+    if(data.length!==256**3)throw Error('体素数据尺寸错误');
+    gl.activeTexture(gl.TEXTURE0);
+    gl.texImage3D(gl.TEXTURE_3D,0,gl.R8UI,256,256,256,0,gl.RED_INTEGER,gl.UNSIGNED_BYTE,data);
+    ready=true;
+    paint();
+    status('');
+  }catch(e){
+    if(serial===generation)status('场景读取失败。'+e.message);
+  }
+}
+function closestScene(key,value){
+  const matches=window.SCENES.filter(s=>String(s[key])===value);
+  const diff=s=>keys.reduce((n,k)=>n+Number(s[k]!==current[k]),0);
+  return matches.sort((a,b)=>diff(a)-diff(b))[0];
+}
+try{
+  const scenes=window.SCENES;
+  if(!scenes?.length)throw Error('请检查 out/index.js 是否包含场景清单。');
+  setup();
+  for(const key of keys){
+    const select=$(key);
+    const values=[...new Set(scenes.map(s=>s[key]))];
+    if(key==='seed')values.sort((a,b)=>a-b);
+    else values.sort((a,b)=>Object.keys(labels).indexOf(a)-Object.keys(labels).indexOf(b));
+    values.forEach(v=>select.add(new Option(labels[v]||v,v)));
+    select.onchange=()=>show(closestScene(key,select.value));
+  }
+  const id=new URLSearchParams(location.search).get('id');
+  show(scenes.find(s=>s.id===id)||scenes.find(s=>s.site==='tree')||scenes[0]);
+  new ResizeObserver(()=>paint()).observe(canvas);
+}catch(e){
+  console.error(e);
+  status(e.message);
+}
+</script>
+</html>

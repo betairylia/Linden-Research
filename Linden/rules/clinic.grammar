@@ -1,0 +1,13 @@
+// Same public entrance, other service and other interaction distances.
+start: e:Entrance - t:Herbalist
+t:Herbalist => t:Counter - d:Desk - g:Garden - s:Shelf, g - w:Water, t - x:Goods, d - y:Study
+
+[1] c:Counter-x:Goods => c
+[3] x:Goods => x:Showcase
+[2] x:Goods => x:Bench
+[1] c:Counter-x:Goods,c-d:Desk => c-x:Showcase - b:Bench - d, c-d
+
+[1] d:Desk-y:Study => d
+[2] y:Study => y:Crates
+[3] d:Desk-y:Study,d-g:Garden-s:Shelf => d-g-s, d-y:Shelf-s
+[2] d:Desk-y:Study => d-y:Garden - z:Water

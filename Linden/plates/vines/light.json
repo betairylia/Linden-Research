@@ -1,0 +1,10034 @@
+[
+ {
+  "method": "fork",
+  "seed": 1,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    21366,
+    37563,
+    15048
+   ],
+   "adhesion95": 3.583,
+   "samples": 1004,
+   "proposed": 105797,
+   "contact_voxels": 4320,
+   "spread": 101752,
+   "detached_rejected": 99,
+   "overlap": 3192,
+   "protected": 851,
+   "portals_before": 851,
+   "windows_before": 2827,
+   "windows_after": 2068,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 752,
+     "eclipsed": 175,
+     "ivy": 12623
+    },
+    {
+     "yaw": -54,
+     "light": 934,
+     "eclipsed": 228,
+     "ivy": 12442
+    },
+    {
+     "yaw": 138,
+     "light": 971,
+     "eclipsed": 7,
+     "ivy": 3092
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 84,
+   "on_house": 909,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 752,
+     "eclipsed": 112,
+     "ivy": 11711
+    },
+    {
+     "yaw": -54,
+     "light": 934,
+     "eclipsed": 214,
+     "ivy": 11739
+    },
+    {
+     "yaw": 138,
+     "light": 971,
+     "eclipsed": 7,
+     "ivy": 2721
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    21366,
+    37563,
+    15048
+   ],
+   "adhesion95": 3.566,
+   "samples": 1081,
+   "proposed": 101476,
+   "contact_voxels": 4431,
+   "spread": 97197,
+   "detached_rejected": 100,
+   "overlap": 2568,
+   "protected": 1891,
+   "portals_before": 1144,
+   "windows_before": 1271,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 752,
+     "eclipsed": 168,
+     "ivy": 12200
+    },
+    {
+     "yaw": -54,
+     "light": 934,
+     "eclipsed": 100,
+     "ivy": 12700
+    },
+    {
+     "yaw": 138,
+     "light": 971,
+     "eclipsed": 16,
+     "ivy": 3106
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 0,
+   "on_rock": 129,
+   "on_house": 948,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 752,
+     "eclipsed": 166,
+     "ivy": 11913
+    },
+    {
+     "yaw": -54,
+     "light": 934,
+     "eclipsed": 85,
+     "ivy": 12205
+    },
+    {
+     "yaw": 138,
+     "light": 971,
+     "eclipsed": 16,
+     "ivy": 2904
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    21366,
+    37563,
+    15048
+   ],
+   "adhesion95": 3.566,
+   "samples": 1081,
+   "proposed": 103708,
+   "contact_voxels": 4598,
+   "spread": 94112,
+   "detached_rejected": 133,
+   "overlap": 3124,
+   "protected": 6665,
+   "portals_before": 1144,
+   "windows_before": 1251,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 752,
+     "eclipsed": 119,
+     "ivy": 12023
+    },
+    {
+     "yaw": -54,
+     "light": 934,
+     "eclipsed": 46,
+     "ivy": 12652
+    },
+    {
+     "yaw": 138,
+     "light": 971,
+     "eclipsed": 6,
+     "ivy": 3066
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 0,
+   "on_rock": 131,
+   "on_house": 946,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 752,
+     "eclipsed": 119,
+     "ivy": 12023
+    },
+    {
+     "yaw": -54,
+     "light": 934,
+     "eclipsed": 46,
+     "ivy": 12652
+    },
+    {
+     "yaw": 138,
+     "light": 971,
+     "eclipsed": 6,
+     "ivy": 3066
+    }
+   ]
+  },
+  "matched": 94112
+ },
+ {
+  "method": "court",
+  "seed": 1,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    42603,
+    17690,
+    31966
+   ],
+   "adhesion95": 3.484,
+   "samples": 1239,
+   "proposed": 98330,
+   "contact_voxels": 4755,
+   "spread": 95519,
+   "detached_rejected": 146,
+   "overlap": 2210,
+   "protected": 531,
+   "portals_before": 531,
+   "windows_before": 4989,
+   "windows_after": 4579,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1574,
+     "eclipsed": 539,
+     "ivy": 17098
+    },
+    {
+     "yaw": -54,
+     "light": 1426,
+     "eclipsed": 392,
+     "ivy": 14870
+    },
+    {
+     "yaw": 138,
+     "light": 1897,
+     "eclipsed": 2,
+     "ivy": 1585
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 0,
+   "on_rock": 237,
+   "on_house": 986,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1574,
+     "eclipsed": 520,
+     "ivy": 16481
+    },
+    {
+     "yaw": -54,
+     "light": 1426,
+     "eclipsed": 384,
+     "ivy": 14465
+    },
+    {
+     "yaw": 138,
+     "light": 1897,
+     "eclipsed": 2,
+     "ivy": 1449
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    42603,
+    17690,
+    31966
+   ],
+   "adhesion95": 3.507,
+   "samples": 1314,
+   "proposed": 104595,
+   "contact_voxels": 4749,
+   "spread": 99431,
+   "detached_rejected": 145,
+   "overlap": 2323,
+   "protected": 3033,
+   "portals_before": 331,
+   "windows_before": 2840,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1574,
+     "eclipsed": 394,
+     "ivy": 16808
+    },
+    {
+     "yaw": -54,
+     "light": 1426,
+     "eclipsed": 242,
+     "ivy": 15392
+    },
+    {
+     "yaw": 138,
+     "light": 1897,
+     "eclipsed": 2,
+     "ivy": 1657
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 0,
+   "on_rock": 251,
+   "on_house": 1059,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1574,
+     "eclipsed": 310,
+     "ivy": 15579
+    },
+    {
+     "yaw": -54,
+     "light": 1426,
+     "eclipsed": 199,
+     "ivy": 14367
+    },
+    {
+     "yaw": 138,
+     "light": 1897,
+     "eclipsed": 0,
+     "ivy": 1335
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    42603,
+    17690,
+    31966
+   ],
+   "adhesion95": 3.526,
+   "samples": 1289,
+   "proposed": 101635,
+   "contact_voxels": 4698,
+   "spread": 93396,
+   "detached_rejected": 350,
+   "overlap": 2621,
+   "protected": 5632,
+   "portals_before": 499,
+   "windows_before": 2232,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1574,
+     "eclipsed": 221,
+     "ivy": 15963
+    },
+    {
+     "yaw": -54,
+     "light": 1426,
+     "eclipsed": 104,
+     "ivy": 14689
+    },
+    {
+     "yaw": 138,
+     "light": 1897,
+     "eclipsed": 0,
+     "ivy": 1654
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 0,
+   "on_rock": 249,
+   "on_house": 1036,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1574,
+     "eclipsed": 221,
+     "ivy": 15963
+    },
+    {
+     "yaw": -54,
+     "light": 1426,
+     "eclipsed": 104,
+     "ivy": 14689
+    },
+    {
+     "yaw": 138,
+     "light": 1897,
+     "eclipsed": 0,
+     "ivy": 1654
+    }
+   ]
+  },
+  "matched": 93396
+ },
+ {
+  "method": "delta",
+  "seed": 1,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    22450,
+    8497,
+    30802
+   ],
+   "adhesion95": 3.531,
+   "samples": 935,
+   "proposed": 76688,
+   "contact_voxels": 4146,
+   "spread": 71774,
+   "detached_rejected": 109,
+   "overlap": 2524,
+   "protected": 2443,
+   "portals_before": 2443,
+   "windows_before": 4690,
+   "windows_after": 3234,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1034,
+     "eclipsed": 246,
+     "ivy": 10056
+    },
+    {
+     "yaw": -54,
+     "light": 902,
+     "eclipsed": 182,
+     "ivy": 7988
+    },
+    {
+     "yaw": 138,
+     "light": 950,
+     "eclipsed": 19,
+     "ivy": 2964
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 10,
+   "on_house": 912,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1034,
+     "eclipsed": 246,
+     "ivy": 10056
+    },
+    {
+     "yaw": -54,
+     "light": 902,
+     "eclipsed": 182,
+     "ivy": 7988
+    },
+    {
+     "yaw": 138,
+     "light": 950,
+     "eclipsed": 19,
+     "ivy": 2964
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    22450,
+    8497,
+    30802
+   ],
+   "adhesion95": 3.572,
+   "samples": 992,
+   "proposed": 83082,
+   "contact_voxels": 3807,
+   "spread": 78295,
+   "detached_rejected": 160,
+   "overlap": 2474,
+   "protected": 2320,
+   "portals_before": 1112,
+   "windows_before": 1588,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1034,
+     "eclipsed": 248,
+     "ivy": 11261
+    },
+    {
+     "yaw": -54,
+     "light": 902,
+     "eclipsed": 81,
+     "ivy": 8892
+    },
+    {
+     "yaw": 138,
+     "light": 950,
+     "eclipsed": 21,
+     "ivy": 3180
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 43,
+   "on_house": 944,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1034,
+     "eclipsed": 161,
+     "ivy": 10199
+    },
+    {
+     "yaw": -54,
+     "light": 902,
+     "eclipsed": 71,
+     "ivy": 7974
+    },
+    {
+     "yaw": 138,
+     "light": 950,
+     "eclipsed": 18,
+     "ivy": 2839
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    22450,
+    8497,
+    30802
+   ],
+   "adhesion95": 3.578,
+   "samples": 997,
+   "proposed": 84368,
+   "contact_voxels": 3978,
+   "spread": 74667,
+   "detached_rejected": 224,
+   "overlap": 2892,
+   "protected": 6898,
+   "portals_before": 1075,
+   "windows_before": 1774,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1034,
+     "eclipsed": 74,
+     "ivy": 11176
+    },
+    {
+     "yaw": -54,
+     "light": 902,
+     "eclipsed": 84,
+     "ivy": 8549
+    },
+    {
+     "yaw": 138,
+     "light": 950,
+     "eclipsed": 24,
+     "ivy": 3117
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 42,
+   "on_house": 951,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1034,
+     "eclipsed": 70,
+     "ivy": 10726
+    },
+    {
+     "yaw": -54,
+     "light": 902,
+     "eclipsed": 84,
+     "ivy": 8107
+    },
+    {
+     "yaw": 138,
+     "light": 950,
+     "eclipsed": 24,
+     "ivy": 2910
+    }
+   ]
+  },
+  "matched": 71774
+ },
+ {
+  "method": "span",
+  "seed": 1,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    20558,
+    32696,
+    10359
+   ],
+   "adhesion95": 3.518,
+   "samples": 929,
+   "proposed": 85374,
+   "contact_voxels": 3656,
+   "spread": 81961,
+   "detached_rejected": 136,
+   "overlap": 2693,
+   "protected": 976,
+   "portals_before": 976,
+   "windows_before": 6900,
+   "windows_after": 5867,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1250,
+     "eclipsed": 407,
+     "ivy": 11846
+    },
+    {
+     "yaw": -54,
+     "light": 1340,
+     "eclipsed": 435,
+     "ivy": 12287
+    },
+    {
+     "yaw": 138,
+     "light": 977,
+     "eclipsed": 19,
+     "ivy": 1918
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 9,
+   "on_house": 899,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1250,
+     "eclipsed": 401,
+     "ivy": 11212
+    },
+    {
+     "yaw": -54,
+     "light": 1340,
+     "eclipsed": 428,
+     "ivy": 11547
+    },
+    {
+     "yaw": 138,
+     "light": 977,
+     "eclipsed": 18,
+     "ivy": 1617
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    20558,
+    32696,
+    10359
+   ],
+   "adhesion95": 3.537,
+   "samples": 880,
+   "proposed": 78137,
+   "contact_voxels": 3158,
+   "spread": 75592,
+   "detached_rejected": 105,
+   "overlap": 1297,
+   "protected": 1307,
+   "portals_before": 172,
+   "windows_before": 1292,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1250,
+     "eclipsed": 290,
+     "ivy": 11381
+    },
+    {
+     "yaw": -54,
+     "light": 1340,
+     "eclipsed": 146,
+     "ivy": 11511
+    },
+    {
+     "yaw": 138,
+     "light": 977,
+     "eclipsed": 10,
+     "ivy": 2432
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 15,
+   "on_house": 861,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1250,
+     "eclipsed": 289,
+     "ivy": 11299
+    },
+    {
+     "yaw": -54,
+     "light": 1340,
+     "eclipsed": 146,
+     "ivy": 11485
+    },
+    {
+     "yaw": 138,
+     "light": 977,
+     "eclipsed": 4,
+     "ivy": 2343
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    20558,
+    32696,
+    10359
+   ],
+   "adhesion95": 3.543,
+   "samples": 882,
+   "proposed": 80910,
+   "contact_voxels": 3113,
+   "spread": 75160,
+   "detached_rejected": 165,
+   "overlap": 1507,
+   "protected": 4322,
+   "portals_before": 172,
+   "windows_before": 1313,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1250,
+     "eclipsed": 85,
+     "ivy": 10843
+    },
+    {
+     "yaw": -54,
+     "light": 1340,
+     "eclipsed": 94,
+     "ivy": 11521
+    },
+    {
+     "yaw": 138,
+     "light": 977,
+     "eclipsed": 5,
+     "ivy": 2364
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 15,
+   "on_house": 863,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1250,
+     "eclipsed": 85,
+     "ivy": 10843
+    },
+    {
+     "yaw": -54,
+     "light": 1340,
+     "eclipsed": 94,
+     "ivy": 11521
+    },
+    {
+     "yaw": 138,
+     "light": 977,
+     "eclipsed": 5,
+     "ivy": 2364
+    }
+   ]
+  },
+  "matched": 75160
+ },
+ {
+  "method": "perch",
+  "seed": 1,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    53226,
+    91162,
+    66573
+   ],
+   "adhesion95": 3.483,
+   "samples": 1063,
+   "proposed": 119748,
+   "contact_voxels": 5837,
+   "spread": 105852,
+   "detached_rejected": 957,
+   "overlap": 11877,
+   "protected": 1387,
+   "portals_before": 1387,
+   "windows_before": 3920,
+   "windows_after": 2790,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 344,
+     "eclipsed": 7,
+     "ivy": 10371
+    },
+    {
+     "yaw": -54,
+     "light": 367,
+     "eclipsed": 94,
+     "ivy": 7353
+    },
+    {
+     "yaw": 138,
+     "light": 446,
+     "eclipsed": 74,
+     "ivy": 3666
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 214,
+   "on_rock": 0,
+   "on_house": 847,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 344,
+     "eclipsed": 6,
+     "ivy": 9280
+    },
+    {
+     "yaw": -54,
+     "light": 367,
+     "eclipsed": 88,
+     "ivy": 6310
+    },
+    {
+     "yaw": 138,
+     "light": 446,
+     "eclipsed": 73,
+     "ivy": 3040
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    53226,
+    91162,
+    66573
+   ],
+   "adhesion95": 3.501,
+   "samples": 1073,
+   "proposed": 124182,
+   "contact_voxels": 4976,
+   "spread": 109781,
+   "detached_rejected": 1212,
+   "overlap": 10781,
+   "protected": 2880,
+   "portals_before": 1114,
+   "windows_before": 1766,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 344,
+     "eclipsed": 8,
+     "ivy": 11272
+    },
+    {
+     "yaw": -54,
+     "light": 367,
+     "eclipsed": 128,
+     "ivy": 7366
+    },
+    {
+     "yaw": 138,
+     "light": 446,
+     "eclipsed": 69,
+     "ivy": 3810
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 215,
+   "on_rock": 0,
+   "on_house": 858,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 344,
+     "eclipsed": 1,
+     "ivy": 9851
+    },
+    {
+     "yaw": -54,
+     "light": 367,
+     "eclipsed": 109,
+     "ivy": 5961
+    },
+    {
+     "yaw": 138,
+     "light": 446,
+     "eclipsed": 65,
+     "ivy": 2989
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    53226,
+    91162,
+    66573
+   ],
+   "adhesion95": 3.504,
+   "samples": 994,
+   "proposed": 108134,
+   "contact_voxels": 4139,
+   "spread": 93213,
+   "detached_rejected": 1010,
+   "overlap": 9371,
+   "protected": 4872,
+   "portals_before": 1025,
+   "windows_before": 1553,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 344,
+     "eclipsed": 48,
+     "ivy": 11007
+    },
+    {
+     "yaw": -54,
+     "light": 367,
+     "eclipsed": 56,
+     "ivy": 7087
+    },
+    {
+     "yaw": 138,
+     "light": 446,
+     "eclipsed": 19,
+     "ivy": 3150
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 214,
+   "on_rock": 0,
+   "on_house": 780,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 344,
+     "eclipsed": 48,
+     "ivy": 11007
+    },
+    {
+     "yaw": -54,
+     "light": 367,
+     "eclipsed": 56,
+     "ivy": 7087
+    },
+    {
+     "yaw": 138,
+     "light": 446,
+     "eclipsed": 19,
+     "ivy": 3150
+    }
+   ]
+  },
+  "matched": 93213
+ },
+ {
+  "method": "crag",
+  "seed": 1,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    65455,
+    32449,
+    6768
+   ],
+   "adhesion95": 3.489,
+   "samples": 1173,
+   "proposed": 100211,
+   "contact_voxels": 5028,
+   "spread": 97165,
+   "detached_rejected": 171,
+   "overlap": 2641,
+   "protected": 318,
+   "portals_before": 318,
+   "windows_before": 3909,
+   "windows_after": 3498,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 992,
+     "eclipsed": 332,
+     "ivy": 17375
+    },
+    {
+     "yaw": -54,
+     "light": 1092,
+     "eclipsed": 228,
+     "ivy": 12996
+    },
+    {
+     "yaw": 138,
+     "light": 1001,
+     "eclipsed": 20,
+     "ivy": 4270
+    }
+   ],
+   "mixed": 7,
+   "on_tree": 0,
+   "on_rock": 257,
+   "on_house": 901,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 992,
+     "eclipsed": 290,
+     "ivy": 16088
+    },
+    {
+     "yaw": -54,
+     "light": 1092,
+     "eclipsed": 207,
+     "ivy": 12063
+    },
+    {
+     "yaw": 138,
+     "light": 1001,
+     "eclipsed": 20,
+     "ivy": 3709
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    65455,
+    32449,
+    6768
+   ],
+   "adhesion95": 3.5,
+   "samples": 1195,
+   "proposed": 95510,
+   "contact_voxels": 4788,
+   "spread": 90499,
+   "detached_rejected": 216,
+   "overlap": 2485,
+   "protected": 2487,
+   "portals_before": 1113,
+   "windows_before": 1404,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 992,
+     "eclipsed": 151,
+     "ivy": 16086
+    },
+    {
+     "yaw": -54,
+     "light": 1092,
+     "eclipsed": 60,
+     "ivy": 11565
+    },
+    {
+     "yaw": 138,
+     "light": 1001,
+     "eclipsed": 35,
+     "ivy": 4325
+    }
+   ],
+   "mixed": 8,
+   "on_tree": 0,
+   "on_rock": 273,
+   "on_house": 922,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 992,
+     "eclipsed": 151,
+     "ivy": 16086
+    },
+    {
+     "yaw": -54,
+     "light": 1092,
+     "eclipsed": 60,
+     "ivy": 11565
+    },
+    {
+     "yaw": 138,
+     "light": 1001,
+     "eclipsed": 35,
+     "ivy": 4325
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    65455,
+    32449,
+    6768
+   ],
+   "adhesion95": 3.5,
+   "samples": 1200,
+   "proposed": 99569,
+   "contact_voxels": 4499,
+   "spread": 92127,
+   "detached_rejected": 305,
+   "overlap": 2363,
+   "protected": 5036,
+   "portals_before": 84,
+   "windows_before": 1847,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 992,
+     "eclipsed": 99,
+     "ivy": 16566
+    },
+    {
+     "yaw": -54,
+     "light": 1092,
+     "eclipsed": 51,
+     "ivy": 11194
+    },
+    {
+     "yaw": 138,
+     "light": 1001,
+     "eclipsed": 16,
+     "ivy": 4472
+    }
+   ],
+   "mixed": 8,
+   "on_tree": 0,
+   "on_rock": 278,
+   "on_house": 922,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 992,
+     "eclipsed": 99,
+     "ivy": 16133
+    },
+    {
+     "yaw": -54,
+     "light": 1092,
+     "eclipsed": 47,
+     "ivy": 10794
+    },
+    {
+     "yaw": 138,
+     "light": 1001,
+     "eclipsed": 16,
+     "ivy": 4346
+    }
+   ]
+  },
+  "matched": 90499
+ },
+ {
+  "method": "fork",
+  "seed": 2,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    30145,
+    15575,
+    39056
+   ],
+   "adhesion95": 3.502,
+   "samples": 1369,
+   "proposed": 109175,
+   "contact_voxels": 5074,
+   "spread": 105960,
+   "detached_rejected": 188,
+   "overlap": 2322,
+   "protected": 879,
+   "portals_before": 879,
+   "windows_before": 4349,
+   "windows_after": 3466,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 660,
+     "eclipsed": 239,
+     "ivy": 16004
+    },
+    {
+     "yaw": -54,
+     "light": 967,
+     "eclipsed": 149,
+     "ivy": 11568
+    },
+    {
+     "yaw": 138,
+     "light": 1273,
+     "eclipsed": 106,
+     "ivy": 8244
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 9,
+   "on_house": 1350,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 660,
+     "eclipsed": 215,
+     "ivy": 14704
+    },
+    {
+     "yaw": -54,
+     "light": 967,
+     "eclipsed": 114,
+     "ivy": 10494
+    },
+    {
+     "yaw": 138,
+     "light": 1273,
+     "eclipsed": 82,
+     "ivy": 7318
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    30145,
+    15575,
+    39056
+   ],
+   "adhesion95": 3.561,
+   "samples": 1297,
+   "proposed": 101484,
+   "contact_voxels": 4313,
+   "spread": 97374,
+   "detached_rejected": 227,
+   "overlap": 2260,
+   "protected": 2077,
+   "portals_before": 330,
+   "windows_before": 2006,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 660,
+     "eclipsed": 100,
+     "ivy": 15499
+    },
+    {
+     "yaw": -54,
+     "light": 967,
+     "eclipsed": 99,
+     "ivy": 10806
+    },
+    {
+     "yaw": 138,
+     "light": 1273,
+     "eclipsed": 77,
+     "ivy": 7774
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 13,
+   "on_house": 1280,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 660,
+     "eclipsed": 100,
+     "ivy": 15390
+    },
+    {
+     "yaw": -54,
+     "light": 967,
+     "eclipsed": 99,
+     "ivy": 10700
+    },
+    {
+     "yaw": 138,
+     "light": 1273,
+     "eclipsed": 76,
+     "ivy": 7712
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    30145,
+    15575,
+    39056
+   ],
+   "adhesion95": 3.545,
+   "samples": 1322,
+   "proposed": 109368,
+   "contact_voxels": 4920,
+   "spread": 96893,
+   "detached_rejected": 425,
+   "overlap": 3121,
+   "protected": 9513,
+   "portals_before": 330,
+   "windows_before": 2456,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 660,
+     "eclipsed": 78,
+     "ivy": 15153
+    },
+    {
+     "yaw": -54,
+     "light": 967,
+     "eclipsed": 34,
+     "ivy": 11269
+    },
+    {
+     "yaw": 138,
+     "light": 1273,
+     "eclipsed": 49,
+     "ivy": 7487
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 13,
+   "on_house": 1305,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 660,
+     "eclipsed": 78,
+     "ivy": 15153
+    },
+    {
+     "yaw": -54,
+     "light": 967,
+     "eclipsed": 34,
+     "ivy": 11269
+    },
+    {
+     "yaw": 138,
+     "light": 1273,
+     "eclipsed": 49,
+     "ivy": 7487
+    }
+   ]
+  },
+  "matched": 96893
+ },
+ {
+  "method": "court",
+  "seed": 2,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    35885,
+    45203,
+    20944
+   ],
+   "adhesion95": 3.534,
+   "samples": 1230,
+   "proposed": 102905,
+   "contact_voxels": 4607,
+   "spread": 99480,
+   "detached_rejected": 147,
+   "overlap": 2470,
+   "protected": 1008,
+   "portals_before": 1008,
+   "windows_before": 5288,
+   "windows_after": 4518,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 498,
+     "eclipsed": 241,
+     "ivy": 11903
+    },
+    {
+     "yaw": -54,
+     "light": 1371,
+     "eclipsed": 185,
+     "ivy": 12906
+    },
+    {
+     "yaw": 138,
+     "light": 1350,
+     "eclipsed": 79,
+     "ivy": 5454
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 8,
+   "on_house": 1206,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 498,
+     "eclipsed": 241,
+     "ivy": 10602
+    },
+    {
+     "yaw": -54,
+     "light": 1371,
+     "eclipsed": 178,
+     "ivy": 11518
+    },
+    {
+     "yaw": 138,
+     "light": 1350,
+     "eclipsed": 76,
+     "ivy": 4725
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    35885,
+    45203,
+    20944
+   ],
+   "adhesion95": 3.562,
+   "samples": 1142,
+   "proposed": 103759,
+   "contact_voxels": 4534,
+   "spread": 98903,
+   "detached_rejected": 146,
+   "overlap": 2809,
+   "protected": 2498,
+   "portals_before": 541,
+   "windows_before": 2143,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 498,
+     "eclipsed": 65,
+     "ivy": 11964
+    },
+    {
+     "yaw": -54,
+     "light": 1371,
+     "eclipsed": 154,
+     "ivy": 13602
+    },
+    {
+     "yaw": 138,
+     "light": 1350,
+     "eclipsed": 12,
+     "ivy": 5315
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 36,
+   "on_house": 1101,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 498,
+     "eclipsed": 49,
+     "ivy": 10577
+    },
+    {
+     "yaw": -54,
+     "light": 1371,
+     "eclipsed": 154,
+     "ivy": 12189
+    },
+    {
+     "yaw": 138,
+     "light": 1350,
+     "eclipsed": 11,
+     "ivy": 4413
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    35885,
+    45203,
+    20944
+   ],
+   "adhesion95": 3.569,
+   "samples": 1122,
+   "proposed": 95501,
+   "contact_voxels": 4539,
+   "spread": 88138,
+   "detached_rejected": 198,
+   "overlap": 3386,
+   "protected": 4083,
+   "portals_before": 232,
+   "windows_before": 1686,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 498,
+     "eclipsed": 47,
+     "ivy": 10901
+    },
+    {
+     "yaw": -54,
+     "light": 1371,
+     "eclipsed": 81,
+     "ivy": 12075
+    },
+    {
+     "yaw": 138,
+     "light": 1350,
+     "eclipsed": 9,
+     "ivy": 4878
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 38,
+   "on_house": 1079,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 498,
+     "eclipsed": 47,
+     "ivy": 10901
+    },
+    {
+     "yaw": -54,
+     "light": 1371,
+     "eclipsed": 81,
+     "ivy": 12075
+    },
+    {
+     "yaw": 138,
+     "light": 1350,
+     "eclipsed": 9,
+     "ivy": 4878
+    }
+   ]
+  },
+  "matched": 88138
+ },
+ {
+  "method": "delta",
+  "seed": 2,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    17147,
+    29547,
+    4805
+   ],
+   "adhesion95": 3.703,
+   "samples": 988,
+   "proposed": 101149,
+   "contact_voxels": 3924,
+   "spread": 98361,
+   "detached_rejected": 183,
+   "overlap": 1895,
+   "protected": 849,
+   "portals_before": 849,
+   "windows_before": 5056,
+   "windows_after": 4358,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1258,
+     "eclipsed": 253,
+     "ivy": 12424
+    },
+    {
+     "yaw": -54,
+     "light": 958,
+     "eclipsed": 366,
+     "ivy": 13867
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 0,
+     "ivy": 2472
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 11,
+   "on_house": 971,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1258,
+     "eclipsed": 236,
+     "ivy": 10918
+    },
+    {
+     "yaw": -54,
+     "light": 958,
+     "eclipsed": 339,
+     "ivy": 12255
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 0,
+     "ivy": 1785
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    17147,
+    29547,
+    4805
+   ],
+   "adhesion95": 3.689,
+   "samples": 1118,
+   "proposed": 99697,
+   "contact_voxels": 3766,
+   "spread": 94074,
+   "detached_rejected": 132,
+   "overlap": 2647,
+   "protected": 3358,
+   "portals_before": 1118,
+   "windows_before": 2840,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1258,
+     "eclipsed": 244,
+     "ivy": 12923
+    },
+    {
+     "yaw": -54,
+     "light": 958,
+     "eclipsed": 374,
+     "ivy": 13069
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 0,
+     "ivy": 1879
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 34,
+   "on_house": 1082,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1258,
+     "eclipsed": 192,
+     "ivy": 11751
+    },
+    {
+     "yaw": -54,
+     "light": 958,
+     "eclipsed": 306,
+     "ivy": 11883
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 0,
+     "ivy": 1574
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    17147,
+    29547,
+    4805
+   ],
+   "adhesion95": 3.695,
+   "samples": 1077,
+   "proposed": 93253,
+   "contact_voxels": 3264,
+   "spread": 84166,
+   "detached_rejected": 424,
+   "overlap": 1963,
+   "protected": 7145,
+   "portals_before": 1297,
+   "windows_before": 2410,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1258,
+     "eclipsed": 186,
+     "ivy": 12030
+    },
+    {
+     "yaw": -54,
+     "light": 958,
+     "eclipsed": 189,
+     "ivy": 11651
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 0,
+     "ivy": 1846
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 34,
+   "on_house": 1041,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1258,
+     "eclipsed": 186,
+     "ivy": 12030
+    },
+    {
+     "yaw": -54,
+     "light": 958,
+     "eclipsed": 189,
+     "ivy": 11651
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 0,
+     "ivy": 1846
+    }
+   ]
+  },
+  "matched": 84166
+ },
+ {
+  "method": "span",
+  "seed": 2,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    39684,
+    9184,
+    14802
+   ],
+   "adhesion95": 3.467,
+   "samples": 1352,
+   "proposed": 150660,
+   "contact_voxels": 5192,
+   "spread": 146065,
+   "detached_rejected": 136,
+   "overlap": 3537,
+   "protected": 1398,
+   "portals_before": 1398,
+   "windows_before": 5603,
+   "windows_after": 5024,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1073,
+     "eclipsed": 593,
+     "ivy": 19491
+    },
+    {
+     "yaw": -54,
+     "light": 1143,
+     "eclipsed": 387,
+     "ivy": 17906
+    },
+    {
+     "yaw": 138,
+     "light": 650,
+     "eclipsed": 0,
+     "ivy": 5580
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 94,
+   "on_house": 1249,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1073,
+     "eclipsed": 579,
+     "ivy": 17945
+    },
+    {
+     "yaw": -54,
+     "light": 1143,
+     "eclipsed": 365,
+     "ivy": 16143
+    },
+    {
+     "yaw": 138,
+     "light": 650,
+     "eclipsed": 0,
+     "ivy": 4957
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    39684,
+    9184,
+    14802
+   ],
+   "adhesion95": 3.492,
+   "samples": 1361,
+   "proposed": 141321,
+   "contact_voxels": 4423,
+   "spread": 135453,
+   "detached_rejected": 87,
+   "overlap": 3108,
+   "protected": 3411,
+   "portals_before": 588,
+   "windows_before": 2920,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1073,
+     "eclipsed": 276,
+     "ivy": 19540
+    },
+    {
+     "yaw": -54,
+     "light": 1143,
+     "eclipsed": 209,
+     "ivy": 15954
+    },
+    {
+     "yaw": 138,
+     "light": 650,
+     "eclipsed": 0,
+     "ivy": 5064
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 111,
+   "on_house": 1250,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1073,
+     "eclipsed": 276,
+     "ivy": 19064
+    },
+    {
+     "yaw": -54,
+     "light": 1143,
+     "eclipsed": 209,
+     "ivy": 15637
+    },
+    {
+     "yaw": 138,
+     "light": 650,
+     "eclipsed": 0,
+     "ivy": 4838
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    39684,
+    9184,
+    14802
+   ],
+   "adhesion95": 3.495,
+   "samples": 1331,
+   "proposed": 145264,
+   "contact_voxels": 4356,
+   "spread": 132301,
+   "detached_rejected": 1789,
+   "overlap": 2594,
+   "protected": 8891,
+   "portals_before": 380,
+   "windows_before": 2083,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1073,
+     "eclipsed": 148,
+     "ivy": 18014
+    },
+    {
+     "yaw": -54,
+     "light": 1143,
+     "eclipsed": 180,
+     "ivy": 15853
+    },
+    {
+     "yaw": 138,
+     "light": 650,
+     "eclipsed": 0,
+     "ivy": 5583
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 111,
+   "on_house": 1220,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1073,
+     "eclipsed": 148,
+     "ivy": 18014
+    },
+    {
+     "yaw": -54,
+     "light": 1143,
+     "eclipsed": 180,
+     "ivy": 15853
+    },
+    {
+     "yaw": 138,
+     "light": 650,
+     "eclipsed": 0,
+     "ivy": 5583
+    }
+   ]
+  },
+  "matched": 132301
+ },
+ {
+  "method": "perch",
+  "seed": 2,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    72127,
+    95302,
+    63310
+   ],
+   "adhesion95": 3.409,
+   "samples": 1295,
+   "proposed": 101694,
+   "contact_voxels": 4416,
+   "spread": 88867,
+   "detached_rejected": 671,
+   "overlap": 6161,
+   "protected": 6257,
+   "portals_before": 6257,
+   "windows_before": 3034,
+   "windows_after": 1734,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 363,
+     "eclipsed": 127,
+     "ivy": 9900
+    },
+    {
+     "yaw": -54,
+     "light": 109,
+     "eclipsed": 8,
+     "ivy": 4985
+    },
+    {
+     "yaw": 138,
+     "light": 170,
+     "eclipsed": 13,
+     "ivy": 3392
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 118,
+   "on_rock": 75,
+   "on_house": 1086,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 363,
+     "eclipsed": 102,
+     "ivy": 8495
+    },
+    {
+     "yaw": -54,
+     "light": 109,
+     "eclipsed": 6,
+     "ivy": 4136
+    },
+    {
+     "yaw": 138,
+     "light": 170,
+     "eclipsed": 13,
+     "ivy": 2866
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    72127,
+    95302,
+    63310
+   ],
+   "adhesion95": 3.424,
+   "samples": 1270,
+   "proposed": 93925,
+   "contact_voxels": 3735,
+   "spread": 79401,
+   "detached_rejected": 1206,
+   "overlap": 5383,
+   "protected": 8457,
+   "portals_before": 6755,
+   "windows_before": 2881,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 363,
+     "eclipsed": 142,
+     "ivy": 9975
+    },
+    {
+     "yaw": -54,
+     "light": 109,
+     "eclipsed": 5,
+     "ivy": 5078
+    },
+    {
+     "yaw": 138,
+     "light": 170,
+     "eclipsed": 11,
+     "ivy": 3116
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 147,
+   "on_rock": 78,
+   "on_house": 1033,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 363,
+     "eclipsed": 133,
+     "ivy": 9755
+    },
+    {
+     "yaw": -54,
+     "light": 109,
+     "eclipsed": 5,
+     "ivy": 4949
+    },
+    {
+     "yaw": 138,
+     "light": 170,
+     "eclipsed": 11,
+     "ivy": 3007
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    72127,
+    95302,
+    63310
+   ],
+   "adhesion95": 3.454,
+   "samples": 1298,
+   "proposed": 93079,
+   "contact_voxels": 3595,
+   "spread": 78522,
+   "detached_rejected": 2670,
+   "overlap": 3488,
+   "protected": 8696,
+   "portals_before": 6563,
+   "windows_before": 2113,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 363,
+     "eclipsed": 34,
+     "ivy": 8029
+    },
+    {
+     "yaw": -54,
+     "light": 109,
+     "eclipsed": 5,
+     "ivy": 4724
+    },
+    {
+     "yaw": 138,
+     "light": 170,
+     "eclipsed": 13,
+     "ivy": 3122
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 171,
+   "on_rock": 76,
+   "on_house": 1041,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 363,
+     "eclipsed": 34,
+     "ivy": 8029
+    },
+    {
+     "yaw": -54,
+     "light": 109,
+     "eclipsed": 5,
+     "ivy": 4724
+    },
+    {
+     "yaw": 138,
+     "light": 170,
+     "eclipsed": 13,
+     "ivy": 3122
+    }
+   ]
+  },
+  "matched": 78522
+ },
+ {
+  "method": "crag",
+  "seed": 2,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    48612,
+    30110,
+    61463
+   ],
+   "adhesion95": 3.52,
+   "samples": 1638,
+   "proposed": 132960,
+   "contact_voxels": 5838,
+   "spread": 121410,
+   "detached_rejected": 2858,
+   "overlap": 2635,
+   "protected": 6087,
+   "portals_before": 6087,
+   "windows_before": 4692,
+   "windows_after": 4331,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 551,
+     "eclipsed": 211,
+     "ivy": 16129
+    },
+    {
+     "yaw": -54,
+     "light": 879,
+     "eclipsed": 165,
+     "ivy": 10551
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 188,
+     "ivy": 8428
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 0,
+   "on_rock": 371,
+   "on_house": 1265,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 551,
+     "eclipsed": 201,
+     "ivy": 15450
+    },
+    {
+     "yaw": -54,
+     "light": 879,
+     "eclipsed": 144,
+     "ivy": 10419
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 188,
+     "ivy": 8084
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    48612,
+    30110,
+    61463
+   ],
+   "adhesion95": 3.531,
+   "samples": 1595,
+   "proposed": 131140,
+   "contact_voxels": 5494,
+   "spread": 118625,
+   "detached_rejected": 2386,
+   "overlap": 3281,
+   "protected": 7177,
+   "portals_before": 4912,
+   "windows_before": 2279,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 551,
+     "eclipsed": 173,
+     "ivy": 15904
+    },
+    {
+     "yaw": -54,
+     "light": 879,
+     "eclipsed": 60,
+     "ivy": 11349
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 211,
+     "ivy": 8677
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 0,
+   "on_rock": 385,
+   "on_house": 1207,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 551,
+     "eclipsed": 173,
+     "ivy": 15904
+    },
+    {
+     "yaw": -54,
+     "light": 879,
+     "eclipsed": 60,
+     "ivy": 11349
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 211,
+     "ivy": 8677
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    48612,
+    30110,
+    61463
+   ],
+   "adhesion95": 3.509,
+   "samples": 1714,
+   "proposed": 142995,
+   "contact_voxels": 5719,
+   "spread": 124052,
+   "detached_rejected": 2587,
+   "overlap": 3180,
+   "protected": 13613,
+   "portals_before": 5697,
+   "windows_before": 2144,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 551,
+     "eclipsed": 51,
+     "ivy": 17021
+    },
+    {
+     "yaw": -54,
+     "light": 879,
+     "eclipsed": 20,
+     "ivy": 12213
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 113,
+     "ivy": 9235
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 0,
+   "on_rock": 384,
+   "on_house": 1330,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 551,
+     "eclipsed": 46,
+     "ivy": 16114
+    },
+    {
+     "yaw": -54,
+     "light": 879,
+     "eclipsed": 20,
+     "ivy": 11621
+    },
+    {
+     "yaw": 138,
+     "light": 1222,
+     "eclipsed": 101,
+     "ivy": 8623
+    }
+   ]
+  },
+  "matched": 118625
+ },
+ {
+  "method": "fork",
+  "seed": 3,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    11364,
+    38580,
+    22076
+   ],
+   "adhesion95": 3.583,
+   "samples": 996,
+   "proposed": 92449,
+   "contact_voxels": 4758,
+   "spread": 88257,
+   "detached_rejected": 114,
+   "overlap": 3545,
+   "protected": 639,
+   "portals_before": 639,
+   "windows_before": 3388,
+   "windows_after": 2771,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 766,
+     "eclipsed": 286,
+     "ivy": 11736
+    },
+    {
+     "yaw": -54,
+     "light": 502,
+     "eclipsed": 30,
+     "ivy": 9717
+    },
+    {
+     "yaw": 138,
+     "light": 643,
+     "eclipsed": 1,
+     "ivy": 5125
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 15,
+   "on_house": 977,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 766,
+     "eclipsed": 255,
+     "ivy": 10326
+    },
+    {
+     "yaw": -54,
+     "light": 502,
+     "eclipsed": 30,
+     "ivy": 8446
+    },
+    {
+     "yaw": 138,
+     "light": 643,
+     "eclipsed": 1,
+     "ivy": 4307
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    11364,
+    38580,
+    22076
+   ],
+   "adhesion95": 3.556,
+   "samples": 1003,
+   "proposed": 89276,
+   "contact_voxels": 4095,
+   "spread": 83587,
+   "detached_rejected": 146,
+   "overlap": 3406,
+   "protected": 2667,
+   "portals_before": 775,
+   "windows_before": 2172,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 766,
+     "eclipsed": 247,
+     "ivy": 11696
+    },
+    {
+     "yaw": -54,
+     "light": 502,
+     "eclipsed": 25,
+     "ivy": 9932
+    },
+    {
+     "yaw": 138,
+     "light": 643,
+     "eclipsed": 14,
+     "ivy": 5427
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 21,
+   "on_house": 980,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 766,
+     "eclipsed": 183,
+     "ivy": 10722
+    },
+    {
+     "yaw": -54,
+     "light": 502,
+     "eclipsed": 24,
+     "ivy": 9306
+    },
+    {
+     "yaw": 138,
+     "light": 643,
+     "eclipsed": 0,
+     "ivy": 4690
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    11364,
+    38580,
+    22076
+   ],
+   "adhesion95": 3.581,
+   "samples": 930,
+   "proposed": 87142,
+   "contact_voxels": 3821,
+   "spread": 78508,
+   "detached_rejected": 251,
+   "overlap": 3170,
+   "protected": 5706,
+   "portals_before": 695,
+   "windows_before": 1480,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 766,
+     "eclipsed": 72,
+     "ivy": 11657
+    },
+    {
+     "yaw": -54,
+     "light": 502,
+     "eclipsed": 15,
+     "ivy": 8411
+    },
+    {
+     "yaw": 138,
+     "light": 643,
+     "eclipsed": 20,
+     "ivy": 5271
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 26,
+   "on_house": 903,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 766,
+     "eclipsed": 72,
+     "ivy": 11657
+    },
+    {
+     "yaw": -54,
+     "light": 502,
+     "eclipsed": 15,
+     "ivy": 8411
+    },
+    {
+     "yaw": 138,
+     "light": 643,
+     "eclipsed": 20,
+     "ivy": 5271
+    }
+   ]
+  },
+  "matched": 78508
+ },
+ {
+  "method": "court",
+  "seed": 3,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    12103,
+    31870,
+    4156
+   ],
+   "adhesion95": 3.534,
+   "samples": 957,
+   "proposed": 84855,
+   "contact_voxels": 3528,
+   "spread": 81516,
+   "detached_rejected": 112,
+   "overlap": 2305,
+   "protected": 1195,
+   "portals_before": 1195,
+   "windows_before": 3203,
+   "windows_after": 2377,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 554,
+     "eclipsed": 73,
+     "ivy": 9853
+    },
+    {
+     "yaw": -54,
+     "light": 842,
+     "eclipsed": 260,
+     "ivy": 12764
+    },
+    {
+     "yaw": 138,
+     "light": 1772,
+     "eclipsed": 0,
+     "ivy": 1897
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 13,
+   "on_house": 933,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 554,
+     "eclipsed": 63,
+     "ivy": 9090
+    },
+    {
+     "yaw": -54,
+     "light": 842,
+     "eclipsed": 245,
+     "ivy": 11886
+    },
+    {
+     "yaw": 138,
+     "light": 1772,
+     "eclipsed": 0,
+     "ivy": 1583
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    12103,
+    31870,
+    4156
+   ],
+   "adhesion95": 3.57,
+   "samples": 861,
+   "proposed": 78965,
+   "contact_voxels": 3042,
+   "spread": 75593,
+   "detached_rejected": 183,
+   "overlap": 2237,
+   "protected": 1387,
+   "portals_before": 404,
+   "windows_before": 1158,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 554,
+     "eclipsed": 41,
+     "ivy": 9586
+    },
+    {
+     "yaw": -54,
+     "light": 842,
+     "eclipsed": 125,
+     "ivy": 12382
+    },
+    {
+     "yaw": 138,
+     "light": 1772,
+     "eclipsed": 0,
+     "ivy": 2124
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 13,
+   "on_house": 842,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 554,
+     "eclipsed": 30,
+     "ivy": 9279
+    },
+    {
+     "yaw": -54,
+     "light": 842,
+     "eclipsed": 86,
+     "ivy": 11913
+    },
+    {
+     "yaw": 138,
+     "light": 1772,
+     "eclipsed": 0,
+     "ivy": 1946
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    12103,
+    31870,
+    4156
+   ],
+   "adhesion95": 3.57,
+   "samples": 870,
+   "proposed": 79884,
+   "contact_voxels": 3125,
+   "spread": 73701,
+   "detached_rejected": 207,
+   "overlap": 1989,
+   "protected": 4433,
+   "portals_before": 502,
+   "windows_before": 1202,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 554,
+     "eclipsed": 28,
+     "ivy": 9398
+    },
+    {
+     "yaw": -54,
+     "light": 842,
+     "eclipsed": 50,
+     "ivy": 12195
+    },
+    {
+     "yaw": 138,
+     "light": 1772,
+     "eclipsed": 0,
+     "ivy": 1776
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 13,
+   "on_house": 851,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 554,
+     "eclipsed": 28,
+     "ivy": 9398
+    },
+    {
+     "yaw": -54,
+     "light": 842,
+     "eclipsed": 50,
+     "ivy": 12195
+    },
+    {
+     "yaw": 138,
+     "light": 1772,
+     "eclipsed": 0,
+     "ivy": 1776
+    }
+   ]
+  },
+  "matched": 73701
+ },
+ {
+  "method": "delta",
+  "seed": 3,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    29772,
+    16173,
+    41115
+   ],
+   "adhesion95": 3.448,
+   "samples": 791,
+   "proposed": 81722,
+   "contact_voxels": 3541,
+   "spread": 76874,
+   "detached_rejected": 80,
+   "overlap": 4195,
+   "protected": 764,
+   "portals_before": 764,
+   "windows_before": 3012,
+   "windows_after": 2148,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 829,
+     "eclipsed": 309,
+     "ivy": 11559
+    },
+    {
+     "yaw": -54,
+     "light": 918,
+     "eclipsed": 85,
+     "ivy": 9800
+    },
+    {
+     "yaw": 138,
+     "light": 574,
+     "eclipsed": 0,
+     "ivy": 1889
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 12,
+   "on_house": 764,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 829,
+     "eclipsed": 308,
+     "ivy": 11059
+    },
+    {
+     "yaw": -54,
+     "light": 918,
+     "eclipsed": 85,
+     "ivy": 9520
+    },
+    {
+     "yaw": 138,
+     "light": 574,
+     "eclipsed": 0,
+     "ivy": 1787
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    29772,
+    16173,
+    41115
+   ],
+   "adhesion95": 3.489,
+   "samples": 761,
+   "proposed": 81765,
+   "contact_voxels": 2969,
+   "spread": 77833,
+   "detached_rejected": 82,
+   "overlap": 2626,
+   "protected": 1426,
+   "portals_before": 387,
+   "windows_before": 1346,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 829,
+     "eclipsed": 265,
+     "ivy": 11871
+    },
+    {
+     "yaw": -54,
+     "light": 918,
+     "eclipsed": 40,
+     "ivy": 10063
+    },
+    {
+     "yaw": 138,
+     "light": 574,
+     "eclipsed": 0,
+     "ivy": 1961
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 18,
+   "on_house": 741,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 829,
+     "eclipsed": 247,
+     "ivy": 11274
+    },
+    {
+     "yaw": -54,
+     "light": 918,
+     "eclipsed": 40,
+     "ivy": 9715
+    },
+    {
+     "yaw": 138,
+     "light": 574,
+     "eclipsed": 0,
+     "ivy": 1870
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    29772,
+    16173,
+    41115
+   ],
+   "adhesion95": 3.518,
+   "samples": 770,
+   "proposed": 80783,
+   "contact_voxels": 3287,
+   "spread": 73699,
+   "detached_rejected": 52,
+   "overlap": 3141,
+   "protected": 4124,
+   "portals_before": 387,
+   "windows_before": 1393,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 829,
+     "eclipsed": 96,
+     "ivy": 11478
+    },
+    {
+     "yaw": -54,
+     "light": 918,
+     "eclipsed": 41,
+     "ivy": 9735
+    },
+    {
+     "yaw": 138,
+     "light": 574,
+     "eclipsed": 0,
+     "ivy": 1833
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 18,
+   "on_house": 750,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 829,
+     "eclipsed": 96,
+     "ivy": 11478
+    },
+    {
+     "yaw": -54,
+     "light": 918,
+     "eclipsed": 41,
+     "ivy": 9735
+    },
+    {
+     "yaw": 138,
+     "light": 574,
+     "eclipsed": 0,
+     "ivy": 1833
+    }
+   ]
+  },
+  "matched": 73699
+ },
+ {
+  "method": "span",
+  "seed": 3,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    25849,
+    7451,
+    37742
+   ],
+   "adhesion95": 3.554,
+   "samples": 1206,
+   "proposed": 92589,
+   "contact_voxels": 4353,
+   "spread": 88736,
+   "detached_rejected": 185,
+   "overlap": 2737,
+   "protected": 1533,
+   "portals_before": 1533,
+   "windows_before": 3981,
+   "windows_after": 3254,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1147,
+     "eclipsed": 348,
+     "ivy": 16556
+    },
+    {
+     "yaw": -54,
+     "light": 666,
+     "eclipsed": 322,
+     "ivy": 12835
+    },
+    {
+     "yaw": 138,
+     "light": 684,
+     "eclipsed": 31,
+     "ivy": 2618
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 14,
+   "on_house": 1179,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1147,
+     "eclipsed": 275,
+     "ivy": 15413
+    },
+    {
+     "yaw": -54,
+     "light": 666,
+     "eclipsed": 321,
+     "ivy": 12117
+    },
+    {
+     "yaw": 138,
+     "light": 684,
+     "eclipsed": 31,
+     "ivy": 2311
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    25849,
+    7451,
+    37742
+   ],
+   "adhesion95": 3.582,
+   "samples": 1127,
+   "proposed": 89923,
+   "contact_voxels": 4216,
+   "spread": 86667,
+   "detached_rejected": 114,
+   "overlap": 2177,
+   "protected": 1272,
+   "portals_before": 220,
+   "windows_before": 1089,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1147,
+     "eclipsed": 175,
+     "ivy": 14534
+    },
+    {
+     "yaw": -54,
+     "light": 666,
+     "eclipsed": 138,
+     "ivy": 12151
+    },
+    {
+     "yaw": 138,
+     "light": 684,
+     "eclipsed": 32,
+     "ivy": 2691
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 16,
+   "on_house": 1108,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1147,
+     "eclipsed": 122,
+     "ivy": 13718
+    },
+    {
+     "yaw": -54,
+     "light": 666,
+     "eclipsed": 120,
+     "ivy": 11497
+    },
+    {
+     "yaw": 138,
+     "light": 684,
+     "eclipsed": 32,
+     "ivy": 2287
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    25849,
+    7451,
+    37742
+   ],
+   "adhesion95": 3.563,
+   "samples": 1132,
+   "proposed": 91343,
+   "contact_voxels": 4114,
+   "spread": 83116,
+   "detached_rejected": 468,
+   "overlap": 2544,
+   "protected": 5679,
+   "portals_before": 220,
+   "windows_before": 1432,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1147,
+     "eclipsed": 64,
+     "ivy": 14450
+    },
+    {
+     "yaw": -54,
+     "light": 666,
+     "eclipsed": 84,
+     "ivy": 11841
+    },
+    {
+     "yaw": 138,
+     "light": 684,
+     "eclipsed": 25,
+     "ivy": 2640
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 16,
+   "on_house": 1113,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1147,
+     "eclipsed": 64,
+     "ivy": 14450
+    },
+    {
+     "yaw": -54,
+     "light": 666,
+     "eclipsed": 84,
+     "ivy": 11841
+    },
+    {
+     "yaw": 138,
+     "light": 684,
+     "eclipsed": 25,
+     "ivy": 2640
+    }
+   ]
+  },
+  "matched": 83116
+ },
+ {
+  "method": "perch",
+  "seed": 3,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    53879,
+    30239,
+    79908
+   ],
+   "adhesion95": 3.434,
+   "samples": 888,
+   "proposed": 75821,
+   "contact_voxels": 3021,
+   "spread": 67645,
+   "detached_rejected": 317,
+   "overlap": 2879,
+   "protected": 5189,
+   "portals_before": 5189,
+   "windows_before": 2864,
+   "windows_after": 2062,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 413,
+     "eclipsed": 164,
+     "ivy": 11396
+    },
+    {
+     "yaw": -54,
+     "light": 430,
+     "eclipsed": 179,
+     "ivy": 7570
+    },
+    {
+     "yaw": 138,
+     "light": 87,
+     "eclipsed": 0,
+     "ivy": 2135
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 52,
+   "on_rock": 0,
+   "on_house": 828,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 413,
+     "eclipsed": 164,
+     "ivy": 10806
+    },
+    {
+     "yaw": -54,
+     "light": 430,
+     "eclipsed": 172,
+     "ivy": 7230
+    },
+    {
+     "yaw": 138,
+     "light": 87,
+     "eclipsed": 0,
+     "ivy": 1748
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    53879,
+    30239,
+    79908
+   ],
+   "adhesion95": 3.468,
+   "samples": 859,
+   "proposed": 80728,
+   "contact_voxels": 2531,
+   "spread": 69243,
+   "detached_rejected": 937,
+   "overlap": 4131,
+   "protected": 6723,
+   "portals_before": 5936,
+   "windows_before": 1358,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 413,
+     "eclipsed": 117,
+     "ivy": 11595
+    },
+    {
+     "yaw": -54,
+     "light": 430,
+     "eclipsed": 94,
+     "ivy": 6982
+    },
+    {
+     "yaw": 138,
+     "light": 87,
+     "eclipsed": 0,
+     "ivy": 2237
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 110,
+   "on_rock": 0,
+   "on_house": 747,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 413,
+     "eclipsed": 112,
+     "ivy": 10704
+    },
+    {
+     "yaw": -54,
+     "light": 430,
+     "eclipsed": 86,
+     "ivy": 6357
+    },
+    {
+     "yaw": 138,
+     "light": 87,
+     "eclipsed": 0,
+     "ivy": 1557
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    53879,
+    30239,
+    79908
+   ],
+   "adhesion95": 3.443,
+   "samples": 879,
+   "proposed": 77098,
+   "contact_voxels": 2564,
+   "spread": 65761,
+   "detached_rejected": 802,
+   "overlap": 4077,
+   "protected": 6851,
+   "portals_before": 5265,
+   "windows_before": 1173,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 413,
+     "eclipsed": 47,
+     "ivy": 10976
+    },
+    {
+     "yaw": -54,
+     "light": 430,
+     "eclipsed": 75,
+     "ivy": 7312
+    },
+    {
+     "yaw": 138,
+     "light": 87,
+     "eclipsed": 0,
+     "ivy": 1948
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 110,
+   "on_rock": 0,
+   "on_house": 766,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 413,
+     "eclipsed": 47,
+     "ivy": 10976
+    },
+    {
+     "yaw": -54,
+     "light": 430,
+     "eclipsed": 75,
+     "ivy": 7312
+    },
+    {
+     "yaw": 138,
+     "light": 87,
+     "eclipsed": 0,
+     "ivy": 1948
+    }
+   ]
+  },
+  "matched": 65761
+ },
+ {
+  "method": "crag",
+  "seed": 3,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    53421,
+    23882,
+    8098
+   ],
+   "adhesion95": 3.512,
+   "samples": 1432,
+   "proposed": 133817,
+   "contact_voxels": 6261,
+   "spread": 128978,
+   "detached_rejected": 911,
+   "overlap": 2766,
+   "protected": 1207,
+   "portals_before": 1207,
+   "windows_before": 2519,
+   "windows_after": 2206,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 797,
+     "eclipsed": 212,
+     "ivy": 21134
+    },
+    {
+     "yaw": -54,
+     "light": 412,
+     "eclipsed": 194,
+     "ivy": 14412
+    },
+    {
+     "yaw": 138,
+     "light": 488,
+     "eclipsed": 0,
+     "ivy": 3820
+    }
+   ],
+   "mixed": 10,
+   "on_tree": 0,
+   "on_rock": 420,
+   "on_house": 1011,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 797,
+     "eclipsed": 179,
+     "ivy": 20176
+    },
+    {
+     "yaw": -54,
+     "light": 412,
+     "eclipsed": 190,
+     "ivy": 13847
+    },
+    {
+     "yaw": 138,
+     "light": 488,
+     "eclipsed": 0,
+     "ivy": 3475
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    53421,
+    23882,
+    8098
+   ],
+   "adhesion95": 3.506,
+   "samples": 1500,
+   "proposed": 139373,
+   "contact_voxels": 5669,
+   "spread": 136053,
+   "detached_rejected": 581,
+   "overlap": 2002,
+   "protected": 769,
+   "portals_before": 319,
+   "windows_before": 451,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 797,
+     "eclipsed": 168,
+     "ivy": 21377
+    },
+    {
+     "yaw": -54,
+     "light": 412,
+     "eclipsed": 164,
+     "ivy": 15547
+    },
+    {
+     "yaw": 138,
+     "light": 488,
+     "eclipsed": 0,
+     "ivy": 4360
+    }
+   ],
+   "mixed": 11,
+   "on_tree": 0,
+   "on_rock": 465,
+   "on_house": 1035,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 797,
+     "eclipsed": 137,
+     "ivy": 19917
+    },
+    {
+     "yaw": -54,
+     "light": 412,
+     "eclipsed": 150,
+     "ivy": 14316
+    },
+    {
+     "yaw": 138,
+     "light": 488,
+     "eclipsed": 0,
+     "ivy": 3672
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    53421,
+    23882,
+    8098
+   ],
+   "adhesion95": 3.512,
+   "samples": 1469,
+   "proposed": 132468,
+   "contact_voxels": 5667,
+   "spread": 125003,
+   "detached_rejected": 1193,
+   "overlap": 2229,
+   "protected": 4123,
+   "portals_before": 941,
+   "windows_before": 406,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 797,
+     "eclipsed": 70,
+     "ivy": 19927
+    },
+    {
+     "yaw": -54,
+     "light": 412,
+     "eclipsed": 61,
+     "ivy": 14908
+    },
+    {
+     "yaw": 138,
+     "light": 488,
+     "eclipsed": 0,
+     "ivy": 3906
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 0,
+   "on_rock": 416,
+   "on_house": 1053,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 797,
+     "eclipsed": 70,
+     "ivy": 19927
+    },
+    {
+     "yaw": -54,
+     "light": 412,
+     "eclipsed": 61,
+     "ivy": 14908
+    },
+    {
+     "yaw": 138,
+     "light": 488,
+     "eclipsed": 0,
+     "ivy": 3906
+    }
+   ]
+  },
+  "matched": 125003
+ },
+ {
+  "method": "fork",
+  "seed": 4,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    27908,
+    9155,
+    35761
+   ],
+   "adhesion95": 3.41,
+   "samples": 1195,
+   "proposed": 105277,
+   "contact_voxels": 5034,
+   "spread": 101683,
+   "detached_rejected": 302,
+   "overlap": 2943,
+   "protected": 443,
+   "portals_before": 443,
+   "windows_before": 7358,
+   "windows_after": 6529,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 953,
+     "eclipsed": 545,
+     "ivy": 14725
+    },
+    {
+     "yaw": -54,
+     "light": 457,
+     "eclipsed": 98,
+     "ivy": 8942
+    },
+    {
+     "yaw": 138,
+     "light": 855,
+     "eclipsed": 111,
+     "ivy": 5143
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 8,
+   "on_house": 1172,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 953,
+     "eclipsed": 542,
+     "ivy": 14124
+    },
+    {
+     "yaw": -54,
+     "light": 457,
+     "eclipsed": 93,
+     "ivy": 8587
+    },
+    {
+     "yaw": 138,
+     "light": 855,
+     "eclipsed": 98,
+     "ivy": 4840
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    27908,
+    9155,
+    35761
+   ],
+   "adhesion95": 3.517,
+   "samples": 1295,
+   "proposed": 120099,
+   "contact_voxels": 5160,
+   "spread": 112654,
+   "detached_rejected": 1255,
+   "overlap": 3134,
+   "protected": 3630,
+   "portals_before": 351,
+   "windows_before": 3500,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 953,
+     "eclipsed": 371,
+     "ivy": 16413
+    },
+    {
+     "yaw": -54,
+     "light": 457,
+     "eclipsed": 74,
+     "ivy": 10807
+    },
+    {
+     "yaw": 138,
+     "light": 855,
+     "eclipsed": 58,
+     "ivy": 4613
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 32,
+   "on_house": 1251,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 953,
+     "eclipsed": 290,
+     "ivy": 14772
+    },
+    {
+     "yaw": -54,
+     "light": 457,
+     "eclipsed": 58,
+     "ivy": 9491
+    },
+    {
+     "yaw": 138,
+     "light": 855,
+     "eclipsed": 56,
+     "ivy": 4104
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    27908,
+    9155,
+    35761
+   ],
+   "adhesion95": 3.55,
+   "samples": 1193,
+   "proposed": 110052,
+   "contact_voxels": 4303,
+   "spread": 98624,
+   "detached_rejected": 1345,
+   "overlap": 2887,
+   "protected": 7690,
+   "portals_before": 345,
+   "windows_before": 3102,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 953,
+     "eclipsed": 188,
+     "ivy": 15325
+    },
+    {
+     "yaw": -54,
+     "light": 457,
+     "eclipsed": 31,
+     "ivy": 10297
+    },
+    {
+     "yaw": 138,
+     "light": 855,
+     "eclipsed": 65,
+     "ivy": 4583
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 39,
+   "on_house": 1142,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 953,
+     "eclipsed": 188,
+     "ivy": 15325
+    },
+    {
+     "yaw": -54,
+     "light": 457,
+     "eclipsed": 31,
+     "ivy": 10297
+    },
+    {
+     "yaw": 138,
+     "light": 855,
+     "eclipsed": 65,
+     "ivy": 4583
+    }
+   ]
+  },
+  "matched": 98624
+ },
+ {
+  "method": "court",
+  "seed": 4,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    25172,
+    45772,
+    12454
+   ],
+   "adhesion95": 3.575,
+   "samples": 1228,
+   "proposed": 151965,
+   "contact_voxels": 5366,
+   "spread": 148111,
+   "detached_rejected": 178,
+   "overlap": 3483,
+   "protected": 233,
+   "portals_before": 233,
+   "windows_before": 10248,
+   "windows_after": 9077,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1405,
+     "eclipsed": 628,
+     "ivy": 16577
+    },
+    {
+     "yaw": -54,
+     "light": 1087,
+     "eclipsed": 485,
+     "ivy": 16898
+    },
+    {
+     "yaw": 138,
+     "light": 1038,
+     "eclipsed": 20,
+     "ivy": 4076
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 8,
+   "on_house": 1204,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1405,
+     "eclipsed": 578,
+     "ivy": 15372
+    },
+    {
+     "yaw": -54,
+     "light": 1087,
+     "eclipsed": 461,
+     "ivy": 16090
+    },
+    {
+     "yaw": 138,
+     "light": 1038,
+     "eclipsed": 20,
+     "ivy": 3779
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    25172,
+    45772,
+    12454
+   ],
+   "adhesion95": 3.547,
+   "samples": 1378,
+   "proposed": 152938,
+   "contact_voxels": 5357,
+   "spread": 145905,
+   "detached_rejected": 545,
+   "overlap": 3860,
+   "protected": 2905,
+   "portals_before": 151,
+   "windows_before": 2833,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1405,
+     "eclipsed": 262,
+     "ivy": 15723
+    },
+    {
+     "yaw": -54,
+     "light": 1087,
+     "eclipsed": 218,
+     "ivy": 14555
+    },
+    {
+     "yaw": 138,
+     "light": 1038,
+     "eclipsed": 27,
+     "ivy": 4919
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 0,
+   "on_rock": 43,
+   "on_house": 1334,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1405,
+     "eclipsed": 246,
+     "ivy": 14700
+    },
+    {
+     "yaw": -54,
+     "light": 1087,
+     "eclipsed": 196,
+     "ivy": 13826
+    },
+    {
+     "yaw": 138,
+     "light": 1038,
+     "eclipsed": 27,
+     "ivy": 4730
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    25172,
+    45772,
+    12454
+   ],
+   "adhesion95": 3.552,
+   "samples": 1379,
+   "proposed": 154186,
+   "contact_voxels": 5333,
+   "spread": 140008,
+   "detached_rejected": 606,
+   "overlap": 4250,
+   "protected": 9663,
+   "portals_before": 139,
+   "windows_before": 3082,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1405,
+     "eclipsed": 210,
+     "ivy": 14933
+    },
+    {
+     "yaw": -54,
+     "light": 1087,
+     "eclipsed": 137,
+     "ivy": 14840
+    },
+    {
+     "yaw": 138,
+     "light": 1038,
+     "eclipsed": 26,
+     "ivy": 5277
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 0,
+   "on_rock": 43,
+   "on_house": 1335,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1405,
+     "eclipsed": 210,
+     "ivy": 14933
+    },
+    {
+     "yaw": -54,
+     "light": 1087,
+     "eclipsed": 137,
+     "ivy": 14840
+    },
+    {
+     "yaw": 138,
+     "light": 1038,
+     "eclipsed": 26,
+     "ivy": 5277
+    }
+   ]
+  },
+  "matched": 140008
+ },
+ {
+  "method": "delta",
+  "seed": 4,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    26082,
+    12171,
+    38356
+   ],
+   "adhesion95": 3.581,
+   "samples": 1269,
+   "proposed": 99715,
+   "contact_voxels": 4989,
+   "spread": 96603,
+   "detached_rejected": 141,
+   "overlap": 2602,
+   "protected": 556,
+   "portals_before": 556,
+   "windows_before": 4570,
+   "windows_after": 3948,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1070,
+     "eclipsed": 379,
+     "ivy": 15227
+    },
+    {
+     "yaw": -54,
+     "light": 1127,
+     "eclipsed": 194,
+     "ivy": 13387
+    },
+    {
+     "yaw": 138,
+     "light": 1149,
+     "eclipsed": 3,
+     "ivy": 3603
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 5,
+   "on_house": 1256,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1070,
+     "eclipsed": 355,
+     "ivy": 13851
+    },
+    {
+     "yaw": -54,
+     "light": 1127,
+     "eclipsed": 178,
+     "ivy": 12156
+    },
+    {
+     "yaw": 138,
+     "light": 1149,
+     "eclipsed": 3,
+     "ivy": 3102
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    26082,
+    12171,
+    38356
+   ],
+   "adhesion95": 3.58,
+   "samples": 1183,
+   "proposed": 92099,
+   "contact_voxels": 4244,
+   "spread": 87437,
+   "detached_rejected": 122,
+   "overlap": 2327,
+   "protected": 2821,
+   "portals_before": 192,
+   "windows_before": 2759,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1070,
+     "eclipsed": 260,
+     "ivy": 14822
+    },
+    {
+     "yaw": -54,
+     "light": 1127,
+     "eclipsed": 87,
+     "ivy": 12537
+    },
+    {
+     "yaw": 138,
+     "light": 1149,
+     "eclipsed": 8,
+     "ivy": 3429
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 11,
+   "on_house": 1168,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1070,
+     "eclipsed": 260,
+     "ivy": 14822
+    },
+    {
+     "yaw": -54,
+     "light": 1127,
+     "eclipsed": 87,
+     "ivy": 12537
+    },
+    {
+     "yaw": 138,
+     "light": 1149,
+     "eclipsed": 8,
+     "ivy": 3429
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    26082,
+    12171,
+    38356
+   ],
+   "adhesion95": 3.516,
+   "samples": 1297,
+   "proposed": 97756,
+   "contact_voxels": 4640,
+   "spread": 89530,
+   "detached_rejected": 233,
+   "overlap": 2127,
+   "protected": 6264,
+   "portals_before": 497,
+   "windows_before": 2206,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1070,
+     "eclipsed": 101,
+     "ivy": 16257
+    },
+    {
+     "yaw": -54,
+     "light": 1127,
+     "eclipsed": 23,
+     "ivy": 12115
+    },
+    {
+     "yaw": 138,
+     "light": 1149,
+     "eclipsed": 15,
+     "ivy": 4055
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 43,
+   "on_house": 1250,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1070,
+     "eclipsed": 97,
+     "ivy": 15653
+    },
+    {
+     "yaw": -54,
+     "light": 1127,
+     "eclipsed": 23,
+     "ivy": 11650
+    },
+    {
+     "yaw": 138,
+     "light": 1149,
+     "eclipsed": 15,
+     "ivy": 3777
+    }
+   ]
+  },
+  "matched": 87437
+ },
+ {
+  "method": "span",
+  "seed": 4,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    16328,
+    40358,
+    22561
+   ],
+   "adhesion95": 3.464,
+   "samples": 1536,
+   "proposed": 126999,
+   "contact_voxels": 6277,
+   "spread": 122315,
+   "detached_rejected": 180,
+   "overlap": 3799,
+   "protected": 755,
+   "portals_before": 755,
+   "windows_before": 3296,
+   "windows_after": 2882,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1155,
+     "eclipsed": 420,
+     "ivy": 17780
+    },
+    {
+     "yaw": -54,
+     "light": 1009,
+     "eclipsed": 231,
+     "ivy": 16851
+    },
+    {
+     "yaw": 138,
+     "light": 475,
+     "eclipsed": 49,
+     "ivy": 4706
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 126,
+   "on_house": 1403,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1155,
+     "eclipsed": 337,
+     "ivy": 16074
+    },
+    {
+     "yaw": -54,
+     "light": 1009,
+     "eclipsed": 194,
+     "ivy": 14815
+    },
+    {
+     "yaw": 138,
+     "light": 475,
+     "eclipsed": 44,
+     "ivy": 3948
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    16328,
+    40358,
+    22561
+   ],
+   "adhesion95": 3.431,
+   "samples": 1574,
+   "proposed": 126469,
+   "contact_voxels": 6068,
+   "spread": 121138,
+   "detached_rejected": 128,
+   "overlap": 4378,
+   "protected": 984,
+   "portals_before": 0,
+   "windows_before": 984,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1155,
+     "eclipsed": 210,
+     "ivy": 16921
+    },
+    {
+     "yaw": -54,
+     "light": 1009,
+     "eclipsed": 204,
+     "ivy": 15321
+    },
+    {
+     "yaw": 138,
+     "light": 475,
+     "eclipsed": 22,
+     "ivy": 4384
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 185,
+   "on_house": 1389,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1155,
+     "eclipsed": 129,
+     "ivy": 15325
+    },
+    {
+     "yaw": -54,
+     "light": 1009,
+     "eclipsed": 166,
+     "ivy": 13772
+    },
+    {
+     "yaw": 138,
+     "light": 475,
+     "eclipsed": 22,
+     "ivy": 3843
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    16328,
+    40358,
+    22561
+   ],
+   "adhesion95": 3.449,
+   "samples": 1483,
+   "proposed": 119636,
+   "contact_voxels": 6144,
+   "spread": 108745,
+   "detached_rejected": 344,
+   "overlap": 5278,
+   "protected": 5720,
+   "portals_before": 0,
+   "windows_before": 1498,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1155,
+     "eclipsed": 80,
+     "ivy": 15639
+    },
+    {
+     "yaw": -54,
+     "light": 1009,
+     "eclipsed": 148,
+     "ivy": 14202
+    },
+    {
+     "yaw": 138,
+     "light": 475,
+     "eclipsed": 22,
+     "ivy": 4493
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 185,
+   "on_house": 1298,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1155,
+     "eclipsed": 80,
+     "ivy": 15639
+    },
+    {
+     "yaw": -54,
+     "light": 1009,
+     "eclipsed": 148,
+     "ivy": 14202
+    },
+    {
+     "yaw": 138,
+     "light": 475,
+     "eclipsed": 22,
+     "ivy": 4493
+    }
+   ]
+  },
+  "matched": 108745
+ },
+ {
+  "method": "perch",
+  "seed": 4,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    45079,
+    65652,
+    25579
+   ],
+   "adhesion95": 3.516,
+   "samples": 1124,
+   "proposed": 105954,
+   "contact_voxels": 4260,
+   "spread": 100058,
+   "detached_rejected": 198,
+   "overlap": 3955,
+   "protected": 1831,
+   "portals_before": 1831,
+   "windows_before": 3720,
+   "windows_after": 3444,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 492,
+     "eclipsed": 216,
+     "ivy": 10379
+    },
+    {
+     "yaw": -54,
+     "light": 390,
+     "eclipsed": 162,
+     "ivy": 10645
+    },
+    {
+     "yaw": 138,
+     "light": 179,
+     "eclipsed": 13,
+     "ivy": 1477
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 41,
+   "on_rock": 0,
+   "on_house": 1077,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 492,
+     "eclipsed": 194,
+     "ivy": 9370
+    },
+    {
+     "yaw": -54,
+     "light": 390,
+     "eclipsed": 152,
+     "ivy": 9477
+    },
+    {
+     "yaw": 138,
+     "light": 179,
+     "eclipsed": 13,
+     "ivy": 1232
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    45079,
+    65652,
+    25579
+   ],
+   "adhesion95": 3.601,
+   "samples": 1054,
+   "proposed": 95610,
+   "contact_voxels": 3483,
+   "spread": 89210,
+   "detached_rejected": 217,
+   "overlap": 3305,
+   "protected": 3148,
+   "portals_before": 1866,
+   "windows_before": 1300,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 492,
+     "eclipsed": 154,
+     "ivy": 9243
+    },
+    {
+     "yaw": -54,
+     "light": 390,
+     "eclipsed": 78,
+     "ivy": 9071
+    },
+    {
+     "yaw": 138,
+     "light": 179,
+     "eclipsed": 9,
+     "ivy": 1246
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 19,
+   "on_rock": 0,
+   "on_house": 1033,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 492,
+     "eclipsed": 154,
+     "ivy": 9243
+    },
+    {
+     "yaw": -54,
+     "light": 390,
+     "eclipsed": 78,
+     "ivy": 9071
+    },
+    {
+     "yaw": 138,
+     "light": 179,
+     "eclipsed": 9,
+     "ivy": 1246
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    45079,
+    65652,
+    25579
+   ],
+   "adhesion95": 3.584,
+   "samples": 1123,
+   "proposed": 101014,
+   "contact_voxels": 3723,
+   "spread": 90222,
+   "detached_rejected": 209,
+   "overlap": 4647,
+   "protected": 6356,
+   "portals_before": 1538,
+   "windows_before": 1625,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 492,
+     "eclipsed": 65,
+     "ivy": 9167
+    },
+    {
+     "yaw": -54,
+     "light": 390,
+     "eclipsed": 50,
+     "ivy": 9825
+    },
+    {
+     "yaw": 138,
+     "light": 179,
+     "eclipsed": 3,
+     "ivy": 1063
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 24,
+   "on_rock": 0,
+   "on_house": 1095,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 492,
+     "eclipsed": 59,
+     "ivy": 9066
+    },
+    {
+     "yaw": -54,
+     "light": 390,
+     "eclipsed": 50,
+     "ivy": 9581
+    },
+    {
+     "yaw": 138,
+     "light": 179,
+     "eclipsed": 3,
+     "ivy": 1056
+    }
+   ]
+  },
+  "matched": 89210
+ },
+ {
+  "method": "crag",
+  "seed": 4,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    37859,
+    65830,
+    65312
+   ],
+   "adhesion95": 3.45,
+   "samples": 1612,
+   "proposed": 177637,
+   "contact_voxels": 6946,
+   "spread": 173322,
+   "detached_rejected": 144,
+   "overlap": 4171,
+   "protected": 0,
+   "portals_before": 0,
+   "windows_before": 5078,
+   "windows_after": 4708,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 939,
+     "eclipsed": 516,
+     "ivy": 23082
+    },
+    {
+     "yaw": -54,
+     "light": 1023,
+     "eclipsed": 287,
+     "ivy": 18694
+    },
+    {
+     "yaw": 138,
+     "light": 1403,
+     "eclipsed": 102,
+     "ivy": 6055
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 0,
+   "on_rock": 445,
+   "on_house": 1165,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 939,
+     "eclipsed": 448,
+     "ivy": 20048
+    },
+    {
+     "yaw": -54,
+     "light": 1023,
+     "eclipsed": 254,
+     "ivy": 16661
+    },
+    {
+     "yaw": 138,
+     "light": 1403,
+     "eclipsed": 66,
+     "ivy": 4965
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    37859,
+    65830,
+    65312
+   ],
+   "adhesion95": 3.542,
+   "samples": 1447,
+   "proposed": 168780,
+   "contact_voxels": 5667,
+   "spread": 163017,
+   "detached_rejected": 103,
+   "overlap": 4163,
+   "protected": 1659,
+   "portals_before": 0,
+   "windows_before": 1659,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 939,
+     "eclipsed": 519,
+     "ivy": 23789
+    },
+    {
+     "yaw": -54,
+     "light": 1023,
+     "eclipsed": 194,
+     "ivy": 18859
+    },
+    {
+     "yaw": 138,
+     "light": 1403,
+     "eclipsed": 31,
+     "ivy": 3826
+    }
+   ],
+   "mixed": 8,
+   "on_tree": 0,
+   "on_rock": 423,
+   "on_house": 1024,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 939,
+     "eclipsed": 452,
+     "ivy": 20889
+    },
+    {
+     "yaw": -54,
+     "light": 1023,
+     "eclipsed": 130,
+     "ivy": 17011
+    },
+    {
+     "yaw": 138,
+     "light": 1403,
+     "eclipsed": 7,
+     "ivy": 3460
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    37859,
+    65830,
+    65312
+   ],
+   "adhesion95": 3.553,
+   "samples": 1450,
+   "proposed": 160231,
+   "contact_voxels": 5725,
+   "spread": 140750,
+   "detached_rejected": 594,
+   "overlap": 4468,
+   "protected": 14688,
+   "portals_before": 0,
+   "windows_before": 2004,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 939,
+     "eclipsed": 180,
+     "ivy": 20321
+    },
+    {
+     "yaw": -54,
+     "light": 1023,
+     "eclipsed": 110,
+     "ivy": 17811
+    },
+    {
+     "yaw": 138,
+     "light": 1403,
+     "eclipsed": 22,
+     "ivy": 3640
+    }
+   ],
+   "mixed": 7,
+   "on_tree": 0,
+   "on_rock": 420,
+   "on_house": 1030,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 939,
+     "eclipsed": 180,
+     "ivy": 20321
+    },
+    {
+     "yaw": -54,
+     "light": 1023,
+     "eclipsed": 110,
+     "ivy": 17811
+    },
+    {
+     "yaw": 138,
+     "light": 1403,
+     "eclipsed": 22,
+     "ivy": 3640
+    }
+   ]
+  },
+  "matched": 140750
+ },
+ {
+  "method": "fork",
+  "seed": 5,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    29692,
+    43675,
+    15301
+   ],
+   "adhesion95": 3.453,
+   "samples": 949,
+   "proposed": 106487,
+   "contact_voxels": 3994,
+   "spread": 100208,
+   "detached_rejected": 197,
+   "overlap": 3202,
+   "protected": 3129,
+   "portals_before": 3129,
+   "windows_before": 4332,
+   "windows_after": 3201,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 537,
+     "eclipsed": 301,
+     "ivy": 12894
+    },
+    {
+     "yaw": -54,
+     "light": 644,
+     "eclipsed": 122,
+     "ivy": 9337
+    },
+    {
+     "yaw": 138,
+     "light": 854,
+     "eclipsed": 36,
+     "ivy": 5457
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 54,
+   "on_house": 885,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 537,
+     "eclipsed": 223,
+     "ivy": 11918
+    },
+    {
+     "yaw": -54,
+     "light": 644,
+     "eclipsed": 98,
+     "ivy": 8561
+    },
+    {
+     "yaw": 138,
+     "light": 854,
+     "eclipsed": 36,
+     "ivy": 5151
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    29692,
+    43675,
+    15301
+   ],
+   "adhesion95": 3.486,
+   "samples": 994,
+   "proposed": 96665,
+   "contact_voxels": 3578,
+   "spread": 90973,
+   "detached_rejected": 69,
+   "overlap": 3526,
+   "protected": 3089,
+   "portals_before": 1598,
+   "windows_before": 2087,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 537,
+     "eclipsed": 72,
+     "ivy": 13477
+    },
+    {
+     "yaw": -54,
+     "light": 644,
+     "eclipsed": 28,
+     "ivy": 9991
+    },
+    {
+     "yaw": 138,
+     "light": 854,
+     "eclipsed": 51,
+     "ivy": 6335
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 157,
+   "on_house": 831,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 537,
+     "eclipsed": 72,
+     "ivy": 13221
+    },
+    {
+     "yaw": -54,
+     "light": 644,
+     "eclipsed": 28,
+     "ivy": 9672
+    },
+    {
+     "yaw": 138,
+     "light": 854,
+     "eclipsed": 51,
+     "ivy": 6167
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    29692,
+    43675,
+    15301
+   ],
+   "adhesion95": 3.486,
+   "samples": 994,
+   "proposed": 96665,
+   "contact_voxels": 3546,
+   "spread": 89665,
+   "detached_rejected": 58,
+   "overlap": 3526,
+   "protected": 4414,
+   "portals_before": 1598,
+   "windows_before": 2087,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 537,
+     "eclipsed": 62,
+     "ivy": 13235
+    },
+    {
+     "yaw": -54,
+     "light": 644,
+     "eclipsed": 25,
+     "ivy": 9901
+    },
+    {
+     "yaw": 138,
+     "light": 854,
+     "eclipsed": 51,
+     "ivy": 6263
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 157,
+   "on_house": 831,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 537,
+     "eclipsed": 62,
+     "ivy": 13235
+    },
+    {
+     "yaw": -54,
+     "light": 644,
+     "eclipsed": 25,
+     "ivy": 9901
+    },
+    {
+     "yaw": 138,
+     "light": 854,
+     "eclipsed": 51,
+     "ivy": 6263
+    }
+   ]
+  },
+  "matched": 89665
+ },
+ {
+  "method": "court",
+  "seed": 5,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    41394,
+    19798,
+    44821
+   ],
+   "adhesion95": 3.482,
+   "samples": 1340,
+   "proposed": 109842,
+   "contact_voxels": 4857,
+   "spread": 106525,
+   "detached_rejected": 168,
+   "overlap": 2284,
+   "protected": 1038,
+   "portals_before": 1038,
+   "windows_before": 4776,
+   "windows_after": 3980,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1758,
+     "eclipsed": 434,
+     "ivy": 15924
+    },
+    {
+     "yaw": -54,
+     "light": 1803,
+     "eclipsed": 331,
+     "ivy": 12520
+    },
+    {
+     "yaw": 138,
+     "light": 1330,
+     "eclipsed": 23,
+     "ivy": 4791
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 97,
+   "on_house": 1233,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1758,
+     "eclipsed": 433,
+     "ivy": 15540
+    },
+    {
+     "yaw": -54,
+     "light": 1803,
+     "eclipsed": 299,
+     "ivy": 12190
+    },
+    {
+     "yaw": 138,
+     "light": 1330,
+     "eclipsed": 23,
+     "ivy": 4686
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    41394,
+    19798,
+    44821
+   ],
+   "adhesion95": 3.55,
+   "samples": 1312,
+   "proposed": 110055,
+   "contact_voxels": 4684,
+   "spread": 105114,
+   "detached_rejected": 247,
+   "overlap": 2356,
+   "protected": 2653,
+   "portals_before": 712,
+   "windows_before": 2256,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1758,
+     "eclipsed": 419,
+     "ivy": 16162
+    },
+    {
+     "yaw": -54,
+     "light": 1803,
+     "eclipsed": 245,
+     "ivy": 11471
+    },
+    {
+     "yaw": 138,
+     "light": 1330,
+     "eclipsed": 55,
+     "ivy": 4591
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 104,
+   "on_house": 1204,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1758,
+     "eclipsed": 419,
+     "ivy": 16162
+    },
+    {
+     "yaw": -54,
+     "light": 1803,
+     "eclipsed": 245,
+     "ivy": 11471
+    },
+    {
+     "yaw": 138,
+     "light": 1330,
+     "eclipsed": 55,
+     "ivy": 4591
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    41394,
+    19798,
+    44821
+   ],
+   "adhesion95": 3.507,
+   "samples": 1388,
+   "proposed": 117326,
+   "contact_voxels": 4782,
+   "spread": 106820,
+   "detached_rejected": 359,
+   "overlap": 2297,
+   "protected": 8234,
+   "portals_before": 1136,
+   "windows_before": 2040,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1758,
+     "eclipsed": 189,
+     "ivy": 16357
+    },
+    {
+     "yaw": -54,
+     "light": 1803,
+     "eclipsed": 83,
+     "ivy": 12368
+    },
+    {
+     "yaw": 138,
+     "light": 1330,
+     "eclipsed": 36,
+     "ivy": 4826
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 106,
+   "on_house": 1278,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1758,
+     "eclipsed": 179,
+     "ivy": 15830
+    },
+    {
+     "yaw": -54,
+     "light": 1803,
+     "eclipsed": 83,
+     "ivy": 12107
+    },
+    {
+     "yaw": 138,
+     "light": 1330,
+     "eclipsed": 24,
+     "ivy": 4723
+    }
+   ]
+  },
+  "matched": 105114
+ },
+ {
+  "method": "delta",
+  "seed": 5,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    24299,
+    35054,
+    8783
+   ],
+   "adhesion95": 3.517,
+   "samples": 1073,
+   "proposed": 96835,
+   "contact_voxels": 4486,
+   "spread": 89735,
+   "detached_rejected": 90,
+   "overlap": 4350,
+   "protected": 3554,
+   "portals_before": 3554,
+   "windows_before": 4210,
+   "windows_after": 3293,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1216,
+     "eclipsed": 275,
+     "ivy": 13603
+    },
+    {
+     "yaw": -54,
+     "light": 1315,
+     "eclipsed": 159,
+     "ivy": 13722
+    },
+    {
+     "yaw": 138,
+     "light": 1434,
+     "eclipsed": 0,
+     "ivy": 3872
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 64,
+   "on_house": 994,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1216,
+     "eclipsed": 230,
+     "ivy": 11992
+    },
+    {
+     "yaw": -54,
+     "light": 1315,
+     "eclipsed": 148,
+     "ivy": 12165
+    },
+    {
+     "yaw": 138,
+     "light": 1434,
+     "eclipsed": 0,
+     "ivy": 3231
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    24299,
+    35054,
+    8783
+   ],
+   "adhesion95": 3.553,
+   "samples": 1074,
+   "proposed": 86235,
+   "contact_voxels": 4157,
+   "spread": 78972,
+   "detached_rejected": 119,
+   "overlap": 3800,
+   "protected": 3836,
+   "portals_before": 2392,
+   "windows_before": 1669,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1216,
+     "eclipsed": 164,
+     "ivy": 11174
+    },
+    {
+     "yaw": -54,
+     "light": 1315,
+     "eclipsed": 149,
+     "ivy": 12395
+    },
+    {
+     "yaw": 138,
+     "light": 1434,
+     "eclipsed": 0,
+     "ivy": 3414
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 78,
+   "on_house": 990,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1216,
+     "eclipsed": 164,
+     "ivy": 11174
+    },
+    {
+     "yaw": -54,
+     "light": 1315,
+     "eclipsed": 149,
+     "ivy": 12395
+    },
+    {
+     "yaw": 138,
+     "light": 1434,
+     "eclipsed": 0,
+     "ivy": 3414
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    24299,
+    35054,
+    8783
+   ],
+   "adhesion95": 3.568,
+   "samples": 1131,
+   "proposed": 97934,
+   "contact_voxels": 4411,
+   "spread": 86285,
+   "detached_rejected": 254,
+   "overlap": 3633,
+   "protected": 8408,
+   "portals_before": 2295,
+   "windows_before": 1466,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1216,
+     "eclipsed": 106,
+     "ivy": 12843
+    },
+    {
+     "yaw": -54,
+     "light": 1315,
+     "eclipsed": 27,
+     "ivy": 12537
+    },
+    {
+     "yaw": 138,
+     "light": 1434,
+     "eclipsed": 0,
+     "ivy": 4383
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 79,
+   "on_house": 1048,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1216,
+     "eclipsed": 98,
+     "ivy": 11767
+    },
+    {
+     "yaw": -54,
+     "light": 1315,
+     "eclipsed": 19,
+     "ivy": 11219
+    },
+    {
+     "yaw": 138,
+     "light": 1434,
+     "eclipsed": 0,
+     "ivy": 3708
+    }
+   ]
+  },
+  "matched": 78972
+ },
+ {
+  "method": "span",
+  "seed": 5,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    13236,
+    27465,
+    2923
+   ],
+   "adhesion95": 3.51,
+   "samples": 1180,
+   "proposed": 107356,
+   "contact_voxels": 4518,
+   "spread": 103730,
+   "detached_rejected": 84,
+   "overlap": 2646,
+   "protected": 1082,
+   "portals_before": 1082,
+   "windows_before": 4321,
+   "windows_after": 3581,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 929,
+     "eclipsed": 286,
+     "ivy": 13925
+    },
+    {
+     "yaw": -54,
+     "light": 459,
+     "eclipsed": 232,
+     "ivy": 13001
+    },
+    {
+     "yaw": 138,
+     "light": 901,
+     "eclipsed": 0,
+     "ivy": 1722
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 34,
+   "on_house": 1131,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 929,
+     "eclipsed": 247,
+     "ivy": 12315
+    },
+    {
+     "yaw": -54,
+     "light": 459,
+     "eclipsed": 223,
+     "ivy": 11378
+    },
+    {
+     "yaw": 138,
+     "light": 901,
+     "eclipsed": 0,
+     "ivy": 1271
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    13236,
+    27465,
+    2923
+   ],
+   "adhesion95": 3.643,
+   "samples": 1062,
+   "proposed": 89505,
+   "contact_voxels": 3304,
+   "spread": 85758,
+   "detached_rejected": 216,
+   "overlap": 1981,
+   "protected": 1859,
+   "portals_before": 199,
+   "windows_before": 1837,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 929,
+     "eclipsed": 252,
+     "ivy": 11982
+    },
+    {
+     "yaw": -54,
+     "light": 459,
+     "eclipsed": 197,
+     "ivy": 11261
+    },
+    {
+     "yaw": 138,
+     "light": 901,
+     "eclipsed": 1,
+     "ivy": 1940
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 20,
+   "on_house": 1038,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 929,
+     "eclipsed": 252,
+     "ivy": 11982
+    },
+    {
+     "yaw": -54,
+     "light": 459,
+     "eclipsed": 197,
+     "ivy": 11261
+    },
+    {
+     "yaw": 138,
+     "light": 901,
+     "eclipsed": 1,
+     "ivy": 1940
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    13236,
+    27465,
+    2923
+   ],
+   "adhesion95": 3.62,
+   "samples": 1153,
+   "proposed": 101749,
+   "contact_voxels": 3992,
+   "spread": 94693,
+   "detached_rejected": 385,
+   "overlap": 2084,
+   "protected": 4749,
+   "portals_before": 221,
+   "windows_before": 1244,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 929,
+     "eclipsed": 86,
+     "ivy": 12792
+    },
+    {
+     "yaw": -54,
+     "light": 459,
+     "eclipsed": 200,
+     "ivy": 12001
+    },
+    {
+     "yaw": 138,
+     "light": 901,
+     "eclipsed": 2,
+     "ivy": 2011
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 20,
+   "on_house": 1129,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 929,
+     "eclipsed": 72,
+     "ivy": 12032
+    },
+    {
+     "yaw": -54,
+     "light": 459,
+     "eclipsed": 173,
+     "ivy": 11184
+    },
+    {
+     "yaw": 138,
+     "light": 901,
+     "eclipsed": 2,
+     "ivy": 1836
+    }
+   ]
+  },
+  "matched": 85758
+ },
+ {
+  "method": "perch",
+  "seed": 5,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    39311,
+    73215,
+    47790
+   ],
+   "adhesion95": 3.562,
+   "samples": 1087,
+   "proposed": 118235,
+   "contact_voxels": 4969,
+   "spread": 107858,
+   "detached_rejected": 194,
+   "overlap": 8046,
+   "protected": 2226,
+   "portals_before": 2226,
+   "windows_before": 3946,
+   "windows_after": 3482,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 337,
+     "eclipsed": 185,
+     "ivy": 9031
+    },
+    {
+     "yaw": -54,
+     "light": 326,
+     "eclipsed": 110,
+     "ivy": 9887
+    },
+    {
+     "yaw": 138,
+     "light": 221,
+     "eclipsed": 50,
+     "ivy": 3800
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 49,
+   "on_rock": 0,
+   "on_house": 1036,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 337,
+     "eclipsed": 170,
+     "ivy": 8060
+    },
+    {
+     "yaw": -54,
+     "light": 326,
+     "eclipsed": 110,
+     "ivy": 9070
+    },
+    {
+     "yaw": 138,
+     "light": 221,
+     "eclipsed": 50,
+     "ivy": 3250
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    39311,
+    73215,
+    47790
+   ],
+   "adhesion95": 3.548,
+   "samples": 1090,
+   "proposed": 117974,
+   "contact_voxels": 4526,
+   "spread": 105191,
+   "detached_rejected": 1236,
+   "overlap": 9306,
+   "protected": 2426,
+   "portals_before": 1171,
+   "windows_before": 1255,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 337,
+     "eclipsed": 114,
+     "ivy": 9705
+    },
+    {
+     "yaw": -54,
+     "light": 326,
+     "eclipsed": 55,
+     "ivy": 9207
+    },
+    {
+     "yaw": 138,
+     "light": 221,
+     "eclipsed": 15,
+     "ivy": 4401
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 44,
+   "on_rock": 0,
+   "on_house": 1046,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 337,
+     "eclipsed": 114,
+     "ivy": 8848
+    },
+    {
+     "yaw": -54,
+     "light": 326,
+     "eclipsed": 48,
+     "ivy": 8389
+    },
+    {
+     "yaw": 138,
+     "light": 221,
+     "eclipsed": 15,
+     "ivy": 3851
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    39311,
+    73215,
+    47790
+   ],
+   "adhesion95": 3.534,
+   "samples": 1113,
+   "proposed": 111365,
+   "contact_voxels": 4426,
+   "spread": 96997,
+   "detached_rejected": 253,
+   "overlap": 8939,
+   "protected": 5489,
+   "portals_before": 1205,
+   "windows_before": 961,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 337,
+     "eclipsed": 44,
+     "ivy": 9053
+    },
+    {
+     "yaw": -54,
+     "light": 326,
+     "eclipsed": 61,
+     "ivy": 8891
+    },
+    {
+     "yaw": 138,
+     "light": 221,
+     "eclipsed": 19,
+     "ivy": 3439
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 31,
+   "on_rock": 0,
+   "on_house": 1082,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 337,
+     "eclipsed": 44,
+     "ivy": 9053
+    },
+    {
+     "yaw": -54,
+     "light": 326,
+     "eclipsed": 61,
+     "ivy": 8891
+    },
+    {
+     "yaw": 138,
+     "light": 221,
+     "eclipsed": 19,
+     "ivy": 3439
+    }
+   ]
+  },
+  "matched": 96997
+ },
+ {
+  "method": "crag",
+  "seed": 5,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    24952,
+    4805,
+    57444
+   ],
+   "adhesion95": 3.585,
+   "samples": 1476,
+   "proposed": 119342,
+   "contact_voxels": 5979,
+   "spread": 116267,
+   "detached_rejected": 197,
+   "overlap": 2613,
+   "protected": 265,
+   "portals_before": 265,
+   "windows_before": 6644,
+   "windows_after": 6178,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1008,
+     "eclipsed": 392,
+     "ivy": 14138
+    },
+    {
+     "yaw": -54,
+     "light": 1321,
+     "eclipsed": 484,
+     "ivy": 17252
+    },
+    {
+     "yaw": 138,
+     "light": 1130,
+     "eclipsed": 152,
+     "ivy": 6532
+    }
+   ],
+   "mixed": 7,
+   "on_tree": 0,
+   "on_rock": 318,
+   "on_house": 1153,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1008,
+     "eclipsed": 392,
+     "ivy": 14138
+    },
+    {
+     "yaw": -54,
+     "light": 1321,
+     "eclipsed": 484,
+     "ivy": 17252
+    },
+    {
+     "yaw": 138,
+     "light": 1130,
+     "eclipsed": 152,
+     "ivy": 6532
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    24952,
+    4805,
+    57444
+   ],
+   "adhesion95": 3.546,
+   "samples": 1512,
+   "proposed": 124692,
+   "contact_voxels": 5224,
+   "spread": 120642,
+   "detached_rejected": 342,
+   "overlap": 2087,
+   "protected": 1784,
+   "portals_before": 110,
+   "windows_before": 1674,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1008,
+     "eclipsed": 161,
+     "ivy": 16016
+    },
+    {
+     "yaw": -54,
+     "light": 1321,
+     "eclipsed": 310,
+     "ivy": 17607
+    },
+    {
+     "yaw": 138,
+     "light": 1130,
+     "eclipsed": 44,
+     "ivy": 5537
+    }
+   ],
+   "mixed": 8,
+   "on_tree": 0,
+   "on_rock": 373,
+   "on_house": 1139,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1008,
+     "eclipsed": 149,
+     "ivy": 15172
+    },
+    {
+     "yaw": -54,
+     "light": 1321,
+     "eclipsed": 253,
+     "ivy": 16858
+    },
+    {
+     "yaw": 138,
+     "light": 1130,
+     "eclipsed": 41,
+     "ivy": 5021
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    24952,
+    4805,
+    57444
+   ],
+   "adhesion95": 3.575,
+   "samples": 1634,
+   "proposed": 135212,
+   "contact_voxels": 5849,
+   "spread": 119388,
+   "detached_rejected": 916,
+   "overlap": 2863,
+   "protected": 12499,
+   "portals_before": 1,
+   "windows_before": 2307,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1008,
+     "eclipsed": 85,
+     "ivy": 14884
+    },
+    {
+     "yaw": -54,
+     "light": 1321,
+     "eclipsed": 177,
+     "ivy": 17277
+    },
+    {
+     "yaw": 138,
+     "light": 1130,
+     "eclipsed": 20,
+     "ivy": 6931
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 0,
+   "on_rock": 418,
+   "on_house": 1216,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1008,
+     "eclipsed": 76,
+     "ivy": 14414
+    },
+    {
+     "yaw": -54,
+     "light": 1321,
+     "eclipsed": 174,
+     "ivy": 16742
+    },
+    {
+     "yaw": 138,
+     "light": 1130,
+     "eclipsed": 20,
+     "ivy": 6547
+    }
+   ]
+  },
+  "matched": 116267
+ },
+ {
+  "method": "fork",
+  "seed": 6,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    23656,
+    12264,
+    31435
+   ],
+   "adhesion95": 3.466,
+   "samples": 860,
+   "proposed": 68464,
+   "contact_voxels": 3708,
+   "spread": 65048,
+   "detached_rejected": 113,
+   "overlap": 2811,
+   "protected": 999,
+   "portals_before": 999,
+   "windows_before": 3588,
+   "windows_after": 2924,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 371,
+     "eclipsed": 125,
+     "ivy": 8008
+    },
+    {
+     "yaw": -54,
+     "light": 524,
+     "eclipsed": 105,
+     "ivy": 7392
+    },
+    {
+     "yaw": 138,
+     "light": 316,
+     "eclipsed": 23,
+     "ivy": 3668
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 12,
+   "on_house": 837,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 371,
+     "eclipsed": 105,
+     "ivy": 7535
+    },
+    {
+     "yaw": -54,
+     "light": 524,
+     "eclipsed": 104,
+     "ivy": 6779
+    },
+    {
+     "yaw": 138,
+     "light": 316,
+     "eclipsed": 20,
+     "ivy": 3357
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    23656,
+    12264,
+    31435
+   ],
+   "adhesion95": 3.529,
+   "samples": 872,
+   "proposed": 71252,
+   "contact_voxels": 3441,
+   "spread": 66254,
+   "detached_rejected": 110,
+   "overlap": 2697,
+   "protected": 2668,
+   "portals_before": 834,
+   "windows_before": 2138,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 371,
+     "eclipsed": 41,
+     "ivy": 8951
+    },
+    {
+     "yaw": -54,
+     "light": 524,
+     "eclipsed": 30,
+     "ivy": 7411
+    },
+    {
+     "yaw": 138,
+     "light": 316,
+     "eclipsed": 26,
+     "ivy": 3818
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 0,
+   "on_rock": 56,
+   "on_house": 807,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 371,
+     "eclipsed": 40,
+     "ivy": 7900
+    },
+    {
+     "yaw": -54,
+     "light": 524,
+     "eclipsed": 27,
+     "ivy": 6719
+    },
+    {
+     "yaw": 138,
+     "light": 316,
+     "eclipsed": 14,
+     "ivy": 3287
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    23656,
+    12264,
+    31435
+   ],
+   "adhesion95": 3.498,
+   "samples": 857,
+   "proposed": 67064,
+   "contact_voxels": 3189,
+   "spread": 60452,
+   "detached_rejected": 77,
+   "overlap": 2212,
+   "protected": 4864,
+   "portals_before": 804,
+   "windows_before": 1794,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 371,
+     "eclipsed": 30,
+     "ivy": 8758
+    },
+    {
+     "yaw": -54,
+     "light": 524,
+     "eclipsed": 2,
+     "ivy": 7106
+    },
+    {
+     "yaw": 138,
+     "light": 316,
+     "eclipsed": 14,
+     "ivy": 3397
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 42,
+   "on_house": 806,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 371,
+     "eclipsed": 30,
+     "ivy": 8758
+    },
+    {
+     "yaw": -54,
+     "light": 524,
+     "eclipsed": 2,
+     "ivy": 7106
+    },
+    {
+     "yaw": 138,
+     "light": 316,
+     "eclipsed": 14,
+     "ivy": 3397
+    }
+   ]
+  },
+  "matched": 60452
+ },
+ {
+  "method": "court",
+  "seed": 6,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    38361,
+    21362,
+    46768
+   ],
+   "adhesion95": 3.408,
+   "samples": 1163,
+   "proposed": 99379,
+   "contact_voxels": 4967,
+   "spread": 95693,
+   "detached_rejected": 165,
+   "overlap": 2817,
+   "protected": 1068,
+   "portals_before": 1068,
+   "windows_before": 4000,
+   "windows_after": 3310,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 378,
+     "eclipsed": 210,
+     "ivy": 13627
+    },
+    {
+     "yaw": -54,
+     "light": 360,
+     "eclipsed": 66,
+     "ivy": 9990
+    },
+    {
+     "yaw": 138,
+     "light": 883,
+     "eclipsed": 46,
+     "ivy": 5097
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 11,
+   "on_house": 1140,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 378,
+     "eclipsed": 208,
+     "ivy": 12734
+    },
+    {
+     "yaw": -54,
+     "light": 360,
+     "eclipsed": 65,
+     "ivy": 9374
+    },
+    {
+     "yaw": 138,
+     "light": 883,
+     "eclipsed": 31,
+     "ivy": 4762
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    38361,
+    21362,
+    46768
+   ],
+   "adhesion95": 3.481,
+   "samples": 1225,
+   "proposed": 96341,
+   "contact_voxels": 5071,
+   "spread": 92171,
+   "detached_rejected": 109,
+   "overlap": 2726,
+   "protected": 1775,
+   "portals_before": 305,
+   "windows_before": 1691,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 378,
+     "eclipsed": 79,
+     "ivy": 14359
+    },
+    {
+     "yaw": -54,
+     "light": 360,
+     "eclipsed": 24,
+     "ivy": 8593
+    },
+    {
+     "yaw": 138,
+     "light": 883,
+     "eclipsed": 59,
+     "ivy": 4468
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 37,
+   "on_house": 1183,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 378,
+     "eclipsed": 79,
+     "ivy": 13831
+    },
+    {
+     "yaw": -54,
+     "light": 360,
+     "eclipsed": 20,
+     "ivy": 8318
+    },
+    {
+     "yaw": 138,
+     "light": 883,
+     "eclipsed": 56,
+     "ivy": 4150
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    38361,
+    21362,
+    46768
+   ],
+   "adhesion95": 3.485,
+   "samples": 1191,
+   "proposed": 98825,
+   "contact_voxels": 5096,
+   "spread": 89808,
+   "detached_rejected": 342,
+   "overlap": 2944,
+   "protected": 6147,
+   "portals_before": 305,
+   "windows_before": 1789,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 378,
+     "eclipsed": 66,
+     "ivy": 14015
+    },
+    {
+     "yaw": -54,
+     "light": 360,
+     "eclipsed": 47,
+     "ivy": 8982
+    },
+    {
+     "yaw": 138,
+     "light": 883,
+     "eclipsed": 16,
+     "ivy": 4092
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 37,
+   "on_house": 1149,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 378,
+     "eclipsed": 66,
+     "ivy": 14015
+    },
+    {
+     "yaw": -54,
+     "light": 360,
+     "eclipsed": 47,
+     "ivy": 8982
+    },
+    {
+     "yaw": 138,
+     "light": 883,
+     "eclipsed": 16,
+     "ivy": 4092
+    }
+   ]
+  },
+  "matched": 89808
+ },
+ {
+  "method": "delta",
+  "seed": 6,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    24697,
+    11128,
+    35571
+   ],
+   "adhesion95": 3.49,
+   "samples": 1044,
+   "proposed": 96283,
+   "contact_voxels": 4672,
+   "spread": 92307,
+   "detached_rejected": 96,
+   "overlap": 2450,
+   "protected": 1547,
+   "portals_before": 1547,
+   "windows_before": 5256,
+   "windows_after": 4423,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 973,
+     "eclipsed": 346,
+     "ivy": 11705
+    },
+    {
+     "yaw": -54,
+     "light": 874,
+     "eclipsed": 219,
+     "ivy": 10006
+    },
+    {
+     "yaw": 138,
+     "light": 600,
+     "eclipsed": 24,
+     "ivy": 3583
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 20,
+   "on_house": 1015,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 973,
+     "eclipsed": 322,
+     "ivy": 10867
+    },
+    {
+     "yaw": -54,
+     "light": 874,
+     "eclipsed": 216,
+     "ivy": 9126
+    },
+    {
+     "yaw": 138,
+     "light": 600,
+     "eclipsed": 16,
+     "ivy": 3031
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    24697,
+    11128,
+    35571
+   ],
+   "adhesion95": 3.59,
+   "samples": 968,
+   "proposed": 93819,
+   "contact_voxels": 4622,
+   "spread": 88914,
+   "detached_rejected": 144,
+   "overlap": 2508,
+   "protected": 2757,
+   "portals_before": 579,
+   "windows_before": 2475,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 973,
+     "eclipsed": 199,
+     "ivy": 11254
+    },
+    {
+     "yaw": -54,
+     "light": 874,
+     "eclipsed": 170,
+     "ivy": 9288
+    },
+    {
+     "yaw": 138,
+     "light": 600,
+     "eclipsed": 4,
+     "ivy": 4419
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 16,
+   "on_house": 948,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 973,
+     "eclipsed": 170,
+     "ivy": 10430
+    },
+    {
+     "yaw": -54,
+     "light": 874,
+     "eclipsed": 137,
+     "ivy": 8704
+    },
+    {
+     "yaw": 138,
+     "light": 600,
+     "eclipsed": 4,
+     "ivy": 4032
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    24697,
+    11128,
+    35571
+   ],
+   "adhesion95": 3.557,
+   "samples": 982,
+   "proposed": 94185,
+   "contact_voxels": 5419,
+   "spread": 84618,
+   "detached_rejected": 103,
+   "overlap": 3895,
+   "protected": 6201,
+   "portals_before": 578,
+   "windows_before": 2461,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 973,
+     "eclipsed": 43,
+     "ivy": 10078
+    },
+    {
+     "yaw": -54,
+     "light": 874,
+     "eclipsed": 103,
+     "ivy": 8070
+    },
+    {
+     "yaw": 138,
+     "light": 600,
+     "eclipsed": 2,
+     "ivy": 4269
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 16,
+   "on_house": 962,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 973,
+     "eclipsed": 43,
+     "ivy": 10078
+    },
+    {
+     "yaw": -54,
+     "light": 874,
+     "eclipsed": 103,
+     "ivy": 8070
+    },
+    {
+     "yaw": 138,
+     "light": 600,
+     "eclipsed": 2,
+     "ivy": 4269
+    }
+   ]
+  },
+  "matched": 84618
+ },
+ {
+  "method": "span",
+  "seed": 6,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    26067,
+    6461,
+    37467
+   ],
+   "adhesion95": 3.507,
+   "samples": 1138,
+   "proposed": 132843,
+   "contact_voxels": 5323,
+   "spread": 128115,
+   "detached_rejected": 99,
+   "overlap": 3704,
+   "protected": 1293,
+   "portals_before": 1293,
+   "windows_before": 4532,
+   "windows_after": 3521,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 727,
+     "eclipsed": 278,
+     "ivy": 16851
+    },
+    {
+     "yaw": -54,
+     "light": 463,
+     "eclipsed": 165,
+     "ivy": 12678
+    },
+    {
+     "yaw": 138,
+     "light": 453,
+     "eclipsed": 9,
+     "ivy": 5197
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 6,
+   "on_house": 1117,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 727,
+     "eclipsed": 278,
+     "ivy": 16851
+    },
+    {
+     "yaw": -54,
+     "light": 463,
+     "eclipsed": 165,
+     "ivy": 12678
+    },
+    {
+     "yaw": 138,
+     "light": 453,
+     "eclipsed": 9,
+     "ivy": 5197
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    26067,
+    6461,
+    37467
+   ],
+   "adhesion95": 3.496,
+   "samples": 1221,
+   "proposed": 135922,
+   "contact_voxels": 4910,
+   "spread": 130597,
+   "detached_rejected": 453,
+   "overlap": 2746,
+   "protected": 2496,
+   "portals_before": 723,
+   "windows_before": 2000,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 727,
+     "eclipsed": 191,
+     "ivy": 19342
+    },
+    {
+     "yaw": -54,
+     "light": 463,
+     "eclipsed": 143,
+     "ivy": 14438
+    },
+    {
+     "yaw": 138,
+     "light": 453,
+     "eclipsed": 5,
+     "ivy": 3874
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 35,
+   "on_house": 1178,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 727,
+     "eclipsed": 191,
+     "ivy": 18976
+    },
+    {
+     "yaw": -54,
+     "light": 463,
+     "eclipsed": 140,
+     "ivy": 14129
+    },
+    {
+     "yaw": 138,
+     "light": 453,
+     "eclipsed": 5,
+     "ivy": 3838
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    26067,
+    6461,
+    37467
+   ],
+   "adhesion95": 3.506,
+   "samples": 1211,
+   "proposed": 139225,
+   "contact_voxels": 5179,
+   "spread": 128293,
+   "detached_rejected": 1909,
+   "overlap": 2301,
+   "protected": 7106,
+   "portals_before": 723,
+   "windows_before": 1802,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 727,
+     "eclipsed": 71,
+     "ivy": 18429
+    },
+    {
+     "yaw": -54,
+     "light": 463,
+     "eclipsed": 80,
+     "ivy": 14724
+    },
+    {
+     "yaw": 138,
+     "light": 453,
+     "eclipsed": 1,
+     "ivy": 3219
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 34,
+   "on_house": 1169,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 727,
+     "eclipsed": 71,
+     "ivy": 18377
+    },
+    {
+     "yaw": -54,
+     "light": 463,
+     "eclipsed": 80,
+     "ivy": 14686
+    },
+    {
+     "yaw": 138,
+     "light": 453,
+     "eclipsed": 1,
+     "ivy": 3215
+    }
+   ]
+  },
+  "matched": 128115
+ },
+ {
+  "method": "perch",
+  "seed": 6,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    45923,
+    64853,
+    34932
+   ],
+   "adhesion95": 3.46,
+   "samples": 816,
+   "proposed": 64651,
+   "contact_voxels": 2469,
+   "spread": 57359,
+   "detached_rejected": 527,
+   "overlap": 1576,
+   "protected": 5406,
+   "portals_before": 5406,
+   "windows_before": 2724,
+   "windows_after": 2289,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 357,
+     "eclipsed": 179,
+     "ivy": 6994
+    },
+    {
+     "yaw": -54,
+     "light": 273,
+     "eclipsed": 55,
+     "ivy": 6428
+    },
+    {
+     "yaw": 138,
+     "light": 199,
+     "eclipsed": 17,
+     "ivy": 2190
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 79,
+   "on_rock": 0,
+   "on_house": 734,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 357,
+     "eclipsed": 176,
+     "ivy": 6161
+    },
+    {
+     "yaw": -54,
+     "light": 273,
+     "eclipsed": 55,
+     "ivy": 5746
+    },
+    {
+     "yaw": 138,
+     "light": 199,
+     "eclipsed": 17,
+     "ivy": 1830
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    45923,
+    64853,
+    34932
+   ],
+   "adhesion95": 3.473,
+   "samples": 858,
+   "proposed": 68854,
+   "contact_voxels": 2730,
+   "spread": 61245,
+   "detached_rejected": 800,
+   "overlap": 2119,
+   "protected": 4982,
+   "portals_before": 4078,
+   "windows_before": 938,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 357,
+     "eclipsed": 159,
+     "ivy": 7391
+    },
+    {
+     "yaw": -54,
+     "light": 273,
+     "eclipsed": 52,
+     "ivy": 7575
+    },
+    {
+     "yaw": 138,
+     "light": 199,
+     "eclipsed": 16,
+     "ivy": 2125
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 159,
+   "on_rock": 0,
+   "on_house": 698,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 357,
+     "eclipsed": 63,
+     "ivy": 5986
+    },
+    {
+     "yaw": -54,
+     "light": 273,
+     "eclipsed": 36,
+     "ivy": 6334
+    },
+    {
+     "yaw": 138,
+     "light": 199,
+     "eclipsed": 16,
+     "ivy": 1596
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    45923,
+    64853,
+    34932
+   ],
+   "adhesion95": 3.478,
+   "samples": 808,
+   "proposed": 61063,
+   "contact_voxels": 2416,
+   "spread": 53108,
+   "detached_rejected": 829,
+   "overlap": 1455,
+   "protected": 5957,
+   "portals_before": 4420,
+   "windows_before": 842,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 357,
+     "eclipsed": 72,
+     "ivy": 6582
+    },
+    {
+     "yaw": -54,
+     "light": 273,
+     "eclipsed": 2,
+     "ivy": 6476
+    },
+    {
+     "yaw": 138,
+     "light": 199,
+     "eclipsed": 17,
+     "ivy": 2031
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 100,
+   "on_rock": 0,
+   "on_house": 707,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 357,
+     "eclipsed": 72,
+     "ivy": 6582
+    },
+    {
+     "yaw": -54,
+     "light": 273,
+     "eclipsed": 2,
+     "ivy": 6476
+    },
+    {
+     "yaw": 138,
+     "light": 199,
+     "eclipsed": 17,
+     "ivy": 2031
+    }
+   ]
+  },
+  "matched": 53108
+ },
+ {
+  "method": "crag",
+  "seed": 6,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    8052,
+    49428,
+    28066
+   ],
+   "adhesion95": 3.484,
+   "samples": 1591,
+   "proposed": 141194,
+   "contact_voxels": 7181,
+   "spread": 136627,
+   "detached_rejected": 233,
+   "overlap": 4306,
+   "protected": 30,
+   "portals_before": 30,
+   "windows_before": 5852,
+   "windows_after": 5217,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1275,
+     "eclipsed": 394,
+     "ivy": 19219
+    },
+    {
+     "yaw": -54,
+     "light": 764,
+     "eclipsed": 378,
+     "ivy": 17910
+    },
+    {
+     "yaw": 138,
+     "light": 1109,
+     "eclipsed": 75,
+     "ivy": 4267
+    }
+   ],
+   "mixed": 8,
+   "on_tree": 0,
+   "on_rock": 386,
+   "on_house": 1205,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1275,
+     "eclipsed": 373,
+     "ivy": 17631
+    },
+    {
+     "yaw": -54,
+     "light": 764,
+     "eclipsed": 349,
+     "ivy": 16329
+    },
+    {
+     "yaw": 138,
+     "light": 1109,
+     "eclipsed": 72,
+     "ivy": 3599
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    8052,
+    49428,
+    28066
+   ],
+   "adhesion95": 3.522,
+   "samples": 1542,
+   "proposed": 133966,
+   "contact_voxels": 6155,
+   "spread": 127203,
+   "detached_rejected": 201,
+   "overlap": 4933,
+   "protected": 1961,
+   "portals_before": 0,
+   "windows_before": 1961,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1275,
+     "eclipsed": 126,
+     "ivy": 20792
+    },
+    {
+     "yaw": -54,
+     "light": 764,
+     "eclipsed": 217,
+     "ivy": 15924
+    },
+    {
+     "yaw": 138,
+     "light": 1109,
+     "eclipsed": 10,
+     "ivy": 2535
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 0,
+   "on_rock": 411,
+   "on_house": 1131,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1275,
+     "eclipsed": 126,
+     "ivy": 20792
+    },
+    {
+     "yaw": -54,
+     "light": 764,
+     "eclipsed": 217,
+     "ivy": 15924
+    },
+    {
+     "yaw": 138,
+     "light": 1109,
+     "eclipsed": 10,
+     "ivy": 2535
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    8052,
+    49428,
+    28066
+   ],
+   "adhesion95": 3.484,
+   "samples": 1708,
+   "proposed": 142258,
+   "contact_voxels": 6381,
+   "spread": 130263,
+   "detached_rejected": 312,
+   "overlap": 3856,
+   "protected": 8101,
+   "portals_before": 34,
+   "windows_before": 1547,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1275,
+     "eclipsed": 98,
+     "ivy": 20035
+    },
+    {
+     "yaw": -54,
+     "light": 764,
+     "eclipsed": 141,
+     "ivy": 16578
+    },
+    {
+     "yaw": 138,
+     "light": 1109,
+     "eclipsed": 26,
+     "ivy": 4218
+    }
+   ],
+   "mixed": 10,
+   "on_tree": 0,
+   "on_rock": 447,
+   "on_house": 1261,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1275,
+     "eclipsed": 91,
+     "ivy": 19525
+    },
+    {
+     "yaw": -54,
+     "light": 764,
+     "eclipsed": 134,
+     "ivy": 16043
+    },
+    {
+     "yaw": 138,
+     "light": 1109,
+     "eclipsed": 23,
+     "ivy": 3801
+    }
+   ]
+  },
+  "matched": 127203
+ },
+ {
+  "method": "fork",
+  "seed": 7,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    17970,
+    33104,
+    4269
+   ],
+   "adhesion95": 3.456,
+   "samples": 1254,
+   "proposed": 102293,
+   "contact_voxels": 4735,
+   "spread": 96787,
+   "detached_rejected": 127,
+   "overlap": 3013,
+   "protected": 2493,
+   "portals_before": 2493,
+   "windows_before": 5653,
+   "windows_after": 4278,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 613,
+     "eclipsed": 279,
+     "ivy": 13814
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 302,
+     "ivy": 12571
+    },
+    {
+     "yaw": 138,
+     "light": 984,
+     "eclipsed": 62,
+     "ivy": 4846
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 13,
+   "on_house": 1235,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 613,
+     "eclipsed": 250,
+     "ivy": 12543
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 289,
+     "ivy": 10995
+    },
+    {
+     "yaw": 138,
+     "light": 984,
+     "eclipsed": 47,
+     "ivy": 4030
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    17970,
+    33104,
+    4269
+   ],
+   "adhesion95": 3.517,
+   "samples": 1057,
+   "proposed": 94988,
+   "contact_voxels": 3703,
+   "spread": 90206,
+   "detached_rejected": 117,
+   "overlap": 2614,
+   "protected": 2345,
+   "portals_before": 471,
+   "windows_before": 2107,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 613,
+     "eclipsed": 200,
+     "ivy": 13862
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 153,
+     "ivy": 11906
+    },
+    {
+     "yaw": 138,
+     "light": 984,
+     "eclipsed": 3,
+     "ivy": 4213
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 12,
+   "on_house": 1042,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 613,
+     "eclipsed": 186,
+     "ivy": 13120
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 148,
+     "ivy": 11263
+    },
+    {
+     "yaw": 138,
+     "light": 984,
+     "eclipsed": 3,
+     "ivy": 3840
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    17970,
+    33104,
+    4269
+   ],
+   "adhesion95": 3.545,
+   "samples": 1097,
+   "proposed": 97438,
+   "contact_voxels": 4257,
+   "spread": 86685,
+   "detached_rejected": 435,
+   "overlap": 3189,
+   "protected": 7553,
+   "portals_before": 765,
+   "windows_before": 2094,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 613,
+     "eclipsed": 100,
+     "ivy": 13806
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 94,
+     "ivy": 11527
+    },
+    {
+     "yaw": 138,
+     "light": 984,
+     "eclipsed": 0,
+     "ivy": 3946
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 12,
+   "on_house": 1082,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 613,
+     "eclipsed": 100,
+     "ivy": 13806
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 94,
+     "ivy": 11527
+    },
+    {
+     "yaw": 138,
+     "light": 984,
+     "eclipsed": 0,
+     "ivy": 3946
+    }
+   ]
+  },
+  "matched": 86685
+ },
+ {
+  "method": "court",
+  "seed": 7,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    13044,
+    40667,
+    23616
+   ],
+   "adhesion95": 3.539,
+   "samples": 1551,
+   "proposed": 137555,
+   "contact_voxels": 6736,
+   "spread": 133078,
+   "detached_rejected": 269,
+   "overlap": 3306,
+   "protected": 1001,
+   "portals_before": 1001,
+   "windows_before": 8042,
+   "windows_after": 6864,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1349,
+     "eclipsed": 564,
+     "ivy": 16531
+    },
+    {
+     "yaw": -54,
+     "light": 1235,
+     "eclipsed": 475,
+     "ivy": 12626
+    },
+    {
+     "yaw": 138,
+     "light": 1337,
+     "eclipsed": 6,
+     "ivy": 2184
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 8,
+   "on_house": 1515,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1349,
+     "eclipsed": 537,
+     "ivy": 15438
+    },
+    {
+     "yaw": -54,
+     "light": 1235,
+     "eclipsed": 446,
+     "ivy": 11521
+    },
+    {
+     "yaw": 138,
+     "light": 1337,
+     "eclipsed": 6,
+     "ivy": 1843
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    13044,
+    40667,
+    23616
+   ],
+   "adhesion95": 3.581,
+   "samples": 1466,
+   "proposed": 129330,
+   "contact_voxels": 5402,
+   "spread": 124139,
+   "detached_rejected": 217,
+   "overlap": 2841,
+   "protected": 2576,
+   "portals_before": 8,
+   "windows_before": 2571,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1349,
+     "eclipsed": 305,
+     "ivy": 16411
+    },
+    {
+     "yaw": -54,
+     "light": 1235,
+     "eclipsed": 86,
+     "ivy": 11224
+    },
+    {
+     "yaw": 138,
+     "light": 1337,
+     "eclipsed": 6,
+     "ivy": 3144
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 26,
+   "on_house": 1440,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1349,
+     "eclipsed": 305,
+     "ivy": 16411
+    },
+    {
+     "yaw": -54,
+     "light": 1235,
+     "eclipsed": 86,
+     "ivy": 11224
+    },
+    {
+     "yaw": 138,
+     "light": 1337,
+     "eclipsed": 6,
+     "ivy": 3144
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    13044,
+    40667,
+    23616
+   ],
+   "adhesion95": 3.544,
+   "samples": 1569,
+   "proposed": 142323,
+   "contact_voxels": 5472,
+   "spread": 130013,
+   "detached_rejected": 280,
+   "overlap": 2562,
+   "protected": 9846,
+   "portals_before": 8,
+   "windows_before": 1591,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 1349,
+     "eclipsed": 233,
+     "ivy": 16409
+    },
+    {
+     "yaw": -54,
+     "light": 1235,
+     "eclipsed": 103,
+     "ivy": 13847
+    },
+    {
+     "yaw": 138,
+     "light": 1337,
+     "eclipsed": 4,
+     "ivy": 3124
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 0,
+   "on_rock": 55,
+   "on_house": 1514,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 1349,
+     "eclipsed": 221,
+     "ivy": 15591
+    },
+    {
+     "yaw": -54,
+     "light": 1235,
+     "eclipsed": 103,
+     "ivy": 13153
+    },
+    {
+     "yaw": 138,
+     "light": 1337,
+     "eclipsed": 4,
+     "ivy": 2670
+    }
+   ]
+  },
+  "matched": 124139
+ },
+ {
+  "method": "delta",
+  "seed": 7,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    27074,
+    14244,
+    35650
+   ],
+   "adhesion95": 3.58,
+   "samples": 1214,
+   "proposed": 129333,
+   "contact_voxels": 4887,
+   "spread": 124884,
+   "detached_rejected": 75,
+   "overlap": 4138,
+   "protected": 274,
+   "portals_before": 274,
+   "windows_before": 5691,
+   "windows_after": 5170,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 569,
+     "eclipsed": 320,
+     "ivy": 16215
+    },
+    {
+     "yaw": -54,
+     "light": 741,
+     "eclipsed": 366,
+     "ivy": 15908
+    },
+    {
+     "yaw": 138,
+     "light": 728,
+     "eclipsed": 42,
+     "ivy": 5285
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 17,
+   "on_house": 1188,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 569,
+     "eclipsed": 272,
+     "ivy": 14090
+    },
+    {
+     "yaw": -54,
+     "light": 741,
+     "eclipsed": 303,
+     "ivy": 13803
+    },
+    {
+     "yaw": 138,
+     "light": 728,
+     "eclipsed": 28,
+     "ivy": 4072
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    27074,
+    14244,
+    35650
+   ],
+   "adhesion95": 3.597,
+   "samples": 1296,
+   "proposed": 128622,
+   "contact_voxels": 5114,
+   "spread": 122415,
+   "detached_rejected": 173,
+   "overlap": 3681,
+   "protected": 2678,
+   "portals_before": 241,
+   "windows_before": 2635,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 569,
+     "eclipsed": 117,
+     "ivy": 16230
+    },
+    {
+     "yaw": -54,
+     "light": 741,
+     "eclipsed": 227,
+     "ivy": 15530
+    },
+    {
+     "yaw": 138,
+     "light": 728,
+     "eclipsed": 125,
+     "ivy": 5974
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 17,
+   "on_house": 1275,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 569,
+     "eclipsed": 99,
+     "ivy": 14504
+    },
+    {
+     "yaw": -54,
+     "light": 741,
+     "eclipsed": 183,
+     "ivy": 13719
+    },
+    {
+     "yaw": 138,
+     "light": 728,
+     "eclipsed": 63,
+     "ivy": 4539
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    27074,
+    14244,
+    35650
+   ],
+   "adhesion95": 3.619,
+   "samples": 1241,
+   "proposed": 116884,
+   "contact_voxels": 4171,
+   "spread": 100284,
+   "detached_rejected": 2578,
+   "overlap": 2506,
+   "protected": 11725,
+   "portals_before": 241,
+   "windows_before": 1491,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 569,
+     "eclipsed": 111,
+     "ivy": 14659
+    },
+    {
+     "yaw": -54,
+     "light": 741,
+     "eclipsed": 47,
+     "ivy": 13655
+    },
+    {
+     "yaw": 138,
+     "light": 728,
+     "eclipsed": 32,
+     "ivy": 5737
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 17,
+   "on_house": 1220,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 569,
+     "eclipsed": 111,
+     "ivy": 14659
+    },
+    {
+     "yaw": -54,
+     "light": 741,
+     "eclipsed": 47,
+     "ivy": 13655
+    },
+    {
+     "yaw": 138,
+     "light": 728,
+     "eclipsed": 32,
+     "ivy": 5737
+    }
+   ]
+  },
+  "matched": 100284
+ },
+ {
+  "method": "span",
+  "seed": 7,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    9784,
+    34599,
+    22524
+   ],
+   "adhesion95": 3.519,
+   "samples": 1053,
+   "proposed": 80713,
+   "contact_voxels": 4188,
+   "spread": 78325,
+   "detached_rejected": 112,
+   "overlap": 1810,
+   "protected": 494,
+   "portals_before": 494,
+   "windows_before": 3751,
+   "windows_after": 3148,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 886,
+     "eclipsed": 239,
+     "ivy": 12115
+    },
+    {
+     "yaw": -54,
+     "light": 639,
+     "eclipsed": 182,
+     "ivy": 11176
+    },
+    {
+     "yaw": 138,
+     "light": 622,
+     "eclipsed": 34,
+     "ivy": 2868
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 7,
+   "on_house": 1040,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 886,
+     "eclipsed": 232,
+     "ivy": 11596
+    },
+    {
+     "yaw": -54,
+     "light": 639,
+     "eclipsed": 170,
+     "ivy": 10641
+    },
+    {
+     "yaw": 138,
+     "light": 622,
+     "eclipsed": 34,
+     "ivy": 2345
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    9784,
+    34599,
+    22524
+   ],
+   "adhesion95": 3.544,
+   "samples": 1061,
+   "proposed": 78405,
+   "contact_voxels": 3872,
+   "spread": 75597,
+   "detached_rejected": 132,
+   "overlap": 1696,
+   "protected": 1159,
+   "portals_before": 0,
+   "windows_before": 1159,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 886,
+     "eclipsed": 197,
+     "ivy": 12133
+    },
+    {
+     "yaw": -54,
+     "light": 639,
+     "eclipsed": 106,
+     "ivy": 11405
+    },
+    {
+     "yaw": 138,
+     "light": 622,
+     "eclipsed": 39,
+     "ivy": 2582
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 22,
+   "on_house": 1039,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 886,
+     "eclipsed": 164,
+     "ivy": 11994
+    },
+    {
+     "yaw": -54,
+     "light": 639,
+     "eclipsed": 106,
+     "ivy": 11178
+    },
+    {
+     "yaw": 138,
+     "light": 622,
+     "eclipsed": 38,
+     "ivy": 2532
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    9784,
+    34599,
+    22524
+   ],
+   "adhesion95": 3.5,
+   "samples": 1069,
+   "proposed": 80862,
+   "contact_voxels": 4068,
+   "spread": 74742,
+   "detached_rejected": 373,
+   "overlap": 2008,
+   "protected": 3990,
+   "portals_before": 0,
+   "windows_before": 1155,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 886,
+     "eclipsed": 76,
+     "ivy": 11723
+    },
+    {
+     "yaw": -54,
+     "light": 639,
+     "eclipsed": 37,
+     "ivy": 11119
+    },
+    {
+     "yaw": 138,
+     "light": 622,
+     "eclipsed": 0,
+     "ivy": 2164
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 27,
+   "on_house": 1042,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 886,
+     "eclipsed": 76,
+     "ivy": 11723
+    },
+    {
+     "yaw": -54,
+     "light": 639,
+     "eclipsed": 37,
+     "ivy": 11119
+    },
+    {
+     "yaw": 138,
+     "light": 622,
+     "eclipsed": 0,
+     "ivy": 2164
+    }
+   ]
+  },
+  "matched": 74742
+ },
+ {
+  "method": "perch",
+  "seed": 7,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    62249,
+    88598,
+    110385
+   ],
+   "adhesion95": 3.496,
+   "samples": 1231,
+   "proposed": 103674,
+   "contact_voxels": 5394,
+   "spread": 93382,
+   "detached_rejected": 1211,
+   "overlap": 7202,
+   "protected": 1961,
+   "portals_before": 1961,
+   "windows_before": 4023,
+   "windows_after": 3589,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 211,
+     "eclipsed": 40,
+     "ivy": 10351
+    },
+    {
+     "yaw": -54,
+     "light": 193,
+     "eclipsed": 47,
+     "ivy": 4425
+    },
+    {
+     "yaw": 138,
+     "light": 127,
+     "eclipsed": 23,
+     "ivy": 4298
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 110,
+   "on_rock": 31,
+   "on_house": 1085,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 211,
+     "eclipsed": 40,
+     "ivy": 10351
+    },
+    {
+     "yaw": -54,
+     "light": 193,
+     "eclipsed": 47,
+     "ivy": 4425
+    },
+    {
+     "yaw": 138,
+     "light": 127,
+     "eclipsed": 23,
+     "ivy": 4298
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    62249,
+    88598,
+    110385
+   ],
+   "adhesion95": 3.496,
+   "samples": 1309,
+   "proposed": 107544,
+   "contact_voxels": 4900,
+   "spread": 96605,
+   "detached_rejected": 656,
+   "overlap": 7404,
+   "protected": 3061,
+   "portals_before": 1851,
+   "windows_before": 1211,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 211,
+     "eclipsed": 52,
+     "ivy": 10595
+    },
+    {
+     "yaw": -54,
+     "light": 193,
+     "eclipsed": 47,
+     "ivy": 5006
+    },
+    {
+     "yaw": 138,
+     "light": 127,
+     "eclipsed": 31,
+     "ivy": 4298
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 112,
+   "on_rock": 31,
+   "on_house": 1165,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 211,
+     "eclipsed": 48,
+     "ivy": 10140
+    },
+    {
+     "yaw": -54,
+     "light": 193,
+     "eclipsed": 31,
+     "ivy": 4686
+    },
+    {
+     "yaw": 138,
+     "light": 127,
+     "eclipsed": 27,
+     "ivy": 4054
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    62249,
+    88598,
+    110385
+   ],
+   "adhesion95": 3.505,
+   "samples": 1390,
+   "proposed": 110503,
+   "contact_voxels": 5056,
+   "spread": 98968,
+   "detached_rejected": 292,
+   "overlap": 6300,
+   "protected": 5103,
+   "portals_before": 1897,
+   "windows_before": 996,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 211,
+     "eclipsed": 42,
+     "ivy": 11563
+    },
+    {
+     "yaw": -54,
+     "light": 193,
+     "eclipsed": 30,
+     "ivy": 6045
+    },
+    {
+     "yaw": 138,
+     "light": 127,
+     "eclipsed": 23,
+     "ivy": 4105
+    }
+   ],
+   "mixed": 4,
+   "on_tree": 282,
+   "on_rock": 39,
+   "on_house": 1068,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 211,
+     "eclipsed": 38,
+     "ivy": 10567
+    },
+    {
+     "yaw": -54,
+     "light": 193,
+     "eclipsed": 30,
+     "ivy": 5598
+    },
+    {
+     "yaw": 138,
+     "light": 127,
+     "eclipsed": 22,
+     "ivy": 3681
+    }
+   ]
+  },
+  "matched": 93382
+ },
+ {
+  "method": "crag",
+  "seed": 7,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    18334,
+    36586,
+    67194
+   ],
+   "adhesion95": 3.543,
+   "samples": 1430,
+   "proposed": 133743,
+   "contact_voxels": 5883,
+   "spread": 129874,
+   "detached_rejected": 195,
+   "overlap": 2911,
+   "protected": 895,
+   "portals_before": 895,
+   "windows_before": 5123,
+   "windows_after": 4615,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 934,
+     "eclipsed": 350,
+     "ivy": 18483
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 198,
+     "ivy": 13608
+    },
+    {
+     "yaw": 138,
+     "light": 1023,
+     "eclipsed": 30,
+     "ivy": 3991
+    }
+   ],
+   "mixed": 8,
+   "on_tree": 0,
+   "on_rock": 226,
+   "on_house": 1203,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 934,
+     "eclipsed": 303,
+     "ivy": 16476
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 191,
+     "ivy": 12562
+    },
+    {
+     "yaw": 138,
+     "light": 1023,
+     "eclipsed": 24,
+     "ivy": 3361
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    18334,
+    36586,
+    67194
+   ],
+   "adhesion95": 3.558,
+   "samples": 1446,
+   "proposed": 124760,
+   "contact_voxels": 5178,
+   "spread": 119400,
+   "detached_rejected": 152,
+   "overlap": 3271,
+   "protected": 2078,
+   "portals_before": 388,
+   "windows_before": 1690,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 934,
+     "eclipsed": 261,
+     "ivy": 17122
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 192,
+     "ivy": 13937
+    },
+    {
+     "yaw": 138,
+     "light": 1023,
+     "eclipsed": 33,
+     "ivy": 3780
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 0,
+   "on_rock": 230,
+   "on_house": 1216,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 934,
+     "eclipsed": 238,
+     "ivy": 16142
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 174,
+     "ivy": 13169
+    },
+    {
+     "yaw": 138,
+     "light": 1023,
+     "eclipsed": 12,
+     "ivy": 3531
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    18334,
+    36586,
+    67194
+   ],
+   "adhesion95": 3.549,
+   "samples": 1454,
+   "proposed": 123500,
+   "contact_voxels": 4864,
+   "spread": 112099,
+   "detached_rejected": 910,
+   "overlap": 2553,
+   "protected": 8257,
+   "portals_before": 856,
+   "windows_before": 1934,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 934,
+     "eclipsed": 52,
+     "ivy": 16925
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 103,
+     "ivy": 13809
+    },
+    {
+     "yaw": 138,
+     "light": 1023,
+     "eclipsed": 0,
+     "ivy": 3229
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 0,
+   "on_rock": 250,
+   "on_house": 1204,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 934,
+     "eclipsed": 52,
+     "ivy": 16925
+    },
+    {
+     "yaw": -54,
+     "light": 825,
+     "eclipsed": 103,
+     "ivy": 13809
+    },
+    {
+     "yaw": 138,
+     "light": 1023,
+     "eclipsed": 0,
+     "ivy": 3229
+    }
+   ]
+  },
+  "matched": 112099
+ },
+ {
+  "method": "fork",
+  "seed": 8,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    20201,
+    38491,
+    7980
+   ],
+   "adhesion95": 3.512,
+   "samples": 1005,
+   "proposed": 90535,
+   "contact_voxels": 4260,
+   "spread": 87727,
+   "detached_rejected": 100,
+   "overlap": 2335,
+   "protected": 657,
+   "portals_before": 657,
+   "windows_before": 2878,
+   "windows_after": 2259,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 563,
+     "eclipsed": 211,
+     "ivy": 13855
+    },
+    {
+     "yaw": -54,
+     "light": 413,
+     "eclipsed": 40,
+     "ivy": 10591
+    },
+    {
+     "yaw": 138,
+     "light": 522,
+     "eclipsed": 18,
+     "ivy": 3724
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 10,
+   "on_house": 981,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 563,
+     "eclipsed": 211,
+     "ivy": 13855
+    },
+    {
+     "yaw": -54,
+     "light": 413,
+     "eclipsed": 40,
+     "ivy": 10591
+    },
+    {
+     "yaw": 138,
+     "light": 522,
+     "eclipsed": 18,
+     "ivy": 3724
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    20201,
+    38491,
+    7980
+   ],
+   "adhesion95": 3.53,
+   "samples": 990,
+   "proposed": 95161,
+   "contact_voxels": 4474,
+   "spread": 91770,
+   "detached_rejected": 140,
+   "overlap": 2431,
+   "protected": 1011,
+   "portals_before": 156,
+   "windows_before": 1006,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 563,
+     "eclipsed": 159,
+     "ivy": 14440
+    },
+    {
+     "yaw": -54,
+     "light": 413,
+     "eclipsed": 11,
+     "ivy": 11180
+    },
+    {
+     "yaw": 138,
+     "light": 522,
+     "eclipsed": 0,
+     "ivy": 3501
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 46,
+   "on_house": 938,
+   "realized": 14,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 563,
+     "eclipsed": 159,
+     "ivy": 13846
+    },
+    {
+     "yaw": -54,
+     "light": 413,
+     "eclipsed": 11,
+     "ivy": 10769
+    },
+    {
+     "yaw": 138,
+     "light": 522,
+     "eclipsed": 0,
+     "ivy": 3071
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    20201,
+    38491,
+    7980
+   ],
+   "adhesion95": 3.515,
+   "samples": 1040,
+   "proposed": 94357,
+   "contact_voxels": 4149,
+   "spread": 89735,
+   "detached_rejected": 239,
+   "overlap": 1635,
+   "protected": 2972,
+   "portals_before": 156,
+   "windows_before": 1156,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 563,
+     "eclipsed": 63,
+     "ivy": 14583
+    },
+    {
+     "yaw": -54,
+     "light": 413,
+     "eclipsed": 10,
+     "ivy": 11290
+    },
+    {
+     "yaw": 138,
+     "light": 522,
+     "eclipsed": 0,
+     "ivy": 3541
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 46,
+   "on_house": 988,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 563,
+     "eclipsed": 63,
+     "ivy": 14210
+    },
+    {
+     "yaw": -54,
+     "light": 413,
+     "eclipsed": 10,
+     "ivy": 10995
+    },
+    {
+     "yaw": 138,
+     "light": 522,
+     "eclipsed": 0,
+     "ivy": 3320
+    }
+   ]
+  },
+  "matched": 87727
+ },
+ {
+  "method": "court",
+  "seed": 8,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    17482,
+    4832,
+    38064
+   ],
+   "adhesion95": 3.377,
+   "samples": 1513,
+   "proposed": 176396,
+   "contact_voxels": 7344,
+   "spread": 167580,
+   "detached_rejected": 179,
+   "overlap": 6503,
+   "protected": 2196,
+   "portals_before": 2196,
+   "windows_before": 5975,
+   "windows_after": 4781,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 896,
+     "eclipsed": 203,
+     "ivy": 17502
+    },
+    {
+     "yaw": -54,
+     "light": 743,
+     "eclipsed": 409,
+     "ivy": 17471
+    },
+    {
+     "yaw": 138,
+     "light": 671,
+     "eclipsed": 125,
+     "ivy": 8818
+    }
+   ],
+   "mixed": 0,
+   "on_tree": 0,
+   "on_rock": 0,
+   "on_house": 1510,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 896,
+     "eclipsed": 180,
+     "ivy": 16338
+    },
+    {
+     "yaw": -54,
+     "light": 743,
+     "eclipsed": 369,
+     "ivy": 16388
+    },
+    {
+     "yaw": 138,
+     "light": 671,
+     "eclipsed": 74,
+     "ivy": 8060
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    17482,
+    4832,
+    38064
+   ],
+   "adhesion95": 3.387,
+   "samples": 1546,
+   "proposed": 161307,
+   "contact_voxels": 6532,
+   "spread": 154230,
+   "detached_rejected": 212,
+   "overlap": 4163,
+   "protected": 2932,
+   "portals_before": 1004,
+   "windows_before": 2334,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 896,
+     "eclipsed": 137,
+     "ivy": 18454
+    },
+    {
+     "yaw": -54,
+     "light": 743,
+     "eclipsed": 153,
+     "ivy": 15965
+    },
+    {
+     "yaw": 138,
+     "light": 671,
+     "eclipsed": 43,
+     "ivy": 11612
+    }
+   ],
+   "mixed": 0,
+   "on_tree": 0,
+   "on_rock": 0,
+   "on_house": 1544,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 896,
+     "eclipsed": 137,
+     "ivy": 18454
+    },
+    {
+     "yaw": -54,
+     "light": 743,
+     "eclipsed": 153,
+     "ivy": 15965
+    },
+    {
+     "yaw": 138,
+     "light": 671,
+     "eclipsed": 43,
+     "ivy": 11612
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    17482,
+    4832,
+    38064
+   ],
+   "adhesion95": 3.398,
+   "samples": 1536,
+   "proposed": 175305,
+   "contact_voxels": 6025,
+   "spread": 159986,
+   "detached_rejected": 2556,
+   "overlap": 3985,
+   "protected": 9371,
+   "portals_before": 1004,
+   "windows_before": 2588,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 896,
+     "eclipsed": 92,
+     "ivy": 19150
+    },
+    {
+     "yaw": -54,
+     "light": 743,
+     "eclipsed": 49,
+     "ivy": 16046
+    },
+    {
+     "yaw": 138,
+     "light": 671,
+     "eclipsed": 21,
+     "ivy": 11733
+    }
+   ],
+   "mixed": 0,
+   "on_tree": 0,
+   "on_rock": 0,
+   "on_house": 1534,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 896,
+     "eclipsed": 85,
+     "ivy": 18393
+    },
+    {
+     "yaw": -54,
+     "light": 743,
+     "eclipsed": 49,
+     "ivy": 15475
+    },
+    {
+     "yaw": 138,
+     "light": 671,
+     "eclipsed": 20,
+     "ivy": 11152
+    }
+   ]
+  },
+  "matched": 154230
+ },
+ {
+  "method": "delta",
+  "seed": 8,
+  "stock": "ivy",
+  "free": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    47091,
+    16210,
+    56540
+   ],
+   "adhesion95": 3.436,
+   "samples": 1207,
+   "proposed": 98128,
+   "contact_voxels": 4579,
+   "spread": 95275,
+   "detached_rejected": 116,
+   "overlap": 2107,
+   "protected": 772,
+   "portals_before": 772,
+   "windows_before": 4773,
+   "windows_after": 4187,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 966,
+     "eclipsed": 383,
+     "ivy": 17369
+    },
+    {
+     "yaw": -54,
+     "light": 1112,
+     "eclipsed": 228,
+     "ivy": 12633
+    },
+    {
+     "yaw": 138,
+     "light": 624,
+     "eclipsed": 22,
+     "ivy": 3776
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 27,
+   "on_house": 1164,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 966,
+     "eclipsed": 383,
+     "ivy": 17369
+    },
+    {
+     "yaw": -54,
+     "light": 1112,
+     "eclipsed": 228,
+     "ivy": 12633
+    },
+    {
+     "yaw": 138,
+     "light": 624,
+     "eclipsed": 22,
+     "ivy": 3776
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    47091,
+    16210,
+    56540
+   ],
+   "adhesion95": 3.559,
+   "samples": 1232,
+   "proposed": 103123,
+   "contact_voxels": 4637,
+   "spread": 98816,
+   "detached_rejected": 148,
+   "overlap": 2495,
+   "protected": 2015,
+   "portals_before": 504,
+   "windows_before": 1562,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 966,
+     "eclipsed": 247,
+     "ivy": 16969
+    },
+    {
+     "yaw": -54,
+     "light": 1112,
+     "eclipsed": 158,
+     "ivy": 11953
+    },
+    {
+     "yaw": 138,
+     "light": 624,
+     "eclipsed": 25,
+     "ivy": 4067
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 41,
+   "on_house": 1188,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 966,
+     "eclipsed": 247,
+     "ivy": 16190
+    },
+    {
+     "yaw": -54,
+     "light": 1112,
+     "eclipsed": 149,
+     "ivy": 11450
+    },
+    {
+     "yaw": 138,
+     "light": 624,
+     "eclipsed": 19,
+     "ivy": 3666
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "ivy",
+   "starts": 3,
+   "sources": [
+    47091,
+    16210,
+    56540
+   ],
+   "adhesion95": 3.606,
+   "samples": 1230,
+   "proposed": 107097,
+   "contact_voxels": 4512,
+   "spread": 99168,
+   "detached_rejected": 753,
+   "overlap": 2248,
+   "protected": 5185,
+   "portals_before": 750,
+   "windows_before": 1880,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 966,
+     "eclipsed": 189,
+     "ivy": 17393
+    },
+    {
+     "yaw": -54,
+     "light": 1112,
+     "eclipsed": 113,
+     "ivy": 12507
+    },
+    {
+     "yaw": 138,
+     "light": 624,
+     "eclipsed": 15,
+     "ivy": 3858
+    }
+   ],
+   "mixed": 3,
+   "on_tree": 0,
+   "on_rock": 42,
+   "on_house": 1183,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 966,
+     "eclipsed": 177,
+     "ivy": 16625
+    },
+    {
+     "yaw": -54,
+     "light": 1112,
+     "eclipsed": 113,
+     "ivy": 12009
+    },
+    {
+     "yaw": 138,
+     "light": 624,
+     "eclipsed": 15,
+     "ivy": 3700
+    }
+   ]
+  },
+  "matched": 95275
+ },
+ {
+  "method": "span",
+  "seed": 8,
+  "stock": "gold",
+  "free": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    35454,
+    22205,
+    44272
+   ],
+   "adhesion95": 3.446,
+   "samples": 1477,
+   "proposed": 130509,
+   "contact_voxels": 7098,
+   "spread": 125080,
+   "detached_rejected": 203,
+   "overlap": 3922,
+   "protected": 1428,
+   "portals_before": 1428,
+   "windows_before": 6235,
+   "windows_after": 5171,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 669,
+     "eclipsed": 251,
+     "ivy": 15222
+    },
+    {
+     "yaw": -54,
+     "light": 907,
+     "eclipsed": 255,
+     "ivy": 15842
+    },
+    {
+     "yaw": 138,
+     "light": 708,
+     "eclipsed": 93,
+     "ivy": 5836
+    }
+   ],
+   "mixed": 1,
+   "on_tree": 0,
+   "on_rock": 13,
+   "on_house": 1449,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 669,
+     "eclipsed": 196,
+     "ivy": 13864
+    },
+    {
+     "yaw": -54,
+     "light": 907,
+     "eclipsed": 234,
+     "ivy": 14230
+    },
+    {
+     "yaw": 138,
+     "light": 708,
+     "eclipsed": 78,
+     "ivy": 5164
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    35454,
+    22205,
+    44272
+   ],
+   "adhesion95": 3.519,
+   "samples": 1462,
+   "proposed": 121297,
+   "contact_voxels": 6337,
+   "spread": 116000,
+   "detached_rejected": 160,
+   "overlap": 3191,
+   "protected": 2509,
+   "portals_before": 160,
+   "windows_before": 2433,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 669,
+     "eclipsed": 141,
+     "ivy": 14928
+    },
+    {
+     "yaw": -54,
+     "light": 907,
+     "eclipsed": 97,
+     "ivy": 13783
+    },
+    {
+     "yaw": 138,
+     "light": 708,
+     "eclipsed": 39,
+     "ivy": 6498
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 26,
+   "on_house": 1434,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 669,
+     "eclipsed": 141,
+     "ivy": 14928
+    },
+    {
+     "yaw": -54,
+     "light": 907,
+     "eclipsed": 97,
+     "ivy": 13783
+    },
+    {
+     "yaw": 138,
+     "light": 708,
+     "eclipsed": 39,
+     "ivy": 6498
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "gold",
+   "starts": 3,
+   "sources": [
+    35454,
+    22205,
+    44272
+   ],
+   "adhesion95": 3.526,
+   "samples": 1496,
+   "proposed": 127517,
+   "contact_voxels": 6351,
+   "spread": 119141,
+   "detached_rejected": 223,
+   "overlap": 3436,
+   "protected": 5067,
+   "portals_before": 199,
+   "windows_before": 1789,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 669,
+     "eclipsed": 137,
+     "ivy": 14771
+    },
+    {
+     "yaw": -54,
+     "light": 907,
+     "eclipsed": 15,
+     "ivy": 13872
+    },
+    {
+     "yaw": 138,
+     "light": 708,
+     "eclipsed": 14,
+     "ivy": 7625
+    }
+   ],
+   "mixed": 2,
+   "on_tree": 0,
+   "on_rock": 26,
+   "on_house": 1468,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 669,
+     "eclipsed": 132,
+     "ivy": 14332
+    },
+    {
+     "yaw": -54,
+     "light": 907,
+     "eclipsed": 12,
+     "ivy": 13339
+    },
+    {
+     "yaw": 138,
+     "light": 708,
+     "eclipsed": 14,
+     "ivy": 7138
+    }
+   ]
+  },
+  "matched": 116000
+ },
+ {
+  "method": "perch",
+  "seed": 8,
+  "stock": "rose",
+  "free": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    43613,
+    62765,
+    26756
+   ],
+   "adhesion95": 3.454,
+   "samples": 1412,
+   "proposed": 125241,
+   "contact_voxels": 6320,
+   "spread": 116199,
+   "detached_rejected": 285,
+   "overlap": 7628,
+   "protected": 1233,
+   "portals_before": 1233,
+   "windows_before": 3831,
+   "windows_after": 3494,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 757,
+     "eclipsed": 307,
+     "ivy": 12484
+    },
+    {
+     "yaw": -54,
+     "light": 594,
+     "eclipsed": 175,
+     "ivy": 11556
+    },
+    {
+     "yaw": 138,
+     "light": 148,
+     "eclipsed": 1,
+     "ivy": 1137
+    }
+   ],
+   "mixed": 8,
+   "on_tree": 347,
+   "on_rock": 31,
+   "on_house": 1033,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 757,
+     "eclipsed": 279,
+     "ivy": 11211
+    },
+    {
+     "yaw": -54,
+     "light": 594,
+     "eclipsed": 158,
+     "ivy": 10569
+    },
+    {
+     "yaw": 138,
+     "light": 148,
+     "eclipsed": 1,
+     "ivy": 994
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    43613,
+    62765,
+    26756
+   ],
+   "adhesion95": 3.465,
+   "samples": 1427,
+   "proposed": 129761,
+   "contact_voxels": 5254,
+   "spread": 118240,
+   "detached_rejected": 799,
+   "overlap": 7965,
+   "protected": 2905,
+   "portals_before": 1281,
+   "windows_before": 1624,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 757,
+     "eclipsed": 218,
+     "ivy": 12671
+    },
+    {
+     "yaw": -54,
+     "light": 594,
+     "eclipsed": 114,
+     "ivy": 11729
+    },
+    {
+     "yaw": 138,
+     "light": 148,
+     "eclipsed": 3,
+     "ivy": 1280
+    }
+   ],
+   "mixed": 8,
+   "on_tree": 350,
+   "on_rock": 28,
+   "on_house": 1049,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 757,
+     "eclipsed": 157,
+     "ivy": 11342
+    },
+    {
+     "yaw": -54,
+     "light": 594,
+     "eclipsed": 77,
+     "ivy": 10304
+    },
+    {
+     "yaw": 138,
+     "light": 148,
+     "eclipsed": 3,
+     "ivy": 1112
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rose",
+   "starts": 3,
+   "sources": [
+    43613,
+    62765,
+    26756
+   ],
+   "adhesion95": 3.497,
+   "samples": 1342,
+   "proposed": 115891,
+   "contact_voxels": 5057,
+   "spread": 102738,
+   "detached_rejected": 597,
+   "overlap": 6881,
+   "protected": 5956,
+   "portals_before": 911,
+   "windows_before": 1397,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 757,
+     "eclipsed": 44,
+     "ivy": 10463
+    },
+    {
+     "yaw": -54,
+     "light": 594,
+     "eclipsed": 43,
+     "ivy": 9653
+    },
+    {
+     "yaw": 138,
+     "light": 148,
+     "eclipsed": 1,
+     "ivy": 1403
+    }
+   ],
+   "mixed": 9,
+   "on_tree": 366,
+   "on_rock": 28,
+   "on_house": 948,
+   "realized": 15,
+   "goals": 15,
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 757,
+     "eclipsed": 44,
+     "ivy": 10463
+    },
+    {
+     "yaw": -54,
+     "light": 594,
+     "eclipsed": 43,
+     "ivy": 9653
+    },
+    {
+     "yaw": 138,
+     "light": 148,
+     "eclipsed": 1,
+     "ivy": 1403
+    }
+   ]
+  },
+  "matched": 102738
+ },
+ {
+  "method": "crag",
+  "seed": 8,
+  "stock": "rain",
+  "free": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    9378,
+    24220,
+    53608
+   ],
+   "adhesion95": 3.517,
+   "samples": 1499,
+   "proposed": 161085,
+   "contact_voxels": 6230,
+   "spread": 157218,
+   "detached_rejected": 102,
+   "overlap": 2885,
+   "protected": 906,
+   "portals_before": 906,
+   "windows_before": 4125,
+   "windows_after": 3907,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 714,
+     "eclipsed": 239,
+     "ivy": 23250
+    },
+    {
+     "yaw": -54,
+     "light": 1179,
+     "eclipsed": 280,
+     "ivy": 18588
+    },
+    {
+     "yaw": 138,
+     "light": 1155,
+     "eclipsed": 21,
+     "ivy": 5074
+    }
+   ],
+   "mixed": 6,
+   "on_tree": 0,
+   "on_rock": 406,
+   "on_house": 1081,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 714,
+     "eclipsed": 236,
+     "ivy": 21175
+    },
+    {
+     "yaw": -54,
+     "light": 1179,
+     "eclipsed": 240,
+     "ivy": 17012
+    },
+    {
+     "yaw": 138,
+     "light": 1155,
+     "eclipsed": 10,
+     "ivy": 4513
+    }
+   ]
+  },
+  "near": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    9378,
+    24220,
+    53608
+   ],
+   "adhesion95": 3.579,
+   "samples": 1497,
+   "proposed": 170413,
+   "contact_voxels": 5786,
+   "spread": 164088,
+   "detached_rejected": 391,
+   "overlap": 3439,
+   "protected": 2744,
+   "portals_before": 489,
+   "windows_before": 2267,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 714,
+     "eclipsed": 203,
+     "ivy": 21635
+    },
+    {
+     "yaw": -54,
+     "light": 1179,
+     "eclipsed": 411,
+     "ivy": 20355
+    },
+    {
+     "yaw": 138,
+     "light": 1155,
+     "eclipsed": 16,
+     "ivy": 4634
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 0,
+   "on_rock": 376,
+   "on_house": 1118,
+   "realized": 15,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 714,
+     "eclipsed": 171,
+     "ivy": 19180
+    },
+    {
+     "yaw": -54,
+     "light": 1179,
+     "eclipsed": 284,
+     "ivy": 17644
+    },
+    {
+     "yaw": 138,
+     "light": 1155,
+     "eclipsed": 16,
+     "ivy": 3946
+    }
+   ]
+  },
+  "outlook": {
+   "cultivar": "rain",
+   "starts": 3,
+   "sources": [
+    9378,
+    24220,
+    53608
+   ],
+   "adhesion95": 3.599,
+   "samples": 1391,
+   "proposed": 154620,
+   "contact_voxels": 5232,
+   "spread": 143310,
+   "detached_rejected": 617,
+   "overlap": 3707,
+   "protected": 7210,
+   "portals_before": 527,
+   "windows_before": 1400,
+   "windows_after": 0,
+   "portal_after": 0,
+   "light": [
+    {
+     "yaw": 22,
+     "light": 714,
+     "eclipsed": 113,
+     "ivy": 19596
+    },
+    {
+     "yaw": -54,
+     "light": 1179,
+     "eclipsed": 201,
+     "ivy": 17048
+    },
+    {
+     "yaw": 138,
+     "light": 1155,
+     "eclipsed": 21,
+     "ivy": 4527
+    }
+   ],
+   "mixed": 5,
+   "on_tree": 0,
+   "on_rock": 376,
+   "on_house": 1012,
+   "realized": 14,
+   "goals": 15,
+   "access": [
+    true,
+    true
+   ],
+   "same_volume": [
+    {
+     "yaw": 22,
+     "light": 714,
+     "eclipsed": 113,
+     "ivy": 19596
+    },
+    {
+     "yaw": -54,
+     "light": 1179,
+     "eclipsed": 201,
+     "ivy": 17048
+    },
+    {
+     "yaw": 138,
+     "light": 1155,
+     "eclipsed": 21,
+     "ivy": 4527
+    }
+   ]
+  },
+  "matched": 143310
+ }
+]

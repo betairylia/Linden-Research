@@ -1,0 +1,12167 @@
+[
+ {
+  "seed": 1,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     100.0,
+     178.0
+    ],
+    "top": 151,
+    "reach": 36.05551275463989,
+    "first": 0,
+    "radius": 29.599,
+    "level": 2,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     268.0,
+     188.0
+    ],
+    "top": 155,
+    "reach": 43.93176527297759,
+    "first": 0,
+    "radius": 35.192,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 152,
+  "hewn": 26014,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2754,
+    "area": 2754,
+    "deck": 152
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3889,
+    "area": 3889,
+    "deck": 152
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2426,
+    "area": 2448,
+    "deck": 152
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2652,
+    "area": 2751,
+    "deck": 152
+   }
+  ],
+  "boat": {
+   "center": [
+    149,
+    75
+   ],
+   "bow": [
+    -0.953,
+    -0.303
+   ],
+   "length": 82.507
+  },
+  "dock_cut": 770,
+  "dials": 1,
+  "rope": 0,
+  "x": 234,
+  "y": 54,
+  "side": 1,
+  "low": 18,
+  "high": 152,
+  "home": 76,
+  "return_x": 264,
+  "apex": 191,
+  "sitting_cost": -1.4433,
+  "positions": 135,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     234,
+     25
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 152,
+    "connected": true,
+    "goal": [
+     271,
+     115
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 2,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     118.0,
+     217.0
+    ],
+    "top": 150,
+    "reach": 34.058772731852805,
+    "first": 1,
+    "radius": 28.182,
+    "level": 6,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     279.0,
+     237.0
+    ],
+    "top": 107,
+    "reach": 34.713109915419565,
+    "first": 0,
+    "radius": 28.646,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 114,
+  "hewn": 15701,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2492,
+    "area": 2492,
+    "deck": 148
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2579,
+    "area": 2579,
+    "deck": 114
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2271,
+    "area": 2317,
+    "deck": 148
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2700,
+    "area": 2917,
+    "deck": 114
+   }
+  ],
+  "boat": {
+   "center": [
+    156,
+    77
+   ],
+   "bow": [
+    0.99,
+    -0.138
+   ],
+   "length": 82.087
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 300,
+  "y": 102,
+  "side": 1,
+  "low": 18,
+  "high": 114,
+  "home": 59,
+  "return_x": 330,
+  "apex": 153,
+  "sitting_cost": -3.3085,
+  "positions": 97,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     300,
+     73
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 114,
+    "connected": true,
+    "goal": [
+     266,
+     195
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 3,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     67.0,
+     181.0
+    ],
+    "top": 144,
+    "reach": 14.317821063276353,
+    "first": 1,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     130.0,
+     200.0
+    ],
+    "top": 144,
+    "reach": 43.01162633521314,
+    "first": 1,
+    "radius": 34.538,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     290.0,
+     252.0
+    ],
+    "top": 117,
+    "reach": 33.015148038438355,
+    "first": 0,
+    "radius": 27.441,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 124,
+  "hewn": 2666,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1291,
+    "area": 1291,
+    "deck": 158
+   },
+   {
+    "stroke": 1,
+    "over_rock": 4699,
+    "area": 4702,
+    "deck": 158
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2367,
+    "area": 2367,
+    "deck": 124
+   },
+   {
+    "stroke": 6,
+    "over_rock": 1841,
+    "area": 1885,
+    "deck": 158
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2352,
+    "area": 2364,
+    "deck": 158
+   },
+   {
+    "stroke": 9,
+    "over_rock": 2367,
+    "area": 2435,
+    "deck": 124
+   }
+  ],
+  "boat": {
+   "center": [
+    148,
+    78
+   ],
+   "bow": [
+    0.98,
+    0.199
+   ],
+   "length": 81.254
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 297,
+  "y": 87,
+  "side": 1,
+  "low": 18,
+  "high": 124,
+  "home": 64,
+  "return_x": 327,
+  "apex": 163,
+  "sitting_cost": 4.3372,
+  "positions": 107,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     297,
+     58
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 124,
+    "connected": true,
+    "goal": [
+     272,
+     210
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 4,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     104.0,
+     255.0
+    ],
+    "top": 146,
+    "reach": 32.984845004941285,
+    "first": 0,
+    "radius": 27.419,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     188.0,
+     225.0
+    ],
+    "top": 169,
+    "reach": 38.27531841800928,
+    "first": 1,
+    "radius": 31.175,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     273.0,
+     165.0
+    ],
+    "top": 168,
+    "reach": 30.4138126514911,
+    "first": 1,
+    "radius": 25.594,
+    "level": 4,
+    "stroke": 2
+   }
+  ],
+  "deck": 152,
+  "hewn": 2584,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2366,
+    "area": 2366,
+    "deck": 152
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3039,
+    "area": 3052,
+    "deck": 186
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2059,
+    "area": 2059,
+    "deck": 186
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2934,
+    "area": 3179,
+    "deck": 152
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2628,
+    "area": 2768,
+    "deck": 186
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2122,
+    "area": 2426,
+    "deck": 186
+   }
+  ],
+  "boat": {
+   "center": [
+    227,
+    70
+   ],
+   "bow": [
+    0.962,
+    0.273
+   ],
+   "length": 82.808
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 99,
+  "y": 105,
+  "side": -1,
+  "low": 18,
+  "high": 152,
+  "home": 76,
+  "return_x": 69,
+  "apex": 191,
+  "sitting_cost": -9.3813,
+  "positions": 135,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     99,
+     76
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 152,
+    "connected": true,
+    "goal": [
+     115,
+     181
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 5,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     96.0,
+     215.0
+    ],
+    "top": 111,
+    "reach": 33.12099032335839,
+    "first": 0,
+    "radius": 27.516,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     280.0,
+     214.0
+    ],
+    "top": 144,
+    "reach": 40.11234224026316,
+    "first": 1,
+    "radius": 32.48,
+    "level": 6,
+    "stroke": 1
+   }
+  ],
+  "deck": 118,
+  "hewn": 25985,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2377,
+    "area": 2377,
+    "deck": 118
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3315,
+    "area": 3315,
+    "deck": 152
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2641,
+    "area": 2673,
+    "deck": 118
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2902,
+    "area": 3122,
+    "deck": 152
+   }
+  ],
+  "boat": {
+   "center": [
+    232,
+    63
+   ],
+   "bow": [
+    -0.995,
+    -0.103
+   ],
+   "length": 81.531
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 1,
+  "x": 78,
+  "y": 120,
+  "side": -1,
+  "low": 18,
+  "high": 118,
+  "home": 61,
+  "return_x": 48,
+  "apex": 157,
+  "sitting_cost": -8.5411,
+  "positions": 101,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     78,
+     91
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 118,
+    "connected": true,
+    "goal": [
+     117,
+     182
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 6,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     101.0,
+     204.0
+    ],
+    "top": 114,
+    "reach": 41.340053217188775,
+    "first": 0,
+    "radius": 33.351,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     222.0,
+     202.0
+    ],
+    "top": 145,
+    "reach": 39.56008088970496,
+    "first": 1,
+    "radius": 32.088,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     289.0,
+     223.0
+    ],
+    "top": 146,
+    "reach": 40.36087214122113,
+    "first": 1,
+    "radius": 32.656,
+    "level": 5,
+    "stroke": 2
+   }
+  ],
+  "deck": 121,
+  "hewn": 6808,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3498,
+    "area": 3498,
+    "deck": 121
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3238,
+    "area": 3238,
+    "deck": 155
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3661,
+    "area": 3661,
+    "deck": 155
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2826,
+    "area": 2846,
+    "deck": 155
+   },
+   {
+    "stroke": 7,
+    "over_rock": 3018,
+    "area": 3117,
+    "deck": 155
+   }
+  ],
+  "boat": {
+   "center": [
+    233,
+    74
+   ],
+   "bow": [
+    -0.954,
+    -0.3
+   ],
+   "length": 81.413
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 108,
+  "y": 87,
+  "side": -1,
+  "low": 18,
+  "high": 121,
+  "home": 62,
+  "return_x": 78,
+  "apex": 160,
+  "sitting_cost": -10.3313,
+  "positions": 104,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     108,
+     58
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 121,
+    "connected": true,
+    "goal": [
+     109,
+     166
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 7,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     95.0,
+     185.0
+    ],
+    "top": 141,
+    "reach": 41.0,
+    "first": 0,
+    "radius": 33.11,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     193.0,
+     252.0
+    ],
+    "top": 154,
+    "reach": 15.652475842498529,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     242.0,
+     197.0
+    ],
+    "top": 146,
+    "reach": 13.038404810405298,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     274.0,
+     254.0
+    ],
+    "top": 144,
+    "reach": 43.68065933568311,
+    "first": 0,
+    "radius": 35.013,
+    "level": 5,
+    "stroke": 3
+   }
+  ],
+  "deck": 148,
+  "hewn": 22367,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3444,
+    "area": 3444,
+    "deck": 148
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1189,
+    "area": 1189,
+    "deck": 148
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1142,
+    "area": 1183,
+    "deck": 148
+   },
+   {
+    "stroke": 3,
+    "over_rock": 3849,
+    "area": 3849,
+    "deck": 148
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2208,
+    "area": 2213,
+    "deck": 148
+   },
+   {
+    "stroke": 7,
+    "over_rock": 1988,
+    "area": 2139,
+    "deck": 148
+   },
+   {
+    "stroke": 9,
+    "over_rock": 3248,
+    "area": 3248,
+    "deck": 148
+   }
+  ],
+  "boat": {
+   "center": [
+    159,
+    61
+   ],
+   "bow": [
+    1.0,
+    -0.005
+   ],
+   "length": 76.4
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 297,
+  "y": 120,
+  "side": 1,
+  "low": 18,
+  "high": 148,
+  "home": 74,
+  "return_x": 327,
+  "apex": 187,
+  "sitting_cost": -7.2051,
+  "positions": 131,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     297,
+     91
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 148,
+    "connected": true,
+    "goal": [
+     251,
+     173
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 8,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     77.0,
+     197.0
+    ],
+    "top": 76,
+    "reach": 43.18564576337837,
+    "first": 0,
+    "radius": 34.662,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     286.0,
+     240.0
+    ],
+    "top": 139,
+    "reach": 45.17742799230607,
+    "first": 2,
+    "radius": 36.076,
+    "level": 6,
+    "stroke": 1
+   }
+  ],
+  "deck": 83,
+  "hewn": 1488,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3776,
+    "area": 3776,
+    "deck": 83
+   },
+   {
+    "stroke": 1,
+    "over_rock": 4089,
+    "area": 4089,
+    "deck": 151
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2336,
+    "area": 2336,
+    "deck": 83
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2954,
+    "area": 2954,
+    "deck": 151
+   }
+  ],
+  "boat": {
+   "center": [
+    239,
+    74
+   ],
+   "bow": [
+    -0.993,
+    0.116
+   ],
+   "length": 78.398
+  },
+  "dock_cut": 4,
+  "dials": 0,
+  "rope": 1,
+  "x": 114,
+  "y": 63,
+  "side": -1,
+  "low": 18,
+  "high": 83,
+  "home": 46,
+  "return_x": 84,
+  "apex": 122,
+  "sitting_cost": 0.7454,
+  "positions": 66,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     114,
+     34
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 83,
+    "connected": true,
+    "goal": [
+     77,
+     144
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 9,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     89.0,
+     214.0
+    ],
+    "top": 128,
+    "reach": 38.48376280978771,
+    "first": 0,
+    "radius": 31.323,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     193.0,
+     216.0
+    ],
+    "top": 156,
+    "reach": 29.068883707497267,
+    "first": 1,
+    "radius": 24.639,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     316.0,
+     223.0
+    ],
+    "top": 118,
+    "reach": 28.160255680657446,
+    "first": 0,
+    "radius": 23.994,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 125,
+  "hewn": 22573,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3080,
+    "area": 3080,
+    "deck": 125
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1908,
+    "area": 1908,
+    "deck": 159
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1810,
+    "area": 1810,
+    "deck": 125
+   },
+   {
+    "stroke": 6,
+    "over_rock": 3224,
+    "area": 3246,
+    "deck": 125
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2973,
+    "area": 3202,
+    "deck": 125
+   }
+  ],
+  "boat": {
+   "center": [
+    160,
+    75
+   ],
+   "bow": [
+    -0.984,
+    0.177
+   ],
+   "length": 82.99
+  },
+  "dock_cut": 5,
+  "dials": 1,
+  "rope": 0,
+  "x": 276,
+  "y": 72,
+  "side": 1,
+  "low": 18,
+  "high": 125,
+  "home": 64,
+  "return_x": 306,
+  "apex": 164,
+  "sitting_cost": -8.6644,
+  "positions": 108,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     276,
+     43
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 125,
+    "connected": true,
+    "goal": [
+     268,
+     150
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 10,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     71.0,
+     158.0
+    ],
+    "top": 95,
+    "reach": 25.019992006393608,
+    "first": 0,
+    "radius": 21.764,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     192.0,
+     222.0
+    ],
+    "top": 135,
+    "reach": 35.22782990761707,
+    "first": 1,
+    "radius": 29.012,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     285.0,
+     264.0
+    ],
+    "top": 126,
+    "reach": 29.068883707497267,
+    "first": 1,
+    "radius": 24.639,
+    "level": 4,
+    "stroke": 2
+   }
+  ],
+  "deck": 102,
+  "hewn": 25704,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1481,
+    "area": 1481,
+    "deck": 102
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2645,
+    "area": 2645,
+    "deck": 136
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1908,
+    "area": 1908,
+    "deck": 136
+   },
+   {
+    "stroke": 3,
+    "over_rock": 1971,
+    "area": 2802,
+    "deck": 102
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2401,
+    "area": 2417,
+    "deck": 136
+   }
+  ],
+  "boat": {
+   "center": [
+    231,
+    79
+   ],
+   "bow": [
+    -0.986,
+    -0.166
+   ],
+   "length": 83.708
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 2,
+  "x": 129,
+  "y": 54,
+  "side": -1,
+  "low": 18,
+  "high": 102,
+  "home": 54,
+  "return_x": 99,
+  "apex": 141,
+  "sitting_cost": -6.169,
+  "positions": 85,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     129,
+     25
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 102,
+    "connected": true,
+    "goal": [
+     111,
+     129
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 11,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     87.0,
+     191.0
+    ],
+    "top": 99,
+    "reach": 38.07886552931954,
+    "first": 0,
+    "radius": 31.036,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     234.0,
+     217.0
+    ],
+    "top": 137,
+    "reach": 44.04543109109048,
+    "first": 1,
+    "radius": 35.272,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     302.0,
+     241.0
+    ],
+    "top": 164,
+    "reach": 29.5296461204668,
+    "first": 2,
+    "radius": 24.966,
+    "level": 6,
+    "stroke": 2
+   }
+  ],
+  "deck": 106,
+  "hewn": 50458,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3030,
+    "area": 3030,
+    "deck": 106
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3912,
+    "area": 3912,
+    "deck": 140
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1954,
+    "area": 1954,
+    "deck": 174
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2917,
+    "area": 2917,
+    "deck": 106
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2733,
+    "area": 2767,
+    "deck": 140
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2266,
+    "area": 2375,
+    "deck": 174
+   }
+  ],
+  "boat": {
+   "center": [
+    244,
+    78
+   ],
+   "bow": [
+    0.999,
+    0.049
+   ],
+   "length": 79.659
+  },
+  "dock_cut": 814,
+  "dials": 1,
+  "rope": 1,
+  "x": 120,
+  "y": 63,
+  "side": -1,
+  "low": 18,
+  "high": 106,
+  "home": 56,
+  "return_x": 90,
+  "apex": 145,
+  "sitting_cost": -5.5055,
+  "positions": 89,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     120,
+     34
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 106,
+    "connected": true,
+    "goal": [
+     118,
+     140
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 12,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     93.0,
+     207.0
+    ],
+    "top": 108,
+    "reach": 42.95346318982906,
+    "first": 0,
+    "radius": 34.497,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     254.0,
+     164.0
+    ],
+    "top": 146,
+    "reach": 43.0,
+    "first": 1,
+    "radius": 34.53,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 115,
+  "hewn": 30269,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3741,
+    "area": 3741,
+    "deck": 115
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3749,
+    "area": 3749,
+    "deck": 149
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2830,
+    "area": 2845,
+    "deck": 115
+   },
+   {
+    "stroke": 4,
+    "over_rock": 3023,
+    "area": 3111,
+    "deck": 149
+   }
+  ],
+  "boat": {
+   "center": [
+    233,
+    85
+   ],
+   "bow": [
+    0.978,
+    -0.21
+   ],
+   "length": 79.605
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 81,
+  "y": 90,
+  "side": -1,
+  "low": 18,
+  "high": 115,
+  "home": 60,
+  "return_x": 51,
+  "apex": 154,
+  "sitting_cost": -12.2873,
+  "positions": 98,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     81,
+     61
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 115,
+    "connected": true,
+    "goal": [
+     89,
+     167
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 13,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     84.0,
+     264.0
+    ],
+    "top": 110,
+    "reach": 34.0,
+    "first": 0,
+    "radius": 28.14,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     92.0,
+     199.0
+    ],
+    "top": 131,
+    "reach": 43.04648650006177,
+    "first": 1,
+    "radius": 34.563,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     166.0,
+     221.0
+    ],
+    "top": 142,
+    "reach": 20.223748416156685,
+    "first": 1,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     289.0,
+     235.0
+    ],
+    "top": 134,
+    "reach": 41.7612260356422,
+    "first": 1,
+    "radius": 33.65,
+    "level": 4,
+    "stroke": 3
+   }
+  ],
+  "deck": 117,
+  "hewn": 911,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2412,
+    "area": 2490,
+    "deck": 117
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3755,
+    "area": 3755,
+    "deck": 151
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1181,
+    "area": 1181,
+    "deck": 151
+   },
+   {
+    "stroke": 3,
+    "over_rock": 3636,
+    "area": 3636,
+    "deck": 151
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2479,
+    "area": 2637,
+    "deck": 117
+   },
+   {
+    "stroke": 10,
+    "over_rock": 2215,
+    "area": 2215,
+    "deck": 151
+   },
+   {
+    "stroke": 12,
+    "over_rock": 1866,
+    "area": 1866,
+    "deck": 151
+   },
+   {
+    "stroke": 14,
+    "over_rock": 2953,
+    "area": 2953,
+    "deck": 151
+   }
+  ],
+  "boat": {
+   "center": [
+    228,
+    80
+   ],
+   "bow": [
+    -0.978,
+    0.207
+   ],
+   "length": 81.832
+  },
+  "dock_cut": 29,
+  "dials": 0,
+  "rope": 0,
+  "x": 69,
+  "y": 96,
+  "side": -1,
+  "low": 18,
+  "high": 117,
+  "home": 61,
+  "return_x": 39,
+  "apex": 156,
+  "sitting_cost": 30.4388,
+  "positions": 100,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     69,
+     67
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 117,
+    "connected": true,
+    "goal": [
+     42,
+     208
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 14,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     78.0,
+     243.0
+    ],
+    "top": 96,
+    "reach": 30.675723300355934,
+    "first": 0,
+    "radius": 25.78,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     229.0,
+     203.0
+    ],
+    "top": 141,
+    "reach": 29.068883707497267,
+    "first": 1,
+    "radius": 24.639,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     307.0,
+     222.0
+    ],
+    "top": 126,
+    "reach": 28.178005607210743,
+    "first": 1,
+    "radius": 24.006,
+    "level": 4,
+    "stroke": 2
+   }
+  ],
+  "deck": 103,
+  "hewn": 28115,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2089,
+    "area": 2089,
+    "deck": 103
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1907,
+    "area": 1907,
+    "deck": 137
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1814,
+    "area": 1814,
+    "deck": 137
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2216,
+    "area": 2257,
+    "deck": 103
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2478,
+    "area": 2517,
+    "deck": 137
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2161,
+    "area": 2161,
+    "deck": 137
+   }
+  ],
+  "boat": {
+   "center": [
+    231,
+    72
+   ],
+   "bow": [
+    -1.0,
+    0.02
+   ],
+   "length": 80.855
+  },
+  "dock_cut": 263,
+  "dials": 0,
+  "rope": 1,
+  "x": 72,
+  "y": 102,
+  "side": -1,
+  "low": 18,
+  "high": 103,
+  "home": 55,
+  "return_x": 42,
+  "apex": 142,
+  "sitting_cost": 30.1125,
+  "positions": 86,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     72,
+     73
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 103,
+    "connected": true,
+    "goal": [
+     61,
+     188
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 15,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     62.0,
+     188.0
+    ],
+    "top": 127,
+    "reach": 19.849433241279208,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     283.0,
+     247.0
+    ],
+    "top": 135,
+    "reach": 43.01162633521314,
+    "first": 0,
+    "radius": 34.538,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 134,
+  "hewn": 8445,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1181,
+    "area": 1181,
+    "deck": 134
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3751,
+    "area": 3751,
+    "deck": 134
+   },
+   {
+    "stroke": 3,
+    "over_rock": 1629,
+    "area": 1717,
+    "deck": 134
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2184,
+    "area": 2184,
+    "deck": 134
+   }
+  ],
+  "boat": {
+   "center": [
+    232,
+    74
+   ],
+   "bow": [
+    0.989,
+    -0.15
+   ],
+   "length": 81.766
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 105,
+  "y": 69,
+  "side": -1,
+  "low": 18,
+  "high": 134,
+  "home": 68,
+  "return_x": 75,
+  "apex": 173,
+  "sitting_cost": -8.7805,
+  "positions": 117,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     105,
+     40
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 134,
+    "connected": true,
+    "goal": [
+     86,
+     143
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 16,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     92.0,
+     211.0
+    ],
+    "top": 121,
+    "reach": 41.400483088968905,
+    "first": 0,
+    "radius": 33.394,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     251.0,
+     216.0
+    ],
+    "top": 141,
+    "reach": 43.32435804486894,
+    "first": 1,
+    "radius": 34.76,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     314.0,
+     197.0
+    ],
+    "top": 137,
+    "reach": 19.235384061671343,
+    "first": 0,
+    "radius": 19.4,
+    "level": 2,
+    "stroke": 2
+   }
+  ],
+  "deck": 128,
+  "hewn": 15970,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3508,
+    "area": 3508,
+    "deck": 128
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3795,
+    "area": 3795,
+    "deck": 162
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1181,
+    "area": 1181,
+    "deck": 128
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2859,
+    "area": 2994,
+    "deck": 128
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2352,
+    "area": 2352,
+    "deck": 162
+   },
+   {
+    "stroke": 9,
+    "over_rock": 1867,
+    "area": 2054,
+    "deck": 128
+   }
+  ],
+  "boat": {
+   "center": [
+    229,
+    72
+   ],
+   "bow": [
+    0.872,
+    -0.489
+   ],
+   "length": 82.909
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 102,
+  "y": 72,
+  "side": -1,
+  "low": 18,
+  "high": 128,
+  "home": 65,
+  "return_x": 72,
+  "apex": 167,
+  "sitting_cost": -3.9899,
+  "positions": 111,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     102,
+     43
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 128,
+    "connected": true,
+    "goal": [
+     106,
+     174
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 17,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     79.0,
+     222.0
+    ],
+    "top": 146,
+    "reach": 34.438350715445125,
+    "first": 2,
+    "radius": 28.451,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     142.0,
+     138.0
+    ],
+    "top": 160,
+    "reach": 29.832867780352597,
+    "first": 2,
+    "radius": 25.181,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     219.0,
+     231.0
+    ],
+    "top": 110,
+    "reach": 35.0,
+    "first": 1,
+    "radius": 28.85,
+    "level": 4,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     303.0,
+     204.0
+    ],
+    "top": 78,
+    "reach": 43.32435804486894,
+    "first": 0,
+    "radius": 34.76,
+    "level": 3,
+    "stroke": 3
+   }
+  ],
+  "deck": 85,
+  "hewn": 40383,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2539,
+    "area": 2539,
+    "deck": 153
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1996,
+    "area": 1996,
+    "deck": 153
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2616,
+    "area": 2616,
+    "deck": 119
+   },
+   {
+    "stroke": 3,
+    "over_rock": 3793,
+    "area": 3793,
+    "deck": 85
+   },
+   {
+    "stroke": 5,
+    "over_rock": 3254,
+    "area": 3254,
+    "deck": 153
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2768,
+    "area": 2768,
+    "deck": 119
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2966,
+    "area": 2966,
+    "deck": 85
+   }
+  ],
+  "boat": {
+   "center": [
+    172,
+    65
+   ],
+   "bow": [
+    0.988,
+    0.158
+   ],
+   "length": 79.704
+  },
+  "dock_cut": 144,
+  "dials": 0,
+  "rope": 2,
+  "x": 291,
+  "y": 78,
+  "side": 1,
+  "low": 18,
+  "high": 85,
+  "home": 47,
+  "return_x": 321,
+  "apex": 124,
+  "sitting_cost": 23.1538,
+  "positions": 68,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     291,
+     49
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 85,
+    "connected": true,
+    "goal": [
+     315,
+     149
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 18,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     102.0,
+     226.0
+    ],
+    "top": 129,
+    "reach": 31.76476034853718,
+    "first": 0,
+    "radius": 26.553,
+    "level": 2,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     200.0,
+     225.0
+    ],
+    "top": 141,
+    "reach": 26.40075756488817,
+    "first": 0,
+    "radius": 22.745,
+    "level": 2,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     270.0,
+     157.0
+    ],
+    "top": 140,
+    "reach": 44.77722635447622,
+    "first": 0,
+    "radius": 35.792,
+    "level": 4,
+    "stroke": 2
+   }
+  ],
+  "deck": 136,
+  "hewn": 39169,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2217,
+    "area": 2217,
+    "deck": 136
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1781,
+    "area": 1781,
+    "deck": 136
+   },
+   {
+    "stroke": 2,
+    "over_rock": 4021,
+    "area": 4021,
+    "deck": 136
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2135,
+    "area": 2148,
+    "deck": 136
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2750,
+    "area": 2750,
+    "deck": 136
+   }
+  ],
+  "boat": {
+   "center": [
+    221,
+    73
+   ],
+   "bow": [
+    -0.818,
+    0.575
+   ],
+   "length": 83.804
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 96,
+  "y": 75,
+  "side": -1,
+  "low": 18,
+  "high": 136,
+  "home": 69,
+  "return_x": 66,
+  "apex": 175,
+  "sitting_cost": -6.1124,
+  "positions": 119,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     96,
+     46
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 136,
+    "connected": true,
+    "goal": [
+     99,
+     152
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 19,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     104.0,
+     230.0
+    ],
+    "top": 114,
+    "reach": 33.1058907144937,
+    "first": 0,
+    "radius": 27.505,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     274.0,
+     169.0
+    ],
+    "top": 156,
+    "reach": 42.05948168962618,
+    "first": 1,
+    "radius": 33.862,
+    "level": 5,
+    "stroke": 1
+   }
+  ],
+  "deck": 121,
+  "hewn": 24852,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2376,
+    "area": 2376,
+    "deck": 121
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3599,
+    "area": 3599,
+    "deck": 155
+   },
+   {
+    "stroke": 4,
+    "over_rock": 1905,
+    "area": 1923,
+    "deck": 121
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2790,
+    "area": 2792,
+    "deck": 155
+   }
+  ],
+  "boat": {
+   "center": [
+    236,
+    80
+   ],
+   "bow": [
+    0.995,
+    -0.1
+   ],
+   "length": 82.103
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 105,
+  "y": 96,
+  "side": -1,
+  "low": 18,
+  "high": 121,
+  "home": 62,
+  "return_x": 75,
+  "apex": 160,
+  "sitting_cost": -8.1563,
+  "positions": 104,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     105,
+     67
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 121,
+    "connected": true,
+    "goal": [
+     114,
+     181
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 20,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     93.0,
+     180.0
+    ],
+    "top": 68,
+    "reach": 43.01162633521314,
+    "first": 0,
+    "radius": 34.538,
+    "level": 2,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     138.0,
+     258.0
+    ],
+    "top": 91,
+    "reach": 43.18564576337837,
+    "first": 1,
+    "radius": 34.662,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     261.0,
+     189.0
+    ],
+    "top": 132,
+    "reach": 33.015148038438355,
+    "first": 2,
+    "radius": 27.441,
+    "level": 6,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     285.0,
+     250.0
+    ],
+    "top": 117,
+    "reach": 25.495097567963924,
+    "first": 1,
+    "radius": 22.102,
+    "level": 4,
+    "stroke": 3
+   }
+  ],
+  "deck": 75,
+  "hewn": 28227,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3749,
+    "area": 3749,
+    "deck": 75
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3779,
+    "area": 3779,
+    "deck": 109
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2367,
+    "area": 2367,
+    "deck": 143
+   },
+   {
+    "stroke": 3,
+    "over_rock": 1534,
+    "area": 1534,
+    "deck": 109
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2717,
+    "area": 2718,
+    "deck": 75
+   },
+   {
+    "stroke": 9,
+    "over_rock": 2978,
+    "area": 2978,
+    "deck": 109
+   },
+   {
+    "stroke": 10,
+    "over_rock": 2408,
+    "area": 2427,
+    "deck": 143
+   }
+  ],
+  "boat": {
+   "center": [
+    314,
+    100
+   ],
+   "bow": [
+    0.859,
+    0.512
+   ],
+   "length": 62.402
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 234,
+  "y": 66,
+  "side": 1,
+  "low": 18,
+  "high": 75,
+  "home": 43,
+  "return_x": 264,
+  "apex": 114,
+  "sitting_cost": 15.8071,
+  "positions": 58,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     234,
+     37
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 75,
+    "connected": true,
+    "goal": [
+     114,
+     144
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 21,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     156.0,
+     209.0
+    ],
+    "top": 153,
+    "reach": 39.20459156782532,
+    "first": 1,
+    "radius": 31.835,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     315.0,
+     197.0
+    ],
+    "top": 109,
+    "reach": 24.041630560342615,
+    "first": 0,
+    "radius": 21.07,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 116,
+  "hewn": 17024,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3182,
+    "area": 3182,
+    "deck": 150
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1397,
+    "area": 1397,
+    "deck": 116
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2896,
+    "area": 3037,
+    "deck": 150
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2152,
+    "area": 2162,
+    "deck": 116
+   }
+  ],
+  "boat": {
+   "center": [
+    145,
+    78
+   ],
+   "bow": [
+    0.915,
+    -0.403
+   ],
+   "length": 78.141
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 285,
+  "y": 72,
+  "side": 1,
+  "low": 18,
+  "high": 116,
+  "home": 60,
+  "return_x": 315,
+  "apex": 155,
+  "sitting_cost": -4.3116,
+  "positions": 99,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     285,
+     43
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 116,
+    "connected": true,
+    "goal": [
+     328,
+     139
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 22,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     78.0,
+     261.0
+    ],
+    "top": 115,
+    "reach": 28.160255680657446,
+    "first": 0,
+    "radius": 23.994,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     190.0,
+     222.0
+    ],
+    "top": 142,
+    "reach": 36.124783736376884,
+    "first": 1,
+    "radius": 29.649,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 122,
+  "hewn": 203,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1810,
+    "area": 1810,
+    "deck": 122
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2757,
+    "area": 2757,
+    "deck": 156
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2257,
+    "area": 2317,
+    "deck": 122
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2779,
+    "area": 2796,
+    "deck": 156
+   }
+  ],
+  "boat": {
+   "center": [
+    233,
+    89
+   ],
+   "bow": [
+    -0.97,
+    -0.243
+   ],
+   "length": 83.419
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 1,
+  "x": 75,
+  "y": 120,
+  "side": -1,
+  "low": 18,
+  "high": 122,
+  "home": 63,
+  "return_x": 45,
+  "apex": 161,
+  "sitting_cost": -11.3254,
+  "positions": 105,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     75,
+     91
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 122,
+    "connected": true,
+    "goal": [
+     76,
+     198
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 23,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     84.0,
+     242.0
+    ],
+    "top": 125,
+    "reach": 30.0,
+    "first": 0,
+    "radius": 25.3,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     233.0,
+     227.0
+    ],
+    "top": 155,
+    "reach": 29.966648127543394,
+    "first": 1,
+    "radius": 25.276,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     311.0,
+     229.0
+    ],
+    "top": 141,
+    "reach": 21.0,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 132,
+  "hewn": 10922,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2016,
+    "area": 2016,
+    "deck": 132
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2013,
+    "area": 2013,
+    "deck": 166
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1181,
+    "area": 1181,
+    "deck": 132
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2722,
+    "area": 2724,
+    "deck": 132
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2070,
+    "area": 2109,
+    "deck": 132
+   }
+  ],
+  "boat": {
+   "center": [
+    234,
+    79
+   ],
+   "bow": [
+    1.0,
+    0.015
+   ],
+   "length": 77.694
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 84,
+  "y": 99,
+  "side": -1,
+  "low": 18,
+  "high": 132,
+  "home": 67,
+  "return_x": 54,
+  "apex": 171,
+  "sitting_cost": -12.2211,
+  "positions": 115,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     84,
+     70
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 132,
+    "connected": true,
+    "goal": [
+     91,
+     177
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 24,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     99.0,
+     201.0
+    ],
+    "top": 158,
+    "reach": 32.64965543462902,
+    "first": 1,
+    "radius": 27.181,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     218.0,
+     248.0
+    ],
+    "top": 149,
+    "reach": 17.4928556845359,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     281.0,
+     230.0
+    ],
+    "top": 136,
+    "reach": 43.174066289845804,
+    "first": 0,
+    "radius": 34.654,
+    "level": 2,
+    "stroke": 2
+   }
+  ],
+  "deck": 143,
+  "hewn": 27752,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2322,
+    "area": 2322,
+    "deck": 177
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1186,
+    "area": 1186,
+    "deck": 143
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3775,
+    "area": 3775,
+    "deck": 143
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2438,
+    "area": 2438,
+    "deck": 143
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2549,
+    "area": 2549,
+    "deck": 143
+   }
+  ],
+  "boat": {
+   "center": [
+    145,
+    78
+   ],
+   "bow": [
+    0.937,
+    0.35
+   ],
+   "length": 81.644
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 306,
+  "y": 114,
+  "side": 1,
+  "low": 18,
+  "high": 143,
+  "home": 72,
+  "return_x": 336,
+  "apex": 182,
+  "sitting_cost": -5.6211,
+  "positions": 126,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     306,
+     85
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 143,
+    "connected": true,
+    "goal": [
+     295,
+     191
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 25,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     81.0,
+     181.0
+    ],
+    "top": 115,
+    "reach": 29.614185789921695,
+    "first": 0,
+    "radius": 25.026,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     158.0,
+     197.0
+    ],
+    "top": 137,
+    "reach": 30.0,
+    "first": 1,
+    "radius": 25.3,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     224.0,
+     215.0
+    ],
+    "top": 144,
+    "reach": 36.76955262170047,
+    "first": 1,
+    "radius": 30.106,
+    "level": 5,
+    "stroke": 2
+   }
+  ],
+  "deck": 122,
+  "hewn": 64,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1965,
+    "area": 1965,
+    "deck": 122
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2016,
+    "area": 2016,
+    "deck": 156
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2844,
+    "area": 2844,
+    "deck": 156
+   },
+   {
+    "stroke": 5,
+    "over_rock": 3140,
+    "area": 3253,
+    "deck": 156
+   }
+  ],
+  "boat": {
+   "center": [
+    236,
+    78
+   ],
+   "bow": [
+    0.997,
+    -0.078
+   ],
+   "length": 75.75
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 108,
+  "y": 66,
+  "side": -1,
+  "low": 18,
+  "high": 122,
+  "home": 63,
+  "return_x": 78,
+  "apex": 161,
+  "sitting_cost": -7.1376,
+  "positions": 105,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     108,
+     37
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 122,
+    "connected": true,
+    "goal": [
+     92,
+     152
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 26,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     103.0,
+     234.0
+    ],
+    "top": 129,
+    "reach": 43.73785545725808,
+    "first": 2,
+    "radius": 35.054,
+    "level": 6,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     312.0,
+     228.0
+    ],
+    "top": 65,
+    "reach": 25.612496949731394,
+    "first": 0,
+    "radius": 22.185,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 72,
+  "hewn": 4327,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3862,
+    "area": 3862,
+    "deck": 140
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1930,
+    "area": 1930,
+    "deck": 72
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3610,
+    "area": 3610,
+    "deck": 140
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2186,
+    "area": 2186,
+    "deck": 72
+   }
+  ],
+  "boat": {
+   "center": [
+    151,
+    75
+   ],
+   "bow": [
+    -0.996,
+    0.085
+   ],
+   "length": 83.978
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 306,
+  "y": 93,
+  "side": 1,
+  "low": 18,
+  "high": 72,
+  "home": 41,
+  "return_x": 336,
+  "apex": 111,
+  "sitting_cost": -12.9859,
+  "positions": 55,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     306,
+     64
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 72,
+    "connected": true,
+    "goal": [
+     310,
+     171
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 27,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     157.0,
+     222.0
+    ],
+    "top": 162,
+    "reach": 34.132096331752024,
+    "first": 1,
+    "radius": 28.234,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     232.0,
+     214.0
+    ],
+    "top": 146,
+    "reach": 28.160255680657446,
+    "first": 1,
+    "radius": 23.994,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     307.0,
+     214.0
+    ],
+    "top": 113,
+    "reach": 36.24913792078372,
+    "first": 0,
+    "radius": 29.737,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 120,
+  "hewn": 42769,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2507,
+    "area": 2507,
+    "deck": 154
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1811,
+    "area": 1811,
+    "deck": 154
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2778,
+    "area": 2778,
+    "deck": 120
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2312,
+    "area": 2312,
+    "deck": 154
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2254,
+    "area": 2277,
+    "deck": 154
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2555,
+    "area": 2714,
+    "deck": 120
+   }
+  ],
+  "boat": {
+   "center": [
+    153,
+    65
+   ],
+   "bow": [
+    0.993,
+    0.118
+   ],
+   "length": 83.969
+  },
+  "dock_cut": 278,
+  "dials": 0,
+  "rope": 0,
+  "x": 261,
+  "y": 57,
+  "side": 1,
+  "low": 18,
+  "high": 120,
+  "home": 62,
+  "return_x": 291,
+  "apex": 159,
+  "sitting_cost": 2.6179,
+  "positions": 103,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     261,
+     28
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 120,
+    "connected": true,
+    "goal": [
+     317,
+     153
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 28,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     128.0,
+     222.0
+    ],
+    "top": 131,
+    "reach": 30.01666203960727,
+    "first": 1,
+    "radius": 25.312,
+    "level": 6,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     254.0,
+     252.0
+    ],
+    "top": 110,
+    "reach": 17.029386365926403,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     286.0,
+     195.0
+    ],
+    "top": 115,
+    "reach": 38.2099463490856,
+    "first": 0,
+    "radius": 31.129,
+    "level": 2,
+    "stroke": 2
+   }
+  ],
+  "deck": 117,
+  "hewn": 4722,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2209,
+    "area": 2209,
+    "deck": 151
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1184,
+    "area": 1184,
+    "deck": 117
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3045,
+    "area": 3045,
+    "deck": 117
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2437,
+    "area": 2559,
+    "deck": 151
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2011,
+    "area": 2011,
+    "deck": 117
+   },
+   {
+    "stroke": 9,
+    "over_rock": 1886,
+    "area": 1931,
+    "deck": 117
+   }
+  ],
+  "boat": {
+   "center": [
+    205,
+    50
+   ],
+   "bow": [
+    1.0,
+    -0.005
+   ],
+   "length": 83.935
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 150,
+  "y": 129,
+  "side": -1,
+  "low": 18,
+  "high": 117,
+  "home": 61,
+  "return_x": 120,
+  "apex": 156,
+  "sitting_cost": 17.4804,
+  "positions": 100,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     150,
+     100
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 117,
+    "connected": true,
+    "goal": [
+     257,
+     170
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 29,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     108.0,
+     149.0
+    ],
+    "top": 99,
+    "reach": 42.95346318982906,
+    "first": 0,
+    "radius": 34.497,
+    "level": 2,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     145.0,
+     216.0
+    ],
+    "top": 117,
+    "reach": 43.965895873961216,
+    "first": 1,
+    "radius": 35.216,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     208.0,
+     197.0
+    ],
+    "top": 151,
+    "reach": 19.72308292331602,
+    "first": 2,
+    "radius": 19.4,
+    "level": 5,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     286.0,
+     214.0
+    ],
+    "top": 148,
+    "reach": 18.384776310850235,
+    "first": 1,
+    "radius": 19.4,
+    "level": 4,
+    "stroke": 3
+   }
+  ],
+  "deck": 106,
+  "hewn": 46428,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3739,
+    "area": 3739,
+    "deck": 106
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3897,
+    "area": 3897,
+    "deck": 140
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1455,
+    "area": 1455,
+    "deck": 174
+   },
+   {
+    "stroke": 3,
+    "over_rock": 1190,
+    "area": 1190,
+    "deck": 140
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2930,
+    "area": 2930,
+    "deck": 106
+   },
+   {
+    "stroke": 8,
+    "over_rock": 3428,
+    "area": 3582,
+    "deck": 140
+   },
+   {
+    "stroke": 10,
+    "over_rock": 1610,
+    "area": 1716,
+    "deck": 174
+   },
+   {
+    "stroke": 12,
+    "over_rock": 1929,
+    "area": 1929,
+    "deck": 140
+   }
+  ],
+  "boat": {
+   "center": [
+    269,
+    123
+   ],
+   "bow": [
+    -0.996,
+    0.084
+   ],
+   "length": 83.387
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 234,
+  "y": 81,
+  "side": 1,
+  "low": 18,
+  "high": 106,
+  "home": 56,
+  "return_x": 264,
+  "apex": 145,
+  "sitting_cost": 16.1532,
+  "positions": 89,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     234,
+     52
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 106,
+    "connected": true,
+    "goal": [
+     139,
+     121
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 30,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     143.0,
+     202.0
+    ],
+    "top": 147,
+    "reach": 34.539832078341085,
+    "first": 2,
+    "radius": 28.523,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     295.0,
+     136.0
+    ],
+    "top": 92,
+    "reach": 34.785054261852174,
+    "first": 0,
+    "radius": 28.697,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 99,
+  "hewn": 70,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2555,
+    "area": 2555,
+    "deck": 167
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2586,
+    "area": 2586,
+    "deck": 99
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3076,
+    "area": 3107,
+    "deck": 167
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2759,
+    "area": 2760,
+    "deck": 99
+   }
+  ],
+  "boat": {
+   "center": [
+    156,
+    86
+   ],
+   "bow": [
+    0.905,
+    0.426
+   ],
+   "length": 67.536
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 1,
+  "x": 219,
+  "y": 54,
+  "side": 1,
+  "low": 18,
+  "high": 99,
+  "home": 53,
+  "return_x": 249,
+  "apex": 138,
+  "sitting_cost": 28.4448,
+  "positions": 82,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     219,
+     25
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 99,
+    "connected": true,
+    "goal": [
+     268,
+     117
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 31,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     101.0,
+     194.0
+    ],
+    "top": 140,
+    "reach": 39.66106403010388,
+    "first": 0,
+    "radius": 32.159,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     285.0,
+     203.0
+    ],
+    "top": 128,
+    "reach": 34.36568055487916,
+    "first": 0,
+    "radius": 28.4,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 135,
+  "hewn": 21157,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3251,
+    "area": 3251,
+    "deck": 135
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2542,
+    "area": 2542,
+    "deck": 135
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2571,
+    "area": 2571,
+    "deck": 135
+   },
+   {
+    "stroke": 4,
+    "over_rock": 1853,
+    "area": 2188,
+    "deck": 135
+   }
+  ],
+  "boat": {
+   "center": [
+    235,
+    63
+   ],
+   "bow": [
+    -0.997,
+    0.079
+   ],
+   "length": 76.968
+  },
+  "dock_cut": 129,
+  "dials": 0,
+  "rope": 1,
+  "x": 120,
+  "y": 66,
+  "side": -1,
+  "low": 18,
+  "high": 135,
+  "home": 68,
+  "return_x": 90,
+  "apex": 174,
+  "sitting_cost": -6.3098,
+  "positions": 118,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     120,
+     37
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 135,
+    "connected": true,
+    "goal": [
+     131,
+     142
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 32,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     61.0,
+     223.0
+    ],
+    "top": 133,
+    "reach": 33.24154027718932,
+    "first": 1,
+    "radius": 27.601,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     111.0,
+     181.0
+    ],
+    "top": 143,
+    "reach": 41.773197148410844,
+    "first": 1,
+    "radius": 33.659,
+    "level": 6,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     263.0,
+     272.0
+    ],
+    "top": 99,
+    "reach": 43.04648650006177,
+    "first": 0,
+    "radius": 34.563,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 106,
+  "hewn": 37371,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2394,
+    "area": 2394,
+    "deck": 140
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3557,
+    "area": 3557,
+    "deck": 140
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3759,
+    "area": 3759,
+    "deck": 106
+   },
+   {
+    "stroke": 6,
+    "over_rock": 3101,
+    "area": 3175,
+    "deck": 140
+   },
+   {
+    "stroke": 8,
+    "over_rock": 3032,
+    "area": 3187,
+    "deck": 140
+   },
+   {
+    "stroke": 10,
+    "over_rock": 2870,
+    "area": 2870,
+    "deck": 106
+   }
+  ],
+  "boat": {
+   "center": [
+    158,
+    75
+   ],
+   "bow": [
+    1.0,
+    -0.007
+   ],
+   "length": 83.56
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 285,
+  "y": 150,
+  "side": 1,
+  "low": 18,
+  "high": 106,
+  "home": 56,
+  "return_x": 315,
+  "apex": 145,
+  "sitting_cost": -0.5033,
+  "positions": 89,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     285,
+     121
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 106,
+    "connected": true,
+    "goal": [
+     236,
+     216
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 33,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     108.0,
+     172.0
+    ],
+    "top": 154,
+    "reach": 36.124783736376884,
+    "first": 0,
+    "radius": 29.649,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     200.0,
+     216.0
+    ],
+    "top": 161,
+    "reach": 32.2490309931942,
+    "first": 0,
+    "radius": 26.897,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     291.0,
+     275.0
+    ],
+    "top": 153,
+    "reach": 40.22437072223753,
+    "first": 0,
+    "radius": 32.559,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 152,
+  "hewn": 54533,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2759,
+    "area": 2759,
+    "deck": 152
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2276,
+    "area": 2276,
+    "deck": 152
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3332,
+    "area": 3332,
+    "deck": 152
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2355,
+    "area": 2464,
+    "deck": 152
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2270,
+    "area": 2345,
+    "deck": 152
+   }
+  ],
+  "boat": {
+   "center": [
+    144,
+    80
+   ],
+   "bow": [
+    0.992,
+    0.126
+   ],
+   "length": 78.573
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 246,
+  "y": 81,
+  "side": 1,
+  "low": 18,
+  "high": 152,
+  "home": 76,
+  "return_x": 276,
+  "apex": 191,
+  "sitting_cost": 0.1094,
+  "positions": 135,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     246,
+     52
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 152,
+    "connected": true,
+    "goal": [
+     212,
+     146
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 34,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     111.0,
+     223.0
+    ],
+    "top": 149,
+    "reach": 42.720018726587654,
+    "first": 1,
+    "radius": 34.331,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     282.0,
+     237.0
+    ],
+    "top": 111,
+    "reach": 29.410882339705484,
+    "first": 0,
+    "radius": 24.882,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 118,
+  "hewn": 4471,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3705,
+    "area": 3705,
+    "deck": 152
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2128,
+    "area": 2128,
+    "deck": 118
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2686,
+    "area": 2985,
+    "deck": 152
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2187,
+    "area": 2517,
+    "deck": 118
+   }
+  ],
+  "boat": {
+   "center": [
+    145,
+    77
+   ],
+   "bow": [
+    -0.98,
+    0.199
+   ],
+   "length": 81.08
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 297,
+  "y": 135,
+  "side": 1,
+  "low": 18,
+  "high": 118,
+  "home": 61,
+  "return_x": 327,
+  "apex": 157,
+  "sitting_cost": -6.6778,
+  "positions": 101,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     297,
+     106
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 118,
+    "connected": true,
+    "goal": [
+     264,
+     201
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 35,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     98.0,
+     236.0
+    ],
+    "top": 115,
+    "reach": 37.656340767525464,
+    "first": 0,
+    "radius": 30.736,
+    "level": 2,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     146.0,
+     190.0
+    ],
+    "top": 120,
+    "reach": 19.79898987322333,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     276.0,
+     239.0
+    ],
+    "top": 138,
+    "reach": 39.81205847478876,
+    "first": 1,
+    "radius": 32.267,
+    "level": 5,
+    "stroke": 2
+   }
+  ],
+  "deck": 122,
+  "hewn": 2787,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2965,
+    "area": 2965,
+    "deck": 122
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1181,
+    "area": 1181,
+    "deck": 122
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3276,
+    "area": 3276,
+    "deck": 156
+   },
+   {
+    "stroke": 4,
+    "over_rock": 1865,
+    "area": 2365,
+    "deck": 122
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2572,
+    "area": 2635,
+    "deck": 156
+   }
+  ],
+  "boat": {
+   "center": [
+    215,
+    61
+   ],
+   "bow": [
+    0.903,
+    -0.429
+   ],
+   "length": 83.908
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 108,
+  "y": 75,
+  "side": -1,
+  "low": 18,
+  "high": 122,
+  "home": 63,
+  "return_x": 78,
+  "apex": 161,
+  "sitting_cost": -7.2964,
+  "positions": 105,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     108,
+     46
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 122,
+    "connected": true,
+    "goal": [
+     126,
+     148
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 36,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     79.0,
+     223.0
+    ],
+    "top": 98,
+    "reach": 31.0,
+    "first": 0,
+    "radius": 26.01,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     210.0,
+     237.0
+    ],
+    "top": 130,
+    "reach": 21.18962010041709,
+    "first": 1,
+    "radius": 19.4,
+    "level": 6,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     265.0,
+     178.0
+    ],
+    "top": 128,
+    "reach": 13.0,
+    "first": 1,
+    "radius": 19.4,
+    "level": 4,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     300.0,
+     234.0
+    ],
+    "top": 116,
+    "reach": 35.90264614203248,
+    "first": 1,
+    "radius": 29.491,
+    "level": 3,
+    "stroke": 3
+   }
+  ],
+  "deck": 105,
+  "hewn": 23738,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2124,
+    "area": 2124,
+    "deck": 105
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1191,
+    "area": 1191,
+    "deck": 139
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1063,
+    "area": 1191,
+    "deck": 139
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2736,
+    "area": 2736,
+    "deck": 139
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2792,
+    "area": 2933,
+    "deck": 105
+   },
+   {
+    "stroke": 7,
+    "over_rock": 1608,
+    "area": 1653,
+    "deck": 139
+   },
+   {
+    "stroke": 9,
+    "over_rock": 1495,
+    "area": 1881,
+    "deck": 139
+   },
+   {
+    "stroke": 11,
+    "over_rock": 2852,
+    "area": 2948,
+    "deck": 139
+   }
+  ],
+  "boat": {
+   "center": [
+    226,
+    82
+   ],
+   "bow": [
+    0.993,
+    -0.122
+   ],
+   "length": 79.784
+  },
+  "dock_cut": 3448,
+  "dials": 0,
+  "rope": 2,
+  "x": 96,
+  "y": 75,
+  "side": -1,
+  "low": 18,
+  "high": 105,
+  "home": 55,
+  "return_x": 66,
+  "apex": 144,
+  "sitting_cost": -11.1268,
+  "positions": 88,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     96,
+     46
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 105,
+    "connected": true,
+    "goal": [
+     87,
+     152
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 37,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     82.0,
+     174.0
+    ],
+    "top": 109,
+    "reach": 31.144823004794873,
+    "first": 0,
+    "radius": 26.113,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     205.0,
+     220.0
+    ],
+    "top": 140,
+    "reach": 32.64965543462902,
+    "first": 1,
+    "radius": 27.181,
+    "level": 5,
+    "stroke": 1
+   }
+  ],
+  "deck": 116,
+  "hewn": 9541,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2143,
+    "area": 2143,
+    "deck": 116
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2892,
+    "area": 2892,
+    "deck": 150
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2054,
+    "area": 2266,
+    "deck": 116
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2827,
+    "area": 2846,
+    "deck": 150
+   }
+  ],
+  "boat": {
+   "center": [
+    243,
+    69
+   ],
+   "bow": [
+    0.994,
+    0.108
+   ],
+   "length": 83.997
+  },
+  "dock_cut": 155,
+  "dials": 0,
+  "rope": 1,
+  "x": 147,
+  "y": 54,
+  "side": -1,
+  "low": 18,
+  "high": 116,
+  "home": 60,
+  "return_x": 117,
+  "apex": 155,
+  "sitting_cost": -2.7262,
+  "positions": 99,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     147,
+     25
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 116,
+    "connected": true,
+    "goal": [
+     128,
+     127
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 38,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     162.0,
+     223.0
+    ],
+    "top": 156,
+    "reach": 43.139309220245984,
+    "first": 1,
+    "radius": 34.629,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     233.0,
+     251.0
+    ],
+    "top": 125,
+    "reach": 43.18564576337837,
+    "first": 0,
+    "radius": 34.662,
+    "level": 2,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     301.0,
+     218.0
+    ],
+    "top": 115,
+    "reach": 43.139309220245984,
+    "first": 0,
+    "radius": 34.629,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 122,
+  "hewn": 46548,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3771,
+    "area": 3771,
+    "deck": 156
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3775,
+    "area": 3775,
+    "deck": 122
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3771,
+    "area": 3771,
+    "deck": 122
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2409,
+    "area": 2414,
+    "deck": 156
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2920,
+    "area": 2920,
+    "deck": 122
+   }
+  ],
+  "boat": {
+   "center": [
+    153,
+    75
+   ],
+   "bow": [
+    0.961,
+    0.277
+   ],
+   "length": 83.616
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 309,
+  "y": 99,
+  "side": 1,
+  "low": 18,
+  "high": 122,
+  "home": 63,
+  "return_x": 339,
+  "apex": 161,
+  "sitting_cost": -9.7577,
+  "positions": 105,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     309,
+     70
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 122,
+    "connected": true,
+    "goal": [
+     296,
+     174
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 39,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     66.0,
+     234.0
+    ],
+    "top": 142,
+    "reach": 16.97056274847714,
+    "first": 1,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     125.0,
+     205.0
+    ],
+    "top": 144,
+    "reach": 39.84971769034255,
+    "first": 1,
+    "radius": 32.293,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     241.0,
+     239.0
+    ],
+    "top": 119,
+    "reach": 14.317821063276353,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     294.0,
+     199.0
+    ],
+    "top": 115,
+    "reach": 35.35533905932738,
+    "first": 0,
+    "radius": 29.102,
+    "level": 3,
+    "stroke": 3
+   }
+  ],
+  "deck": 122,
+  "hewn": 1697,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1150,
+    "area": 1191,
+    "deck": 156
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3279,
+    "area": 3279,
+    "deck": 156
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1155,
+    "area": 1184,
+    "deck": 122
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2643,
+    "area": 2711,
+    "deck": 122
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2448,
+    "area": 2488,
+    "deck": 156
+   },
+   {
+    "stroke": 10,
+    "over_rock": 1996,
+    "area": 2143,
+    "deck": 122
+   }
+  ],
+  "boat": {
+   "center": [
+    207,
+    146
+   ],
+   "bow": [
+    0.986,
+    -0.167
+   ],
+   "length": 52.347
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 150,
+  "y": 105,
+  "side": -1,
+  "low": 18,
+  "high": 122,
+  "home": 63,
+  "return_x": 120,
+  "apex": 161,
+  "sitting_cost": 16.4668,
+  "positions": 105,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     150,
+     76
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 122,
+    "connected": true,
+    "goal": [
+     237,
+     194
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 40,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     108.0,
+     303.0
+    ],
+    "top": 120,
+    "reach": 14.560219778561036,
+    "first": 1,
+    "radius": 19.4,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     140.0,
+     246.0
+    ],
+    "top": 137,
+    "reach": 42.190046219457976,
+    "first": 2,
+    "radius": 33.955,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     185.0,
+     327.0
+    ],
+    "top": 83,
+    "reach": 15.231546211727817,
+    "first": 0,
+    "radius": 19.4,
+    "level": 4,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     293.0,
+     211.0
+    ],
+    "top": 126,
+    "reach": 41.036569057366385,
+    "first": 1,
+    "radius": 33.136,
+    "level": 3,
+    "stroke": 3
+   }
+  ],
+  "deck": 90,
+  "hewn": 56937,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1144,
+    "area": 1188,
+    "deck": 124
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3625,
+    "area": 3625,
+    "deck": 158
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1044,
+    "area": 1181,
+    "deck": 90
+   },
+   {
+    "stroke": 3,
+    "over_rock": 3452,
+    "area": 3452,
+    "deck": 124
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2431,
+    "area": 2488,
+    "deck": 124
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2672,
+    "area": 2672,
+    "deck": 158
+   },
+   {
+    "stroke": 9,
+    "over_rock": 2105,
+    "area": 2540,
+    "deck": 90
+   },
+   {
+    "stroke": 11,
+    "over_rock": 2749,
+    "area": 2749,
+    "deck": 124
+   }
+  ],
+  "boat": {
+   "center": [
+    235,
+    82
+   ],
+   "bow": [
+    0.965,
+    0.263
+   ],
+   "length": 82.264
+  },
+  "dock_cut": 54426,
+  "dials": 0,
+  "rope": 2,
+  "x": 123,
+  "y": 126,
+  "side": -1,
+  "low": 18,
+  "high": 90,
+  "home": 49,
+  "return_x": 93,
+  "apex": 129,
+  "sitting_cost": 523.7804,
+  "positions": 73,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     123,
+     97
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 90,
+    "connected": true,
+    "goal": [
+     180,
+     252
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 41,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     90.0,
+     197.0
+    ],
+    "top": 135,
+    "reach": 28.635642126552707,
+    "first": 0,
+    "radius": 24.331,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     186.0,
+     229.0
+    ],
+    "top": 148,
+    "reach": 30.528675044947494,
+    "first": 0,
+    "radius": 25.675,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     298.0,
+     238.0
+    ],
+    "top": 138,
+    "reach": 27.892651361962706,
+    "first": 0,
+    "radius": 23.804,
+    "level": 2,
+    "stroke": 2
+   }
+  ],
+  "deck": 142,
+  "hewn": 22145,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1866,
+    "area": 1866,
+    "deck": 142
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2069,
+    "area": 2069,
+    "deck": 142
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1781,
+    "area": 1781,
+    "deck": 142
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2607,
+    "area": 2616,
+    "deck": 142
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2418,
+    "area": 2445,
+    "deck": 142
+   }
+  ],
+  "boat": {
+   "center": [
+    170,
+    54
+   ],
+   "bow": [
+    -0.981,
+    -0.194
+   ],
+   "length": 73.123
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 300,
+  "y": 105,
+  "side": 1,
+  "low": 18,
+  "high": 142,
+  "home": 71,
+  "return_x": 330,
+  "apex": 181,
+  "sitting_cost": -4.5479,
+  "positions": 125,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     300,
+     76
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 142,
+    "connected": true,
+    "goal": [
+     279,
+     177
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 42,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     95.0,
+     263.0
+    ],
+    "top": 120,
+    "reach": 38.28837943815329,
+    "first": 0,
+    "radius": 31.185,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     154.0,
+     222.0
+    ],
+    "top": 149,
+    "reach": 42.42640687119285,
+    "first": 1,
+    "radius": 34.123,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     284.0,
+     186.0
+    ],
+    "top": 118,
+    "reach": 29.017236257093817,
+    "first": 0,
+    "radius": 24.602,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 125,
+  "hewn": 15502,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3056,
+    "area": 3056,
+    "deck": 125
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3662,
+    "area": 3662,
+    "deck": 159
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1902,
+    "area": 1902,
+    "deck": 125
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2434,
+    "area": 2477,
+    "deck": 125
+   },
+   {
+    "stroke": 8,
+    "over_rock": 3291,
+    "area": 3337,
+    "deck": 159
+   }
+  ],
+  "boat": {
+   "center": [
+    145,
+    66
+   ],
+   "bow": [
+    1.0,
+    -0.011
+   ],
+   "length": 80.627
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 276,
+  "y": 66,
+  "side": 1,
+  "low": 18,
+  "high": 125,
+  "home": 64,
+  "return_x": 306,
+  "apex": 164,
+  "sitting_cost": -6.8108,
+  "positions": 108,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     276,
+     37
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 125,
+    "connected": true,
+    "goal": [
+     289,
+     156
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 43,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     89.0,
+     219.0
+    ],
+    "top": 147,
+    "reach": 41.048751503547585,
+    "first": 1,
+    "radius": 33.145,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     147.0,
+     252.0
+    ],
+    "top": 131,
+    "reach": 18.867962264113206,
+    "first": 1,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     301.0,
+     170.0
+    ],
+    "top": 101,
+    "reach": 25.0,
+    "first": 0,
+    "radius": 21.75,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 108,
+  "hewn": 27953,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3456,
+    "area": 3456,
+    "deck": 142
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1181,
+    "area": 1181,
+    "deck": 142
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1488,
+    "area": 1488,
+    "deck": 108
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2197,
+    "area": 2197,
+    "deck": 108
+   }
+  ],
+  "boat": {
+   "center": [
+    152,
+    85
+   ],
+   "bow": [
+    0.918,
+    0.396
+   ],
+   "length": 82.346
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 240,
+  "y": 54,
+  "side": 1,
+  "low": 18,
+  "high": 108,
+  "home": 57,
+  "return_x": 270,
+  "apex": 147,
+  "sitting_cost": -2.3363,
+  "positions": 91,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     240,
+     25
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 108,
+    "connected": true,
+    "goal": [
+     273,
+     119
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 44,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     104.0,
+     251.0
+    ],
+    "top": 140,
+    "reach": 42.95346318982906,
+    "first": 2,
+    "radius": 34.497,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     234.0,
+     224.0
+    ],
+    "top": 113,
+    "reach": 28.600699292150182,
+    "first": 1,
+    "radius": 24.306,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     292.0,
+     165.0
+    ],
+    "top": 73,
+    "reach": 39.66106403010388,
+    "first": 0,
+    "radius": 32.159,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 80,
+  "hewn": 41045,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3743,
+    "area": 3743,
+    "deck": 148
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1862,
+    "area": 1862,
+    "deck": 114
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3248,
+    "area": 3248,
+    "deck": 80
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2895,
+    "area": 2895,
+    "deck": 148
+   },
+   {
+    "stroke": 8,
+    "over_rock": 3136,
+    "area": 3161,
+    "deck": 114
+   }
+  ],
+  "boat": {
+   "center": [
+    71,
+    98
+   ],
+   "bow": [
+    0.865,
+    -0.501
+   ],
+   "length": 65.072
+  },
+  "dock_cut": 2,
+  "dials": 1,
+  "rope": 0,
+  "x": 150,
+  "y": 96,
+  "side": -1,
+  "low": 18,
+  "high": 80,
+  "home": 45,
+  "return_x": 120,
+  "apex": 119,
+  "sitting_cost": 19.0443,
+  "positions": 63,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     150,
+     67
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 80,
+    "connected": true,
+    "goal": [
+     261,
+     143
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 45,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     95.0,
+     225.0
+    ],
+    "top": 99,
+    "reach": 40.496913462633174,
+    "first": 0,
+    "radius": 32.753,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     251.0,
+     198.0
+    ],
+    "top": 132,
+    "reach": 43.41658669218482,
+    "first": 1,
+    "radius": 34.826,
+    "level": 5,
+    "stroke": 1
+   }
+  ],
+  "deck": 106,
+  "hewn": 2802,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3443,
+    "area": 3443,
+    "deck": 106
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3806,
+    "area": 3806,
+    "deck": 140
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2976,
+    "area": 2985,
+    "deck": 106
+   },
+   {
+    "stroke": 3,
+    "over_rock": 3214,
+    "area": 3396,
+    "deck": 140
+   }
+  ],
+  "boat": {
+   "center": [
+    231,
+    74
+   ],
+   "bow": [
+    1.0,
+    0.031
+   ],
+   "length": 77.275
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 81,
+  "y": 96,
+  "side": -1,
+  "low": 18,
+  "high": 106,
+  "home": 56,
+  "return_x": 51,
+  "apex": 145,
+  "sitting_cost": -5.3595,
+  "positions": 89,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     81,
+     67
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 106,
+    "connected": true,
+    "goal": [
+     104,
+     169
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 46,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     89.0,
+     183.0
+    ],
+    "top": 82,
+    "reach": 38.27531841800928,
+    "first": 0,
+    "radius": 31.175,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     163.0,
+     254.0
+    ],
+    "top": 130,
+    "reach": 35.77708763999664,
+    "first": 1,
+    "radius": 29.402,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     265.0,
+     208.0
+    ],
+    "top": 149,
+    "reach": 42.44997055358225,
+    "first": 2,
+    "radius": 34.139,
+    "level": 5,
+    "stroke": 2
+   }
+  ],
+  "deck": 89,
+  "hewn": 20050,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3054,
+    "area": 3054,
+    "deck": 89
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2720,
+    "area": 2720,
+    "deck": 123
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3660,
+    "area": 3660,
+    "deck": 157
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2443,
+    "area": 2477,
+    "deck": 157
+   }
+  ],
+  "boat": {
+   "center": [
+    242,
+    76
+   ],
+   "bow": [
+    0.947,
+    0.32
+   ],
+   "length": 82.602
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 105,
+  "y": 69,
+  "side": -1,
+  "low": 18,
+  "high": 89,
+  "home": 49,
+  "return_x": 75,
+  "apex": 128,
+  "sitting_cost": -10.0247,
+  "positions": 72,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     105,
+     40
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 89,
+    "connected": true,
+    "goal": [
+     101,
+     148
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 47,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     85.0,
+     183.0
+    ],
+    "top": 85,
+    "reach": 31.11269837220809,
+    "first": 0,
+    "radius": 26.09,
+    "level": 2,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     151.0,
+     255.0
+    ],
+    "top": 93,
+    "reach": 43.41658669218482,
+    "first": 0,
+    "radius": 34.826,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     244.0,
+     175.0
+    ],
+    "top": 144,
+    "reach": 43.41658669218482,
+    "first": 2,
+    "radius": 34.826,
+    "level": 5,
+    "stroke": 2
+   }
+  ],
+  "deck": 92,
+  "hewn": 32840,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2142,
+    "area": 2142,
+    "deck": 92
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3814,
+    "area": 3814,
+    "deck": 92
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3806,
+    "area": 3806,
+    "deck": 160
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2477,
+    "area": 2596,
+    "deck": 92
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2988,
+    "area": 2988,
+    "deck": 92
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2068,
+    "area": 2068,
+    "deck": 160
+   }
+  ],
+  "boat": {
+   "center": [
+    225,
+    74
+   ],
+   "bow": [
+    0.882,
+    -0.472
+   ],
+   "length": 81.438
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 2,
+  "x": 126,
+  "y": 57,
+  "side": -1,
+  "low": 18,
+  "high": 92,
+  "home": 50,
+  "return_x": 96,
+  "apex": 131,
+  "sitting_cost": -5.6818,
+  "positions": 75,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     126,
+     28
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 92,
+    "connected": true,
+    "goal": [
+     101,
+     128
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 48,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     75.0,
+     257.0
+    ],
+    "top": 100,
+    "reach": 27.65863337187866,
+    "first": 0,
+    "radius": 23.638,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     232.0,
+     192.0
+    ],
+    "top": 142,
+    "reach": 41.048751503547585,
+    "first": 1,
+    "radius": 33.145,
+    "level": 6,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     297.0,
+     187.0
+    ],
+    "top": 120,
+    "reach": 32.2490309931942,
+    "first": 1,
+    "radius": 26.897,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 107,
+  "hewn": 40274,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1752,
+    "area": 1752,
+    "deck": 107
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3454,
+    "area": 3454,
+    "deck": 141
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2268,
+    "area": 2268,
+    "deck": 141
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2290,
+    "area": 2294,
+    "deck": 107
+   },
+   {
+    "stroke": 8,
+    "over_rock": 3004,
+    "area": 3004,
+    "deck": 141
+   },
+   {
+    "stroke": 10,
+    "over_rock": 2827,
+    "area": 2851,
+    "deck": 141
+   }
+  ],
+  "boat": {
+   "center": [
+    240,
+    63
+   ],
+   "bow": [
+    0.98,
+    0.199
+   ],
+   "length": 82.435
+  },
+  "dock_cut": 929,
+  "dials": 0,
+  "rope": 0,
+  "x": 75,
+  "y": 99,
+  "side": -1,
+  "low": 18,
+  "high": 107,
+  "home": 56,
+  "return_x": 45,
+  "apex": 146,
+  "sitting_cost": 13.1189,
+  "positions": 90,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     75,
+     70
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 107,
+    "connected": true,
+    "goal": [
+     76,
+     198
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 49,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     128.0,
+     208.0
+    ],
+    "top": 142,
+    "reach": 34.66987164671943,
+    "first": 1,
+    "radius": 28.616,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     250.0,
+     263.0
+    ],
+    "top": 114,
+    "reach": 33.0,
+    "first": 0,
+    "radius": 27.43,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     299.0,
+     220.0
+    ],
+    "top": 111,
+    "reach": 35.4682957019364,
+    "first": 0,
+    "radius": 29.182,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 118,
+  "hewn": 7152,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2574,
+    "area": 2574,
+    "deck": 152
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2367,
+    "area": 2367,
+    "deck": 118
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2678,
+    "area": 2678,
+    "deck": 118
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2824,
+    "area": 2824,
+    "deck": 118
+   }
+  ],
+  "boat": {
+   "center": [
+    146,
+    65
+   ],
+   "bow": [
+    0.995,
+    -0.102
+   ],
+   "length": 79.328
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 309,
+  "y": 108,
+  "side": 1,
+  "low": 18,
+  "high": 118,
+  "home": 61,
+  "return_x": 339,
+  "apex": 157,
+  "sitting_cost": -7.1698,
+  "positions": 101,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     309,
+     79
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 118,
+    "connected": true,
+    "goal": [
+     304,
+     186
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 50,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     141.0,
+     211.0
+    ],
+    "top": 152,
+    "reach": 41.048751503547585,
+    "first": 1,
+    "radius": 33.145,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     241.0,
+     240.0
+    ],
+    "top": 109,
+    "reach": 43.01162633521314,
+    "first": 0,
+    "radius": 34.538,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     300.0,
+     194.0
+    ],
+    "top": 108,
+    "reach": 43.382023926967726,
+    "first": 0,
+    "radius": 34.801,
+    "level": 2,
+    "stroke": 2
+   }
+  ],
+  "deck": 115,
+  "hewn": 50299,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3452,
+    "area": 3452,
+    "deck": 149
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3748,
+    "area": 3748,
+    "deck": 115
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3800,
+    "area": 3800,
+    "deck": 115
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2362,
+    "area": 2362,
+    "deck": 149
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2568,
+    "area": 2568,
+    "deck": 115
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2906,
+    "area": 2906,
+    "deck": 115
+   }
+  ],
+  "boat": {
+   "center": [
+    162,
+    76
+   ],
+   "bow": [
+    0.999,
+    0.037
+   ],
+   "length": 81.83
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 285,
+  "y": 84,
+  "side": 1,
+  "low": 18,
+  "high": 115,
+  "home": 60,
+  "return_x": 315,
+  "apex": 154,
+  "sitting_cost": -10.135,
+  "positions": 98,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     285,
+     55
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 115,
+    "connected": true,
+    "goal": [
+     269,
+     160
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 51,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     91.0,
+     198.0
+    ],
+    "top": 85,
+    "reach": 27.784887978899608,
+    "first": 0,
+    "radius": 23.727,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     167.0,
+     250.0
+    ],
+    "top": 125,
+    "reach": 30.463092423455635,
+    "first": 1,
+    "radius": 25.629,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     281.0,
+     189.0
+    ],
+    "top": 157,
+    "reach": 31.240998703626616,
+    "first": 2,
+    "radius": 26.181,
+    "level": 6,
+    "stroke": 2
+   }
+  ],
+  "deck": 92,
+  "hewn": 21501,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2194,
+    "area": 2194,
+    "deck": 92
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2574,
+    "area": 2574,
+    "deck": 126
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2161,
+    "area": 2161,
+    "deck": 160
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2069,
+    "area": 2076,
+    "deck": 92
+   },
+   {
+    "stroke": 8,
+    "over_rock": 3244,
+    "area": 3363,
+    "deck": 160
+   }
+  ],
+  "boat": {
+   "center": [
+    246,
+    66
+   ],
+   "bow": [
+    0.949,
+    0.315
+   ],
+   "length": 83.264
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 96,
+  "y": 75,
+  "side": -1,
+  "low": 18,
+  "high": 92,
+  "home": 50,
+  "return_x": 66,
+  "apex": 131,
+  "sitting_cost": -10.6307,
+  "positions": 75,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     96,
+     46
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 92,
+    "connected": true,
+    "goal": [
+     89,
+     151
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 52,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     73.0,
+     193.0
+    ],
+    "top": 124,
+    "reach": 16.64331697709324,
+    "first": 0,
+    "radius": 19.4,
+    "level": 2,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     112.0,
+     140.0
+    ],
+    "top": 132,
+    "reach": 38.2099463490856,
+    "first": 0,
+    "radius": 31.129,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     176.0,
+     202.0
+    ],
+    "top": 125,
+    "reach": 14.317821063276353,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     275.0,
+     203.0
+    ],
+    "top": 119,
+    "reach": 35.17101079013795,
+    "first": 0,
+    "radius": 28.971,
+    "level": 3,
+    "stroke": 3
+   }
+  ],
+  "deck": 126,
+  "hewn": 22681,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 709,
+    "area": 1181,
+    "deck": 126
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3044,
+    "area": 3044,
+    "deck": 126
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1182,
+    "area": 1182,
+    "deck": 126
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2636,
+    "area": 2636,
+    "deck": 126
+   },
+   {
+    "stroke": 7,
+    "over_rock": 1421,
+    "area": 1622,
+    "deck": 126
+   },
+   {
+    "stroke": 9,
+    "over_rock": 2357,
+    "area": 2575,
+    "deck": 126
+   }
+  ],
+  "boat": {
+   "center": [
+    173,
+    47
+   ],
+   "bow": [
+    0.999,
+    0.035
+   ],
+   "length": 82.34
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 306,
+  "y": 96,
+  "side": 1,
+  "low": 18,
+  "high": 126,
+  "home": 64,
+  "return_x": 336,
+  "apex": 165,
+  "sitting_cost": -6.1133,
+  "positions": 109,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     306,
+     67
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 126,
+    "connected": true,
+    "goal": [
+     285,
+     170
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 53,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     90.0,
+     231.0
+    ],
+    "top": 131,
+    "reach": 37.12142238654117,
+    "first": 1,
+    "radius": 30.356,
+    "level": 6,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     308.0,
+     191.0
+    ],
+    "top": 84,
+    "reach": 33.015148038438355,
+    "first": 0,
+    "radius": 27.441,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 91,
+  "hewn": 49035,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2897,
+    "area": 2897,
+    "deck": 125
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2367,
+    "area": 2367,
+    "deck": 91
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2687,
+    "area": 2773,
+    "deck": 125
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2672,
+    "area": 2735,
+    "deck": 91
+   }
+  ],
+  "boat": {
+   "center": [
+    145,
+    74
+   ],
+   "bow": [
+    -0.834,
+    -0.552
+   ],
+   "length": 81.404
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 258,
+  "y": 96,
+  "side": 1,
+  "low": 18,
+  "high": 91,
+  "home": 49,
+  "return_x": 288,
+  "apex": 130,
+  "sitting_cost": 0.717,
+  "positions": 74,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     258,
+     67
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 91,
+    "connected": false,
+    "goal": [
+     282,
+     170
+    ],
+    "at_center": true,
+    "at_goal": false
+   }
+  ]
+ },
+ {
+  "seed": 54,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     103.0,
+     213.0
+    ],
+    "top": 134,
+    "reach": 22.0,
+    "first": 0,
+    "radius": 19.62,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     227.0,
+     203.0
+    ],
+    "top": 153,
+    "reach": 43.104524124504614,
+    "first": 1,
+    "radius": 34.604,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     302.0,
+     191.0
+    ],
+    "top": 131,
+    "reach": 32.69556544854363,
+    "first": 0,
+    "radius": 27.214,
+    "level": 2,
+    "stroke": 2
+   }
+  ],
+  "deck": 138,
+  "hewn": 13473,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1209,
+    "area": 1209,
+    "deck": 138
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3767,
+    "area": 3767,
+    "deck": 172
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2333,
+    "area": 2333,
+    "deck": 138
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2005,
+    "area": 2282,
+    "deck": 138
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2483,
+    "area": 2505,
+    "deck": 138
+   }
+  ],
+  "boat": {
+   "center": [
+    234,
+    77
+   ],
+   "bow": [
+    -0.971,
+    0.24
+   ],
+   "length": 81.467
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 90,
+  "y": 96,
+  "side": -1,
+  "low": 18,
+  "high": 138,
+  "home": 70,
+  "return_x": 60,
+  "apex": 177,
+  "sitting_cost": -3.6014,
+  "positions": 121,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     90,
+     67
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 138,
+    "connected": true,
+    "goal": [
+     115,
+     168
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 55,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     121.0,
+     273.0
+    ],
+    "top": 91,
+    "reach": 34.0147027033899,
+    "first": 0,
+    "radius": 28.15,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     184.0,
+     255.0
+    ],
+    "top": 107,
+    "reach": 25.0,
+    "first": 0,
+    "radius": 21.75,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     245.0,
+     196.0
+    ],
+    "top": 129,
+    "reach": 37.0,
+    "first": 1,
+    "radius": 30.27,
+    "level": 6,
+    "stroke": 2
+   }
+  ],
+  "deck": 98,
+  "hewn": 50474,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2490,
+    "area": 2490,
+    "deck": 98
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1481,
+    "area": 1481,
+    "deck": 98
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2883,
+    "area": 2883,
+    "deck": 132
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2802,
+    "area": 2802,
+    "deck": 98
+   },
+   {
+    "stroke": 7,
+    "over_rock": 1821,
+    "area": 1821,
+    "deck": 98
+   },
+   {
+    "stroke": 8,
+    "over_rock": 3239,
+    "area": 3243,
+    "deck": 132
+   }
+  ],
+  "boat": {
+   "center": [
+    225,
+    75
+   ],
+   "bow": [
+    0.997,
+    -0.08
+   ],
+   "length": 80.695
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 75,
+  "y": 114,
+  "side": -1,
+  "low": 18,
+  "high": 98,
+  "home": 52,
+  "return_x": 45,
+  "apex": 137,
+  "sitting_cost": 16.781,
+  "positions": 81,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     75,
+     85
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 98,
+    "connected": true,
+    "goal": [
+     99,
+     248
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 56,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     91.0,
+     209.0
+    ],
+    "top": 78,
+    "reach": 42.720018726587654,
+    "first": 0,
+    "radius": 34.331,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     276.0,
+     213.0
+    ],
+    "top": 128,
+    "reach": 47.38143096192854,
+    "first": 1,
+    "radius": 36.4,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 85,
+  "hewn": 52773,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3704,
+    "area": 3704,
+    "deck": 85
+   },
+   {
+    "stroke": 1,
+    "over_rock": 4163,
+    "area": 4163,
+    "deck": 119
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2004,
+    "area": 2004,
+    "deck": 85
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2913,
+    "area": 2913,
+    "deck": 119
+   }
+  ],
+  "boat": {
+   "center": [
+    223,
+    60
+   ],
+   "bow": [
+    -0.997,
+    -0.078
+   ],
+   "length": 76.812
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 126,
+  "y": 60,
+  "side": -1,
+  "low": 18,
+  "high": 85,
+  "home": 47,
+  "return_x": 96,
+  "apex": 124,
+  "sitting_cost": 0.5881,
+  "positions": 68,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     126,
+     31
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 85,
+    "connected": true,
+    "goal": [
+     94,
+     169
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 57,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     99.0,
+     188.0
+    ],
+    "top": 143,
+    "reach": 32.64965543462902,
+    "first": 0,
+    "radius": 27.181,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     164.0,
+     212.0
+    ],
+    "top": 129,
+    "reach": 29.068883707497267,
+    "first": 0,
+    "radius": 24.639,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     283.0,
+     175.0
+    ],
+    "top": 129,
+    "reach": 43.46262762420146,
+    "first": 0,
+    "radius": 34.858,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 136,
+  "hewn": 47612,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2325,
+    "area": 2325,
+    "deck": 136
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1913,
+    "area": 1913,
+    "deck": 136
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3815,
+    "area": 3815,
+    "deck": 136
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2855,
+    "area": 2983,
+    "deck": 136
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2294,
+    "area": 2324,
+    "deck": 136
+   }
+  ],
+  "boat": {
+   "center": [
+    222,
+    79
+   ],
+   "bow": [
+    -0.995,
+    -0.098
+   ],
+   "length": 81.247
+  },
+  "dock_cut": 801,
+  "dials": 1,
+  "rope": 0,
+  "x": 117,
+  "y": 60,
+  "side": -1,
+  "low": 18,
+  "high": 136,
+  "home": 69,
+  "return_x": 87,
+  "apex": 175,
+  "sitting_cost": -4.5819,
+  "positions": 119,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     117,
+     31
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 136,
+    "connected": true,
+    "goal": [
+     85,
+     125
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 58,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     107.0,
+     281.0
+    ],
+    "top": 141,
+    "reach": 33.12099032335839,
+    "first": 2,
+    "radius": 27.516,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     112.0,
+     214.0
+    ],
+    "top": 167,
+    "reach": 35.4682957019364,
+    "first": 2,
+    "radius": 29.182,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     286.0,
+     165.0
+    ],
+    "top": 87,
+    "reach": 43.139309220245984,
+    "first": 0,
+    "radius": 34.629,
+    "level": 4,
+    "stroke": 2
+   }
+  ],
+  "deck": 94,
+  "hewn": 42224,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2381,
+    "area": 2381,
+    "deck": 162
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2685,
+    "area": 2685,
+    "deck": 162
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3772,
+    "area": 3772,
+    "deck": 94
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2568,
+    "area": 2570,
+    "deck": 162
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2489,
+    "area": 2500,
+    "deck": 94
+   }
+  ],
+  "boat": {
+   "center": [
+    148,
+    67
+   ],
+   "bow": [
+    0.995,
+    -0.1
+   ],
+   "length": 81.677
+  },
+  "dock_cut": 2,
+  "dials": 0,
+  "rope": 1,
+  "x": 261,
+  "y": 54,
+  "side": 1,
+  "low": 18,
+  "high": 94,
+  "home": 51,
+  "return_x": 291,
+  "apex": 133,
+  "sitting_cost": 20.8083,
+  "positions": 77,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     261,
+     25
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 94,
+    "connected": true,
+    "goal": [
+     295,
+     100
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 59,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     84.0,
+     224.0
+    ],
+    "top": 132,
+    "reach": 41.23105625617661,
+    "first": 0,
+    "radius": 33.274,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     272.0,
+     198.0
+    ],
+    "top": 148,
+    "reach": 35.34119409414458,
+    "first": 0,
+    "radius": 29.092,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 139,
+  "hewn": 30053,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3480,
+    "area": 3480,
+    "deck": 139
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2657,
+    "area": 2657,
+    "deck": 139
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2421,
+    "area": 2635,
+    "deck": 139
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2180,
+    "area": 2285,
+    "deck": 139
+   }
+  ],
+  "boat": {
+   "center": [
+    246,
+    78
+   ],
+   "bow": [
+    -0.999,
+    -0.05
+   ],
+   "length": 77.765
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 81,
+  "y": 90,
+  "side": -1,
+  "low": 18,
+  "high": 139,
+  "home": 70,
+  "return_x": 51,
+  "apex": 178,
+  "sitting_cost": -6.0361,
+  "positions": 122,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     81,
+     61
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 139,
+    "connected": true,
+    "goal": [
+     74,
+     166
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 60,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     96.0,
+     230.0
+    ],
+    "top": 129,
+    "reach": 39.698866482558415,
+    "first": 1,
+    "radius": 32.186,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     162.0,
+     210.0
+    ],
+    "top": 144,
+    "reach": 36.235341863986875,
+    "first": 1,
+    "radius": 29.727,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     309.0,
+     193.0
+    ],
+    "top": 97,
+    "reach": 30.870698080866262,
+    "first": 0,
+    "radius": 25.918,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 104,
+  "hewn": 50132,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3251,
+    "area": 3251,
+    "deck": 138
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2772,
+    "area": 2772,
+    "deck": 138
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2113,
+    "area": 2113,
+    "deck": 104
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2172,
+    "area": 2172,
+    "deck": 138
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2532,
+    "area": 2532,
+    "deck": 138
+   },
+   {
+    "stroke": 10,
+    "over_rock": 3139,
+    "area": 3231,
+    "deck": 104
+   }
+  ],
+  "boat": {
+   "center": [
+    146,
+    75
+   ],
+   "bow": [
+    -0.886,
+    0.464
+   ],
+   "length": 83.032
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 258,
+  "y": 57,
+  "side": 1,
+  "low": 18,
+  "high": 104,
+  "home": 55,
+  "return_x": 288,
+  "apex": 143,
+  "sitting_cost": -5.484,
+  "positions": 87,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     258,
+     28
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 104,
+    "connected": true,
+    "goal": [
+     279,
+     128
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 61,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     93.0,
+     261.0
+    ],
+    "top": 148,
+    "reach": 34.9857113690718,
+    "first": 0,
+    "radius": 28.84,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     255.0,
+     216.0
+    ],
+    "top": 131,
+    "reach": 43.01162633521314,
+    "first": 0,
+    "radius": 34.538,
+    "level": 2,
+    "stroke": 1
+   }
+  ],
+  "deck": 138,
+  "hewn": 42195,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2607,
+    "area": 2607,
+    "deck": 138
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3744,
+    "area": 3744,
+    "deck": 138
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2722,
+    "area": 2803,
+    "deck": 138
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2194,
+    "area": 2204,
+    "deck": 138
+   }
+  ],
+  "boat": {
+   "center": [
+    163,
+    67
+   ],
+   "bow": [
+    0.939,
+    -0.343
+   ],
+   "length": 83.48
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 297,
+  "y": 87,
+  "side": 1,
+  "low": 18,
+  "high": 138,
+  "home": 70,
+  "return_x": 327,
+  "apex": 177,
+  "sitting_cost": -10.7203,
+  "positions": 121,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     297,
+     58
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 138,
+    "connected": true,
+    "goal": [
+     280,
+     163
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 62,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     110.0,
+     235.0
+    ],
+    "top": 123,
+    "reach": 36.6742416417845,
+    "first": 1,
+    "radius": 30.039,
+    "level": 6,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     255.0,
+     232.0
+    ],
+    "top": 93,
+    "reach": 31.32091952673165,
+    "first": 0,
+    "radius": 26.238,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     284.0,
+     173.0
+    ],
+    "top": 93,
+    "reach": 43.04648650006177,
+    "first": 0,
+    "radius": 34.563,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 100,
+  "hewn": 24462,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2835,
+    "area": 2835,
+    "deck": 134
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2165,
+    "area": 2165,
+    "deck": 100
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3753,
+    "area": 3753,
+    "deck": 100
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2677,
+    "area": 2677,
+    "deck": 134
+   },
+   {
+    "stroke": 7,
+    "over_rock": 3221,
+    "area": 3225,
+    "deck": 100
+   },
+   {
+    "stroke": 9,
+    "over_rock": 3159,
+    "area": 3172,
+    "deck": 100
+   }
+  ],
+  "boat": {
+   "center": [
+    141,
+    71
+   ],
+   "bow": [
+    -0.998,
+    0.069
+   ],
+   "length": 82.986
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 300,
+  "y": 69,
+  "side": 1,
+  "low": 18,
+  "high": 100,
+  "home": 53,
+  "return_x": 330,
+  "apex": 139,
+  "sitting_cost": 12.2628,
+  "positions": 83,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     300,
+     40
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 100,
+    "connected": true,
+    "goal": [
+     244,
+     141
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 63,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     92.0,
+     182.0
+    ],
+    "top": 142,
+    "reach": 36.013886210738214,
+    "first": 0,
+    "radius": 29.57,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     202.0,
+     236.0
+    ],
+    "top": 164,
+    "reach": 47.20169488482379,
+    "first": 1,
+    "radius": 36.4,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 149,
+  "hewn": 35,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2750,
+    "area": 2750,
+    "deck": 149
+   },
+   {
+    "stroke": 1,
+    "over_rock": 4171,
+    "area": 4171,
+    "deck": 183
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2934,
+    "area": 3063,
+    "deck": 149
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2954,
+    "area": 2954,
+    "deck": 183
+   }
+  ],
+  "boat": {
+   "center": [
+    230,
+    74
+   ],
+   "bow": [
+    0.991,
+    0.132
+   ],
+   "length": 82.402
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 132,
+  "y": 54,
+  "side": -1,
+  "low": 18,
+  "high": 149,
+  "home": 74,
+  "return_x": 102,
+  "apex": 188,
+  "sitting_cost": -4.1923,
+  "positions": 132,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     132,
+     25
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 149,
+    "connected": true,
+    "goal": [
+     116,
+     124
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 64,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     109.0,
+     216.0
+    ],
+    "top": 105,
+    "reach": 44.01136216933077,
+    "first": 0,
+    "radius": 35.248,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     205.0,
+     238.0
+    ],
+    "top": 129,
+    "reach": 31.38470965295043,
+    "first": 1,
+    "radius": 26.283,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     302.0,
+     231.0
+    ],
+    "top": 150,
+    "reach": 33.54101966249684,
+    "first": 1,
+    "radius": 27.814,
+    "level": 5,
+    "stroke": 2
+   }
+  ],
+  "deck": 112,
+  "hewn": 22616,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3906,
+    "area": 3906,
+    "deck": 112
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2170,
+    "area": 2170,
+    "deck": 146
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2484,
+    "area": 2484,
+    "deck": 146
+   },
+   {
+    "stroke": 3,
+    "over_rock": 1994,
+    "area": 1994,
+    "deck": 146
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2513,
+    "area": 2542,
+    "deck": 146
+   }
+  ],
+  "boat": {
+   "center": [
+    237,
+    80
+   ],
+   "bow": [
+    0.996,
+    0.092
+   ],
+   "length": 78.658
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 2,
+  "x": 111,
+  "y": 69,
+  "side": -1,
+  "low": 18,
+  "high": 112,
+  "home": 58,
+  "return_x": 81,
+  "apex": 151,
+  "sitting_cost": -2.0066,
+  "positions": 95,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     111,
+     40
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 112,
+    "connected": true,
+    "goal": [
+     121,
+     177
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 65,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     93.0,
+     230.0
+    ],
+    "top": 145,
+    "reach": 39.05124837953327,
+    "first": 2,
+    "radius": 31.726,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     291.0,
+     177.0
+    ],
+    "top": 79,
+    "reach": 37.0,
+    "first": 0,
+    "radius": 30.27,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 86,
+  "hewn": 3374,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3162,
+    "area": 3162,
+    "deck": 154
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2877,
+    "area": 2877,
+    "deck": 86
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2582,
+    "area": 2708,
+    "deck": 154
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2353,
+    "area": 2404,
+    "deck": 86
+   }
+  ],
+  "boat": {
+   "center": [
+    139,
+    69
+   ],
+   "bow": [
+    -0.982,
+    -0.188
+   ],
+   "length": 83.721
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 285,
+  "y": 75,
+  "side": 1,
+  "low": 18,
+  "high": 86,
+  "home": 47,
+  "return_x": 315,
+  "apex": 125,
+  "sitting_cost": -7.3948,
+  "positions": 69,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     285,
+     46
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 86,
+    "connected": true,
+    "goal": [
+     307,
+     145
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 66,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     99.0,
+     259.0
+    ],
+    "top": 137,
+    "reach": 30.01666203960727,
+    "first": 0,
+    "radius": 25.312,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     221.0,
+     212.0
+    ],
+    "top": 173,
+    "reach": 39.35733730830886,
+    "first": 1,
+    "radius": 31.944,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     296.0,
+     193.0
+    ],
+    "top": 148,
+    "reach": 33.94112549695428,
+    "first": 0,
+    "radius": 28.098,
+    "level": 2,
+    "stroke": 2
+   }
+  ],
+  "deck": 144,
+  "hewn": 26276,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2016,
+    "area": 2016,
+    "deck": 144
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3203,
+    "area": 3203,
+    "deck": 178
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2477,
+    "area": 2477,
+    "deck": 144
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2422,
+    "area": 2422,
+    "deck": 144
+   },
+   {
+    "stroke": 6,
+    "over_rock": 3252,
+    "area": 3410,
+    "deck": 144
+   }
+  ],
+  "boat": {
+   "center": [
+    211,
+    70
+   ],
+   "bow": [
+    0.853,
+    -0.522
+   ],
+   "length": 83.539
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 78,
+  "y": 114,
+  "side": -1,
+  "low": 18,
+  "high": 144,
+  "home": 72,
+  "return_x": 48,
+  "apex": 183,
+  "sitting_cost": -4.271,
+  "positions": 127,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     78,
+     85
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 144,
+    "connected": true,
+    "goal": [
+     112,
+     180
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 67,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     69.0,
+     217.0
+    ],
+    "top": 127,
+    "reach": 39.45883931389772,
+    "first": 1,
+    "radius": 32.016,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     131.0,
+     197.0
+    ],
+    "top": 121,
+    "reach": 47.042533945356304,
+    "first": 1,
+    "radius": 36.4,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     245.0,
+     295.0
+    ],
+    "top": 79,
+    "reach": 42.941821107167776,
+    "first": 0,
+    "radius": 34.489,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 86,
+  "hewn": 39492,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3218,
+    "area": 3218,
+    "deck": 120
+   },
+   {
+    "stroke": 1,
+    "over_rock": 4172,
+    "area": 4172,
+    "deck": 120
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3738,
+    "area": 3738,
+    "deck": 86
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2782,
+    "area": 2782,
+    "deck": 120
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2792,
+    "area": 2792,
+    "deck": 120
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2754,
+    "area": 2754,
+    "deck": 86
+   }
+  ],
+  "boat": {
+   "center": [
+    156,
+    86
+   ],
+   "bow": [
+    -0.99,
+    0.144
+   ],
+   "length": 81.986
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 1,
+  "x": 267,
+  "y": 129,
+  "side": 1,
+  "low": 18,
+  "high": 86,
+  "home": 47,
+  "return_x": 297,
+  "apex": 125,
+  "sitting_cost": 3.7074,
+  "positions": 69,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     267,
+     100
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 86,
+    "connected": true,
+    "goal": [
+     250,
+     235
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 68,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     103.0,
+     173.0
+    ],
+    "top": 153,
+    "reach": 42.95346318982906,
+    "first": 0,
+    "radius": 34.497,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     191.0,
+     237.0
+    ],
+    "top": 155,
+    "reach": 38.01315561749642,
+    "first": 0,
+    "radius": 30.989,
+    "level": 2,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     290.0,
+     288.0
+    ],
+    "top": 143,
+    "reach": 40.496913462633174,
+    "first": 0,
+    "radius": 32.753,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 150,
+  "hewn": 82196,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3739,
+    "area": 3739,
+    "deck": 150
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3010,
+    "area": 3010,
+    "deck": 150
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3368,
+    "area": 3368,
+    "deck": 150
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2827,
+    "area": 2881,
+    "deck": 150
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2813,
+    "area": 2843,
+    "deck": 150
+   },
+   {
+    "stroke": 9,
+    "over_rock": 3222,
+    "area": 3330,
+    "deck": 150
+   }
+  ],
+  "boat": {
+   "center": [
+    163,
+    74
+   ],
+   "bow": [
+    -0.964,
+    -0.265
+   ],
+   "length": 78.53
+  },
+  "dock_cut": 120,
+  "dials": 0,
+  "rope": 0,
+  "x": 303,
+  "y": 144,
+  "side": 1,
+  "low": 18,
+  "high": 150,
+  "home": 75,
+  "return_x": 333,
+  "apex": 189,
+  "sitting_cost": -3.0566,
+  "positions": 133,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     303,
+     115
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 150,
+    "connected": true,
+    "goal": [
+     303,
+     222
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 69,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     69.0,
+     220.0
+    ],
+    "top": 127,
+    "reach": 21.02379604162864,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     149.0,
+     209.0
+    ],
+    "top": 147,
+    "reach": 33.301651610693426,
+    "first": 1,
+    "radius": 27.644,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     225.0,
+     222.0
+    ],
+    "top": 163,
+    "reach": 38.41874542459709,
+    "first": 1,
+    "radius": 31.277,
+    "level": 5,
+    "stroke": 2
+   }
+  ],
+  "deck": 134,
+  "hewn": 2903,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1180,
+    "area": 1180,
+    "deck": 134
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2401,
+    "area": 2401,
+    "deck": 168
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3077,
+    "area": 3077,
+    "deck": 168
+   },
+   {
+    "stroke": 5,
+    "over_rock": 1918,
+    "area": 2032,
+    "deck": 134
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2095,
+    "area": 2169,
+    "deck": 168
+   }
+  ],
+  "boat": {
+   "center": [
+    228,
+    81
+   ],
+   "bow": [
+    0.899,
+    0.438
+   ],
+   "length": 83.131
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 90,
+  "y": 96,
+  "side": -1,
+  "low": 18,
+  "high": 134,
+  "home": 68,
+  "return_x": 60,
+  "apex": 173,
+  "sitting_cost": -8.2932,
+  "positions": 117,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     90,
+     67
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 134,
+    "connected": true,
+    "goal": [
+     103,
+     171
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 70,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     93.0,
+     235.0
+    ],
+    "top": 145,
+    "reach": 36.05551275463989,
+    "first": 2,
+    "radius": 29.599,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     199.0,
+     275.0
+    ],
+    "top": 89,
+    "reach": 18.788294228055936,
+    "first": 0,
+    "radius": 19.4,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     274.0,
+     196.0
+    ],
+    "top": 114,
+    "reach": 43.68065933568311,
+    "first": 1,
+    "radius": 35.013,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 96,
+  "hewn": 3392,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2757,
+    "area": 2757,
+    "deck": 164
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1181,
+    "area": 1181,
+    "deck": 96
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3851,
+    "area": 3851,
+    "deck": 130
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2516,
+    "area": 2669,
+    "deck": 164
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2164,
+    "area": 2177,
+    "deck": 96
+   },
+   {
+    "stroke": 9,
+    "over_rock": 2696,
+    "area": 2696,
+    "deck": 130
+   }
+  ],
+  "boat": {
+   "center": [
+    234,
+    69
+   ],
+   "bow": [
+    0.946,
+    0.325
+   ],
+   "length": 79.746
+  },
+  "dock_cut": 1130,
+  "dials": 1,
+  "rope": 0,
+  "x": 150,
+  "y": 144,
+  "side": -1,
+  "low": 18,
+  "high": 96,
+  "home": 52,
+  "return_x": 120,
+  "apex": 135,
+  "sitting_cost": 13.4204,
+  "positions": 79,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     150,
+     115
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 96,
+    "connected": true,
+    "goal": [
+     194,
+     211
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 71,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     69.0,
+     222.0
+    ],
+    "top": 148,
+    "reach": 21.02379604162864,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     297.0,
+     228.0
+    ],
+    "top": 165,
+    "reach": 43.41658669218482,
+    "first": 1,
+    "radius": 34.826,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 152,
+  "hewn": 5240,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1185,
+    "area": 1185,
+    "deck": 152
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3810,
+    "area": 3810,
+    "deck": 186
+   },
+   {
+    "stroke": 4,
+    "over_rock": 1903,
+    "area": 1940,
+    "deck": 152
+   },
+   {
+    "stroke": 5,
+    "over_rock": 3323,
+    "area": 3482,
+    "deck": 186
+   }
+  ],
+  "boat": {
+   "center": [
+    234,
+    74
+   ],
+   "bow": [
+    0.946,
+    0.325
+   ],
+   "length": 80.675
+  },
+  "dock_cut": 342,
+  "dials": 0,
+  "rope": 0,
+  "x": 84,
+  "y": 87,
+  "side": -1,
+  "low": 18,
+  "high": 152,
+  "home": 76,
+  "return_x": 54,
+  "apex": 191,
+  "sitting_cost": -8.411,
+  "positions": 135,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     84,
+     58
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 152,
+    "connected": true,
+    "goal": [
+     74,
+     164
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 72,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     99.0,
+     176.0
+    ],
+    "top": 158,
+    "reach": 32.57299494980466,
+    "first": 1,
+    "radius": 27.127,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     165.0,
+     183.0
+    ],
+    "top": 154,
+    "reach": 37.57658845611187,
+    "first": 1,
+    "radius": 30.679,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     268.0,
+     266.0
+    ],
+    "top": 120,
+    "reach": 34.655446902326915,
+    "first": 0,
+    "radius": 28.605,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 127,
+  "hewn": 6343,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2314,
+    "area": 2314,
+    "deck": 161
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2961,
+    "area": 2961,
+    "deck": 161
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2570,
+    "area": 2570,
+    "deck": 127
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2302,
+    "area": 2390,
+    "deck": 161
+   },
+   {
+    "stroke": 8,
+    "over_rock": 3016,
+    "area": 3046,
+    "deck": 161
+   }
+  ],
+  "boat": {
+   "center": [
+    165,
+    72
+   ],
+   "bow": [
+    0.92,
+    0.391
+   ],
+   "length": 83.419
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 294,
+  "y": 102,
+  "side": 1,
+  "low": 18,
+  "high": 127,
+  "home": 65,
+  "return_x": 324,
+  "apex": 166,
+  "sitting_cost": 7.7601,
+  "positions": 110,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     294,
+     73
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 127,
+    "connected": false,
+    "goal": [
+     270,
+     232
+    ],
+    "at_center": true,
+    "at_goal": false
+   }
+  ]
+ },
+ {
+  "seed": 73,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     124.0,
+     289.0
+    ],
+    "top": 88,
+    "reach": 41.19465984809196,
+    "first": 0,
+    "radius": 33.248,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     252.0,
+     180.0
+    ],
+    "top": 134,
+    "reach": 34.92849839314596,
+    "first": 1,
+    "radius": 28.799,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 95,
+  "hewn": 37223,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3474,
+    "area": 3474,
+    "deck": 95
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2658,
+    "area": 2658,
+    "deck": 129
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2964,
+    "area": 2964,
+    "deck": 95
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2589,
+    "area": 2589,
+    "deck": 129
+   }
+  ],
+  "boat": {
+   "center": [
+    235,
+    80
+   ],
+   "bow": [
+    -0.999,
+    0.052
+   ],
+   "length": 83.21
+  },
+  "dock_cut": 19,
+  "dials": 0,
+  "rope": 1,
+  "x": 90,
+  "y": 150,
+  "side": -1,
+  "low": 18,
+  "high": 95,
+  "home": 51,
+  "return_x": 60,
+  "apex": 134,
+  "sitting_cost": -4.5305,
+  "positions": 78,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     90,
+     121
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 95,
+    "connected": true,
+    "goal": [
+     126,
+     214
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 74,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     61.0,
+     161.0
+    ],
+    "top": 145,
+    "reach": 18.35755975068582,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     104.0,
+     210.0
+    ],
+    "top": 140,
+    "reach": 45.39823785126467,
+    "first": 0,
+    "radius": 36.233,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     273.0,
+     163.0
+    ],
+    "top": 129,
+    "reach": 37.16180835212409,
+    "first": 0,
+    "radius": 30.385,
+    "level": 2,
+    "stroke": 2
+   }
+  ],
+  "deck": 136,
+  "hewn": 58980,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1159,
+    "area": 1184,
+    "deck": 136
+   },
+   {
+    "stroke": 1,
+    "over_rock": 4127,
+    "area": 4127,
+    "deck": 136
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2901,
+    "area": 2901,
+    "deck": 136
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2450,
+    "area": 2451,
+    "deck": 136
+   },
+   {
+    "stroke": 7,
+    "over_rock": 3426,
+    "area": 3426,
+    "deck": 136
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2373,
+    "area": 2497,
+    "deck": 136
+   }
+  ],
+  "boat": {
+   "center": [
+    191,
+    100
+   ],
+   "bow": [
+    -0.9,
+    0.436
+   ],
+   "length": 82.677
+  },
+  "dock_cut": 1645,
+  "dials": 1,
+  "rope": 0,
+  "x": 117,
+  "y": 60,
+  "side": -1,
+  "low": 18,
+  "high": 136,
+  "home": 69,
+  "return_x": 87,
+  "apex": 175,
+  "sitting_cost": 0.4224,
+  "positions": 119,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     117,
+     31
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 136,
+    "connected": true,
+    "goal": [
+     86,
+     126
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 75,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     112.0,
+     324.0
+    ],
+    "top": 151,
+    "reach": 31.016124838541646,
+    "first": 1,
+    "radius": 26.021,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     130.0,
+     261.0
+    ],
+    "top": 151,
+    "reach": 43.01162633521314,
+    "first": 1,
+    "radius": 34.538,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     294.0,
+     227.0
+    ],
+    "top": 127,
+    "reach": 37.589892258425,
+    "first": 0,
+    "radius": 30.689,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 134,
+  "hewn": 464,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2122,
+    "area": 2122,
+    "deck": 168
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3750,
+    "area": 3750,
+    "deck": 168
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2962,
+    "area": 2962,
+    "deck": 134
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2492,
+    "area": 2492,
+    "deck": 168
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2537,
+    "area": 2632,
+    "deck": 168
+   },
+   {
+    "stroke": 10,
+    "over_rock": 2722,
+    "area": 2749,
+    "deck": 134
+   }
+  ],
+  "boat": {
+   "center": [
+    149,
+    75
+   ],
+   "bow": [
+    -0.964,
+    -0.267
+   ],
+   "length": 81.338
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 297,
+  "y": 87,
+  "side": 1,
+  "low": 18,
+  "high": 134,
+  "home": 68,
+  "return_x": 327,
+  "apex": 173,
+  "sitting_cost": -12.5087,
+  "positions": 117,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     297,
+     58
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 134,
+    "connected": true,
+    "goal": [
+     295,
+     164
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 76,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     71.0,
+     207.0
+    ],
+    "top": 89,
+    "reach": 26.076809620810597,
+    "first": 0,
+    "radius": 22.515,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     230.0,
+     228.0
+    ],
+    "top": 142,
+    "reach": 40.26164427839479,
+    "first": 2,
+    "radius": 32.586,
+    "level": 6,
+    "stroke": 1
+   }
+  ],
+  "deck": 96,
+  "hewn": 3206,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1593,
+    "area": 1593,
+    "deck": 96
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3334,
+    "area": 3334,
+    "deck": 164
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2403,
+    "area": 2903,
+    "deck": 96
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2904,
+    "area": 3103,
+    "deck": 164
+   }
+  ],
+  "boat": {
+   "center": [
+    227,
+    82
+   ],
+   "bow": [
+    -0.983,
+    -0.185
+   ],
+   "length": 81.566
+  },
+  "dock_cut": 636,
+  "dials": 1,
+  "rope": 1,
+  "x": 99,
+  "y": 72,
+  "side": -1,
+  "low": 18,
+  "high": 96,
+  "home": 52,
+  "return_x": 69,
+  "apex": 135,
+  "sitting_cost": -1.3609,
+  "positions": 79,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     99,
+     43
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 96,
+    "connected": true,
+    "goal": [
+     65,
+     136
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 77,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     155.0,
+     199.0
+    ],
+    "top": 135,
+    "reach": 23.259406699226016,
+    "first": 1,
+    "radius": 20.514,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     311.0,
+     206.0
+    ],
+    "top": 114,
+    "reach": 29.068883707497267,
+    "first": 0,
+    "radius": 24.639,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 121,
+  "hewn": 438,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1319,
+    "area": 1319,
+    "deck": 155
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1897,
+    "area": 1907,
+    "deck": 121
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2009,
+    "area": 2117,
+    "deck": 155
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2033,
+    "area": 2276,
+    "deck": 121
+   }
+  ],
+  "boat": {
+   "center": [
+    148,
+    75
+   ],
+   "bow": [
+    -0.998,
+    0.066
+   ],
+   "length": 80.423
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 291,
+  "y": 78,
+  "side": 1,
+  "low": 18,
+  "high": 121,
+  "home": 62,
+  "return_x": 321,
+  "apex": 160,
+  "sitting_cost": -9.4522,
+  "positions": 104,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     291,
+     49
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 121,
+    "connected": true,
+    "goal": [
+     312,
+     150
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 78,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     117.0,
+     188.0
+    ],
+    "top": 151,
+    "reach": 38.897300677553446,
+    "first": 1,
+    "radius": 31.617,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     304.0,
+     245.0
+    ],
+    "top": 118,
+    "reach": 26.419689627245813,
+    "first": 0,
+    "radius": 22.758,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 125,
+  "hewn": 8044,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3141,
+    "area": 3141,
+    "deck": 159
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1627,
+    "area": 1627,
+    "deck": 125
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2348,
+    "area": 2401,
+    "deck": 159
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2191,
+    "area": 2433,
+    "deck": 125
+   }
+  ],
+  "boat": {
+   "center": [
+    151,
+    73
+   ],
+   "bow": [
+    0.955,
+    0.298
+   ],
+   "length": 79.027
+  },
+  "dock_cut": 546,
+  "dials": 1,
+  "rope": 1,
+  "x": 303,
+  "y": 108,
+  "side": 1,
+  "low": 18,
+  "high": 125,
+  "home": 64,
+  "return_x": 333,
+  "apex": 164,
+  "sitting_cost": -11.0546,
+  "positions": 108,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     303,
+     79
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 125,
+    "connected": true,
+    "goal": [
+     294,
+     185
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 79,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     77.0,
+     287.0
+    ],
+    "top": 127,
+    "reach": 22.80350850198276,
+    "first": 0,
+    "radius": 20.19,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     220.0,
+     207.0
+    ],
+    "top": 156,
+    "reach": 30.870698080866262,
+    "first": 1,
+    "radius": 25.918,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     294.0,
+     188.0
+    ],
+    "top": 150,
+    "reach": 37.64306044943742,
+    "first": 1,
+    "radius": 30.727,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 134,
+  "hewn": 2801,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1397,
+    "area": 1397,
+    "deck": 134
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2099,
+    "area": 2099,
+    "deck": 168
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2891,
+    "area": 2967,
+    "deck": 168
+   },
+   {
+    "stroke": 4,
+    "over_rock": 1988,
+    "area": 1988,
+    "deck": 134
+   },
+   {
+    "stroke": 6,
+    "over_rock": 1976,
+    "area": 1976,
+    "deck": 168
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2137,
+    "area": 2199,
+    "deck": 168
+   }
+  ],
+  "boat": {
+   "center": [
+    239,
+    91
+   ],
+   "bow": [
+    0.972,
+    0.236
+   ],
+   "length": 83.079
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 72,
+  "y": 156,
+  "side": -1,
+  "low": 18,
+  "high": 134,
+  "home": 68,
+  "return_x": 42,
+  "apex": 173,
+  "sitting_cost": 6.7948,
+  "positions": 117,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     72,
+     127
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 134,
+    "connected": true,
+    "goal": [
+     73,
+     243
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 80,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     103.0,
+     216.0
+    ],
+    "top": 128,
+    "reach": 42.01190307520001,
+    "first": 1,
+    "radius": 33.828,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     252.0,
+     203.0
+    ],
+    "top": 103,
+    "reach": 32.28002478313795,
+    "first": 0,
+    "radius": 26.919,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 110,
+  "hewn": 4861,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3583,
+    "area": 3583,
+    "deck": 144
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2266,
+    "area": 2266,
+    "deck": 110
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3707,
+    "area": 3856,
+    "deck": 144
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2312,
+    "area": 2312,
+    "deck": 110
+   }
+  ],
+  "boat": {
+   "center": [
+    153,
+    79
+   ],
+   "bow": [
+    -0.869,
+    -0.495
+   ],
+   "length": 81.663
+  },
+  "dock_cut": 118,
+  "dials": 1,
+  "rope": 1,
+  "x": 267,
+  "y": 87,
+  "side": 1,
+  "low": 18,
+  "high": 110,
+  "home": 58,
+  "return_x": 297,
+  "apex": 149,
+  "sitting_cost": -6.612,
+  "positions": 93,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     267,
+     58
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 110,
+    "connected": true,
+    "goal": [
+     240,
+     158
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 81,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     143.0,
+     212.0
+    ],
+    "top": 152,
+    "reach": 42.7551166528639,
+    "first": 1,
+    "radius": 34.356,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     289.0,
+     179.0
+    ],
+    "top": 121,
+    "reach": 38.07886552931954,
+    "first": 0,
+    "radius": 31.036,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 128,
+  "hewn": 7172,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 4060,
+    "area": 4060,
+    "deck": 162
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3023,
+    "area": 3023,
+    "deck": 128
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2466,
+    "area": 2467,
+    "deck": 162
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2290,
+    "area": 2347,
+    "deck": 128
+   }
+  ],
+  "boat": {
+   "center": [
+    160,
+    78
+   ],
+   "bow": [
+    0.99,
+    -0.142
+   ],
+   "length": 81.39
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 273,
+  "y": 66,
+  "side": 1,
+  "low": 18,
+  "high": 128,
+  "home": 65,
+  "return_x": 303,
+  "apex": 167,
+  "sitting_cost": -4.9321,
+  "positions": 111,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     273,
+     37
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 128,
+    "connected": true,
+    "goal": [
+     276,
+     145
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 82,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     113.0,
+     221.0
+    ],
+    "top": 172,
+    "reach": 43.41658669218482,
+    "first": 1,
+    "radius": 34.826,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     184.0,
+     223.0
+    ],
+    "top": 157,
+    "reach": 40.45985664828782,
+    "first": 1,
+    "radius": 32.726,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     258.0,
+     154.0
+    ],
+    "top": 145,
+    "reach": 21.02379604162864,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     296.0,
+     209.0
+    ],
+    "top": 135,
+    "reach": 36.87817782917155,
+    "first": 0,
+    "radius": 30.184,
+    "level": 2,
+    "stroke": 3
+   }
+  ],
+  "deck": 142,
+  "hewn": 17444,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3812,
+    "area": 3812,
+    "deck": 176
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3362,
+    "area": 3362,
+    "deck": 176
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1181,
+    "area": 1181,
+    "deck": 142
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2865,
+    "area": 2865,
+    "deck": 142
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2842,
+    "area": 2842,
+    "deck": 176
+   },
+   {
+    "stroke": 9,
+    "over_rock": 3183,
+    "area": 3456,
+    "deck": 176
+   },
+   {
+    "stroke": 10,
+    "over_rock": 2081,
+    "area": 2081,
+    "deck": 142
+   }
+  ],
+  "boat": {
+   "center": [
+    151,
+    72
+   ],
+   "bow": [
+    -0.971,
+    -0.24
+   ],
+   "length": 81.737
+  },
+  "dock_cut": 292,
+  "dials": 1,
+  "rope": 0,
+  "x": 252,
+  "y": 54,
+  "side": 1,
+  "low": 18,
+  "high": 142,
+  "home": 71,
+  "return_x": 282,
+  "apex": 181,
+  "sitting_cost": -6.4177,
+  "positions": 125,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     252,
+     25
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 142,
+    "connected": true,
+    "goal": [
+     264,
+     130
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 83,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     110.0,
+     177.0
+    ],
+    "top": 97,
+    "reach": 38.897300677553446,
+    "first": 0,
+    "radius": 31.617,
+    "level": 2,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     121.0,
+     263.0
+    ],
+    "top": 100,
+    "reach": 21.540659228538015,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     261.0,
+     233.0
+    ],
+    "top": 130,
+    "reach": 47.07440918375928,
+    "first": 1,
+    "radius": 36.4,
+    "level": 5,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     320.0,
+     263.0
+    ],
+    "top": 128,
+    "reach": 19.1049731745428,
+    "first": 1,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 3
+   }
+  ],
+  "deck": 104,
+  "hewn": 8892,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3139,
+    "area": 3139,
+    "deck": 104
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1179,
+    "area": 1182,
+    "deck": 104
+   },
+   {
+    "stroke": 2,
+    "over_rock": 4167,
+    "area": 4167,
+    "deck": 138
+   },
+   {
+    "stroke": 3,
+    "over_rock": 1182,
+    "area": 1188,
+    "deck": 138
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2196,
+    "area": 2215,
+    "deck": 104
+   },
+   {
+    "stroke": 9,
+    "over_rock": 1923,
+    "area": 1942,
+    "deck": 104
+   },
+   {
+    "stroke": 10,
+    "over_rock": 2214,
+    "area": 2214,
+    "deck": 138
+   },
+   {
+    "stroke": 12,
+    "over_rock": 1776,
+    "area": 2218,
+    "deck": 138
+   }
+  ],
+  "boat": {
+   "center": [
+    230,
+    89
+   ],
+   "bow": [
+    0.997,
+    -0.072
+   ],
+   "length": 82.053
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 105,
+  "y": 75,
+  "side": -1,
+  "low": 18,
+  "high": 104,
+  "home": 55,
+  "return_x": 75,
+  "apex": 143,
+  "sitting_cost": -7.7374,
+  "positions": 87,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     105,
+     46
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 104,
+    "connected": true,
+    "goal": [
+     136,
+     142
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 84,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     96.0,
+     187.0
+    ],
+    "top": 82,
+    "reach": 34.20526275297414,
+    "first": 0,
+    "radius": 28.286,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     189.0,
+     208.0
+    ],
+    "top": 146,
+    "reach": 34.132096331752024,
+    "first": 2,
+    "radius": 28.234,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     278.0,
+     249.0
+    ],
+    "top": 156,
+    "reach": 41.23105625617661,
+    "first": 2,
+    "radius": 33.274,
+    "level": 5,
+    "stroke": 2
+   }
+  ],
+  "deck": 89,
+  "hewn": 14279,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3140,
+    "area": 3140,
+    "deck": 89
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2506,
+    "area": 2506,
+    "deck": 157
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3486,
+    "area": 3486,
+    "deck": 157
+   },
+   {
+    "stroke": 3,
+    "over_rock": 2888,
+    "area": 2929,
+    "deck": 89
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2159,
+    "area": 2168,
+    "deck": 157
+   },
+   {
+    "stroke": 6,
+    "over_rock": 3520,
+    "area": 3726,
+    "deck": 157
+   }
+  ],
+  "boat": {
+   "center": [
+    229,
+    70
+   ],
+   "bow": [
+    -1.0,
+    0.011
+   ],
+   "length": 79.307
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 2,
+  "x": 117,
+  "y": 60,
+  "side": -1,
+  "low": 18,
+  "high": 89,
+  "home": 49,
+  "return_x": 87,
+  "apex": 128,
+  "sitting_cost": -5.7057,
+  "positions": 72,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     117,
+     31
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 89,
+    "connected": true,
+    "goal": [
+     88,
+     130
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 85,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     100.0,
+     251.0
+    ],
+    "top": 97,
+    "reach": 32.31098884280702,
+    "first": 0,
+    "radius": 26.941,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     244.0,
+     210.0
+    ],
+    "top": 132,
+    "reach": 35.73513677041127,
+    "first": 1,
+    "radius": 29.372,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     310.0,
+     225.0
+    ],
+    "top": 136,
+    "reach": 25.079872407968907,
+    "first": 1,
+    "radius": 21.807,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 104,
+  "hewn": 12689,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2277,
+    "area": 2277,
+    "deck": 104
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2717,
+    "area": 2717,
+    "deck": 138
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1483,
+    "area": 1483,
+    "deck": 138
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2351,
+    "area": 2389,
+    "deck": 104
+   },
+   {
+    "stroke": 6,
+    "over_rock": 1897,
+    "area": 2070,
+    "deck": 138
+   }
+  ],
+  "boat": {
+   "center": [
+    237,
+    71
+   ],
+   "bow": [
+    -0.997,
+    0.082
+   ],
+   "length": 82.181
+  },
+  "dock_cut": 47,
+  "dials": 0,
+  "rope": 1,
+  "x": 99,
+  "y": 81,
+  "side": -1,
+  "low": 18,
+  "high": 104,
+  "home": 55,
+  "return_x": 69,
+  "apex": 143,
+  "sitting_cost": 12.1574,
+  "positions": 87,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     99,
+     52
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 104,
+    "connected": true,
+    "goal": [
+     114,
+     189
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 86,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     105.0,
+     209.0
+    ],
+    "top": 100,
+    "reach": 31.0,
+    "first": 0,
+    "radius": 26.01,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     239.0,
+     209.0
+    ],
+    "top": 126,
+    "reach": 26.92582403567252,
+    "first": 1,
+    "radius": 23.117,
+    "level": 4,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     285.0,
+     255.0
+    ],
+    "top": 130,
+    "reach": 43.278170016764804,
+    "first": 1,
+    "radius": 34.728,
+    "level": 6,
+    "stroke": 2
+   }
+  ],
+  "deck": 107,
+  "hewn": 1082,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2130,
+    "area": 2130,
+    "deck": 107
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1681,
+    "area": 1681,
+    "deck": 141
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3788,
+    "area": 3788,
+    "deck": 141
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2389,
+    "area": 2425,
+    "deck": 107
+   },
+   {
+    "stroke": 8,
+    "over_rock": 1726,
+    "area": 1776,
+    "deck": 141
+   },
+   {
+    "stroke": 9,
+    "over_rock": 3441,
+    "area": 3441,
+    "deck": 141
+   }
+  ],
+  "boat": {
+   "center": [
+    248,
+    75
+   ],
+   "bow": [
+    -1.0,
+    -0.018
+   ],
+   "length": 82.815
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 0,
+  "x": 93,
+  "y": 87,
+  "side": -1,
+  "low": 18,
+  "high": 107,
+  "home": 56,
+  "return_x": 63,
+  "apex": 146,
+  "sitting_cost": -8.9738,
+  "positions": 90,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     93,
+     58
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 107,
+    "connected": true,
+    "goal": [
+     119,
+     157
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 87,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     134.0,
+     208.0
+    ],
+    "top": 149,
+    "reach": 43.139309220245984,
+    "first": 1,
+    "radius": 34.629,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     279.0,
+     188.0
+    ],
+    "top": 118,
+    "reach": 37.33630940518894,
+    "first": 0,
+    "radius": 30.509,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 125,
+  "hewn": 5956,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3765,
+    "area": 3765,
+    "deck": 159
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2924,
+    "area": 2924,
+    "deck": 125
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3141,
+    "area": 3304,
+    "deck": 159
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2762,
+    "area": 2762,
+    "deck": 125
+   }
+  ],
+  "boat": {
+   "center": [
+    141,
+    80
+   ],
+   "bow": [
+    0.929,
+    0.371
+   ],
+   "length": 83.756
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 285,
+  "y": 72,
+  "side": 1,
+  "low": 18,
+  "high": 125,
+  "home": 64,
+  "return_x": 315,
+  "apex": 164,
+  "sitting_cost": -6.8946,
+  "positions": 108,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     285,
+     43
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 125,
+    "connected": true,
+    "goal": [
+     295,
+     156
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 88,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     97.0,
+     194.0
+    ],
+    "top": 161,
+    "reach": 42.20189569201838,
+    "first": 2,
+    "radius": 33.963,
+    "level": 6,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     303.0,
+     256.0
+    ],
+    "top": 109,
+    "reach": 36.05551275463989,
+    "first": 0,
+    "radius": 29.599,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 116,
+  "hewn": 10099,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3619,
+    "area": 3619,
+    "deck": 184
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2751,
+    "area": 2751,
+    "deck": 116
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2293,
+    "area": 2366,
+    "deck": 184
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2060,
+    "area": 2060,
+    "deck": 116
+   }
+  ],
+  "boat": {
+   "center": [
+    153,
+    74
+   ],
+   "bow": [
+    0.999,
+    0.053
+   ],
+   "length": 82.932
+  },
+  "dock_cut": 1,
+  "dials": 0,
+  "rope": 1,
+  "x": 312,
+  "y": 138,
+  "side": 1,
+  "low": 18,
+  "high": 116,
+  "home": 60,
+  "return_x": 342,
+  "apex": 155,
+  "sitting_cost": -2.148,
+  "positions": 99,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     312,
+     109
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 116,
+    "connected": true,
+    "goal": [
+     321,
+     226
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 89,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     93.0,
+     188.0
+    ],
+    "top": 155,
+    "reach": 42.0,
+    "first": 1,
+    "radius": 33.82,
+    "level": 5,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     296.0,
+     282.0
+    ],
+    "top": 122,
+    "reach": 20.223748416156685,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 129,
+  "hewn": 1853,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3601,
+    "area": 3601,
+    "deck": 163
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1211,
+    "area": 1211,
+    "deck": 129
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2892,
+    "area": 2892,
+    "deck": 163
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2289,
+    "area": 2388,
+    "deck": 129
+   }
+  ],
+  "boat": {
+   "center": [
+    176,
+    61
+   ],
+   "bow": [
+    0.909,
+    0.416
+   ],
+   "length": 82.067
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 300,
+  "y": 108,
+  "side": 1,
+  "low": 18,
+  "high": 129,
+  "home": 66,
+  "return_x": 330,
+  "apex": 168,
+  "sitting_cost": -3.2663,
+  "positions": 112,
+  "collisions": 52,
+  "first_hit": [
+   "car",
+   18,
+   307,
+   120,
+   16,
+   156
+  ],
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0
+ },
+ {
+  "seed": 90,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     120.0,
+     223.0
+    ],
+    "top": 125,
+    "reach": 40.311288741492746,
+    "first": 1,
+    "radius": 32.621,
+    "level": 4,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     294.0,
+     217.0
+    ],
+    "top": 103,
+    "reach": 35.84689665786984,
+    "first": 0,
+    "radius": 29.451,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 110,
+  "hewn": 2293,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3343,
+    "area": 3343,
+    "deck": 144
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3433,
+    "area": 3434,
+    "deck": 110
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2899,
+    "area": 2925,
+    "deck": 144
+   },
+   {
+    "stroke": 4,
+    "over_rock": 3640,
+    "area": 3869,
+    "deck": 110
+   }
+  ],
+  "boat": {
+   "center": [
+    140,
+    77
+   ],
+   "bow": [
+    0.994,
+    -0.113
+   ],
+   "length": 83.962
+  },
+  "dock_cut": 0,
+  "dials": 1,
+  "rope": 1,
+  "x": 276,
+  "y": 66,
+  "side": 1,
+  "low": 18,
+  "high": 110,
+  "home": 58,
+  "return_x": 306,
+  "apex": 149,
+  "sitting_cost": -9.1076,
+  "positions": 93,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     276,
+     37
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 110,
+    "connected": true,
+    "goal": [
+     290,
+     141
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 91,
+  "family": "pillars",
+  "chosen": [
+   {
+    "xy": [
+     135.0,
+     191.0
+    ],
+    "top": 135,
+    "reach": 39.0,
+    "first": 1,
+    "radius": 31.69,
+    "level": 6,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     276.0,
+     244.0
+    ],
+    "top": 111,
+    "reach": 34.66987164671943,
+    "first": 0,
+    "radius": 28.616,
+    "level": 3,
+    "stroke": 1
+   }
+  ],
+  "deck": 118,
+  "hewn": 144,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3149,
+    "area": 3149,
+    "deck": 152
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2572,
+    "area": 2572,
+    "deck": 118
+   },
+   {
+    "stroke": 4,
+    "over_rock": 3113,
+    "area": 3176,
+    "deck": 152
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2112,
+    "area": 2131,
+    "deck": 118
+   }
+  ],
+  "boat": {
+   "center": [
+    132,
+    81
+   ],
+   "bow": [
+    1.0,
+    -0.029
+   ],
+   "length": 77.044
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 222,
+  "y": 87,
+  "side": 1,
+  "low": 18,
+  "high": 118,
+  "home": 61,
+  "return_x": 252,
+  "apex": 157,
+  "sitting_cost": 23.6413,
+  "positions": 101,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     222,
+     58
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 118,
+    "connected": true,
+    "goal": [
+     280,
+     191
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 92,
+  "family": "headland",
+  "chosen": [
+   {
+    "xy": [
+     108.0,
+     227.0
+    ],
+    "top": 93,
+    "reach": 42.80186911806539,
+    "first": 0,
+    "radius": 34.389,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     279.0,
+     227.0
+    ],
+    "top": 133,
+    "reach": 43.56604182158393,
+    "first": 1,
+    "radius": 34.932,
+    "level": 5,
+    "stroke": 1
+   }
+  ],
+  "deck": 100,
+  "hewn": 21012,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3713,
+    "area": 3713,
+    "deck": 100
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3833,
+    "area": 3833,
+    "deck": 134
+   },
+   {
+    "stroke": 2,
+    "over_rock": 2380,
+    "area": 2380,
+    "deck": 100
+   },
+   {
+    "stroke": 4,
+    "over_rock": 2958,
+    "area": 2958,
+    "deck": 134
+   }
+  ],
+  "boat": {
+   "center": [
+    236,
+    80
+   ],
+   "bow": [
+    -0.968,
+    0.251
+   ],
+   "length": 82.918
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 132,
+  "y": 54,
+  "side": -1,
+  "low": 18,
+  "high": 100,
+  "home": 53,
+  "return_x": 102,
+  "apex": 139,
+  "sitting_cost": 2.3431,
+  "positions": 83,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     132,
+     25
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 100,
+    "connected": true,
+    "goal": [
+     128,
+     174
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 93,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     65.0,
+     252.0
+    ],
+    "top": 152,
+    "reach": 31.0,
+    "first": 1,
+    "radius": 26.01,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     129.0,
+     240.0
+    ],
+    "top": 149,
+    "reach": 43.04648650006177,
+    "first": 1,
+    "radius": 34.563,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     280.0,
+     228.0
+    ],
+    "top": 121,
+    "reach": 42.05948168962618,
+    "first": 0,
+    "radius": 33.862,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 128,
+  "hewn": 5077,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 2126,
+    "area": 2126,
+    "deck": 162
+   },
+   {
+    "stroke": 1,
+    "over_rock": 3839,
+    "area": 3839,
+    "deck": 162
+   },
+   {
+    "stroke": 2,
+    "over_rock": 3590,
+    "area": 3590,
+    "deck": 128
+   },
+   {
+    "stroke": 6,
+    "over_rock": 1888,
+    "area": 1888,
+    "deck": 162
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2346,
+    "area": 2346,
+    "deck": 162
+   }
+  ],
+  "boat": {
+   "center": [
+    142,
+    80
+   ],
+   "bow": [
+    -0.95,
+    -0.313
+   ],
+   "length": 81.333
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 309,
+  "y": 108,
+  "side": 1,
+  "low": 18,
+  "high": 128,
+  "home": 65,
+  "return_x": 339,
+  "apex": 167,
+  "sitting_cost": -3.3506,
+  "positions": 111,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     309,
+     79
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 128,
+    "connected": true,
+    "goal": [
+     297,
+     192
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 94,
+  "family": "arc",
+  "chosen": [
+   {
+    "xy": [
+     80.0,
+     170.0
+    ],
+    "top": 123,
+    "reach": 28.160255680657446,
+    "first": 0,
+    "radius": 23.994,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     131.0,
+     211.0
+    ],
+    "top": 119,
+    "reach": 22.135943621178654,
+    "first": 0,
+    "radius": 19.717,
+    "level": 3,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     200.0,
+     251.0
+    ],
+    "top": 150,
+    "reach": 16.0,
+    "first": 1,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 2
+   },
+   {
+    "xy": [
+     270.0,
+     239.0
+    ],
+    "top": 150,
+    "reach": 42.01190307520001,
+    "first": 1,
+    "radius": 33.828,
+    "level": 5,
+    "stroke": 3
+   }
+  ],
+  "deck": 126,
+  "hewn": 2257,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1810,
+    "area": 1810,
+    "deck": 126
+   },
+   {
+    "stroke": 1,
+    "over_rock": 1221,
+    "area": 1221,
+    "deck": 126
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1181,
+    "area": 1187,
+    "deck": 160
+   },
+   {
+    "stroke": 3,
+    "over_rock": 4449,
+    "area": 4449,
+    "deck": 160
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2262,
+    "area": 2424,
+    "deck": 126
+   },
+   {
+    "stroke": 7,
+    "over_rock": 2080,
+    "area": 2080,
+    "deck": 126
+   },
+   {
+    "stroke": 9,
+    "over_rock": 2210,
+    "area": 2210,
+    "deck": 160
+   },
+   {
+    "stroke": 11,
+    "over_rock": 2492,
+    "area": 2566,
+    "deck": 160
+   }
+  ],
+  "boat": {
+   "center": [
+    242,
+    83
+   ],
+   "bow": [
+    0.919,
+    -0.394
+   ],
+   "length": 81.563
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 1,
+  "x": 138,
+  "y": 72,
+  "side": -1,
+  "low": 18,
+  "high": 126,
+  "home": 64,
+  "return_x": 108,
+  "apex": 165,
+  "sitting_cost": -3.1378,
+  "positions": 109,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     138,
+     43
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 126,
+    "connected": true,
+    "goal": [
+     138,
+     152
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 95,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     111.0,
+     218.0
+    ],
+    "top": 149,
+    "reach": 43.04648650006177,
+    "first": 1,
+    "radius": 34.563,
+    "level": 3,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     190.0,
+     224.0
+    ],
+    "top": 161,
+    "reach": 30.805843601498726,
+    "first": 1,
+    "radius": 25.872,
+    "level": 5,
+    "stroke": 1
+   },
+   {
+    "xy": [
+     328.0,
+     211.0
+    ],
+    "top": 128,
+    "reach": 19.79898987322333,
+    "first": 0,
+    "radius": 19.4,
+    "level": 3,
+    "stroke": 2
+   }
+  ],
+  "deck": 135,
+  "hewn": 3403,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 3752,
+    "area": 3752,
+    "deck": 169
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2093,
+    "area": 2093,
+    "deck": 169
+   },
+   {
+    "stroke": 2,
+    "over_rock": 1176,
+    "area": 1180,
+    "deck": 135
+   },
+   {
+    "stroke": 6,
+    "over_rock": 2756,
+    "area": 2756,
+    "deck": 169
+   },
+   {
+    "stroke": 8,
+    "over_rock": 2878,
+    "area": 3192,
+    "deck": 169
+   },
+   {
+    "stroke": 10,
+    "over_rock": 1735,
+    "area": 1798,
+    "deck": 135
+   }
+  ],
+  "boat": {
+   "center": [
+    150,
+    72
+   ],
+   "bow": [
+    0.986,
+    -0.169
+   ],
+   "length": 82.729
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 288,
+  "y": 87,
+  "side": 1,
+  "low": 18,
+  "high": 135,
+  "home": 68,
+  "return_x": 318,
+  "apex": 174,
+  "sitting_cost": -4.5519,
+  "positions": 118,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     288,
+     58
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 135,
+    "connected": true,
+    "goal": [
+     286,
+     175
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ },
+ {
+  "seed": 96,
+  "family": "double",
+  "chosen": [
+   {
+    "xy": [
+     69.0,
+     197.0
+    ],
+    "top": 146,
+    "reach": 21.02379604162864,
+    "first": 0,
+    "radius": 19.4,
+    "level": 2,
+    "stroke": 0
+   },
+   {
+    "xy": [
+     266.0,
+     208.0
+    ],
+    "top": 148,
+    "reach": 36.49657518178932,
+    "first": 0,
+    "radius": 29.913,
+    "level": 4,
+    "stroke": 1
+   }
+  ],
+  "deck": 152,
+  "hewn": 4180,
+  "plinths": [
+   {
+    "stroke": 0,
+    "over_rock": 1181,
+    "area": 1181,
+    "deck": 152
+   },
+   {
+    "stroke": 1,
+    "over_rock": 2801,
+    "area": 2801,
+    "deck": 152
+   },
+   {
+    "stroke": 3,
+    "over_rock": 1966,
+    "area": 1984,
+    "deck": 152
+   },
+   {
+    "stroke": 5,
+    "over_rock": 2775,
+    "area": 2865,
+    "deck": 152
+   }
+  ],
+  "boat": {
+   "center": [
+    144,
+    75
+   ],
+   "bow": [
+    -0.987,
+    -0.161
+   ],
+   "length": 83.075
+  },
+  "dock_cut": 0,
+  "dials": 0,
+  "rope": 0,
+  "x": 258,
+  "y": 84,
+  "side": 1,
+  "low": 18,
+  "high": 152,
+  "home": 76,
+  "return_x": 288,
+  "apex": 191,
+  "sitting_cost": -6.4839,
+  "positions": 135,
+  "collisions": 0,
+  "first_hit": null,
+  "parts": {
+   "car": 7363,
+   "return": 1599
+  },
+  "overwritten": 0,
+  "ports": [
+   {
+    "level": 18,
+    "connected": true,
+    "goal": [
+     258,
+     55
+    ],
+    "at_center": true,
+    "at_goal": true
+   },
+   {
+    "level": 152,
+    "connected": true,
+    "goal": [
+     280,
+     157
+    ],
+    "at_center": true,
+    "at_goal": true
+   }
+  ]
+ }
+]

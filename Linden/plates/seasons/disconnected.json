@@ -1,0 +1,182 @@
+[
+  {
+    "seed": 8,
+    "kind": "cypress",
+    "shoots": 4913,
+    "joints": 22542,
+    "radius": 53.28,
+    "spread": [
+      360.06,
+      360.99
+    ],
+    "height": 852.16,
+    "axis": 9,
+    "exposure": 0.1862,
+    "green": 1464,
+    "volume": 11270306,
+    "wood": 3809764,
+    "clearance": -2,
+    "loose": 364,
+    "detached": 0
+  },
+  {
+    "seed": 14,
+    "kind": "cypress",
+    "shoots": 4559,
+    "joints": 20985,
+    "radius": 54.36,
+    "spread": [
+      316.38,
+      316.02
+    ],
+    "height": 869.56,
+    "axis": 8,
+    "exposure": 0.1862,
+    "green": 1356,
+    "volume": 11124169,
+    "wood": 3916692,
+    "clearance": -2,
+    "loose": 871,
+    "detached": 0
+  },
+  {
+    "seed": 24,
+    "kind": "cypress",
+    "shoots": 4839,
+    "joints": 22137,
+    "radius": 54.55,
+    "spread": [
+      374.93,
+      348.15
+    ],
+    "height": 872.52,
+    "axis": 8,
+    "exposure": 0.1911,
+    "green": 1433,
+    "volume": 11772470,
+    "wood": 4182376,
+    "clearance": -2,
+    "loose": 589,
+    "detached": 0
+  },
+  {
+    "seed": 26,
+    "kind": "cypress",
+    "shoots": 4569,
+    "joints": 20303,
+    "radius": 51.11,
+    "spread": [
+      335.28,
+      339.29
+    ],
+    "height": 817.57,
+    "axis": 8,
+    "exposure": 0.19,
+    "green": 1365,
+    "volume": 10517451,
+    "wood": 3530153,
+    "clearance": -2,
+    "loose": 440,
+    "detached": 0
+  },
+  {
+    "seed": 28,
+    "kind": "cypress",
+    "shoots": 4814,
+    "joints": 22087,
+    "radius": 50.45,
+    "spread": [
+      348.37,
+      393.89
+    ],
+    "height": 806.92,
+    "axis": 8,
+    "exposure": 0.1909,
+    "green": 1486,
+    "volume": 10997000,
+    "wood": 3335182,
+    "clearance": -2,
+    "loose": 1507,
+    "detached": 0
+  },
+  {
+    "seed": 36,
+    "kind": "cypress",
+    "shoots": 5114,
+    "joints": 23532,
+    "radius": 51.53,
+    "spread": [
+      386.05,
+      322.4
+    ],
+    "height": 824.3,
+    "axis": 8,
+    "exposure": 0.1873,
+    "green": 1492,
+    "volume": 11255372,
+    "wood": 3516550,
+    "clearance": -2,
+    "loose": 334,
+    "detached": 0
+  },
+  {
+    "seed": 41,
+    "kind": "cypress",
+    "shoots": 4648,
+    "joints": 20897,
+    "radius": 51.9,
+    "spread": [
+      335.97,
+      355.15
+    ],
+    "height": 830.15,
+    "axis": 9,
+    "exposure": 0.1925,
+    "green": 1417,
+    "volume": 11094900,
+    "wood": 3628429,
+    "clearance": -2,
+    "loose": 656,
+    "detached": 0
+  },
+  {
+    "seed": 43,
+    "kind": "cypress",
+    "shoots": 5256,
+    "joints": 23894,
+    "radius": 52.9,
+    "spread": [
+      371.5,
+      358.88
+    ],
+    "height": 846.17,
+    "axis": 11,
+    "exposure": 0.1891,
+    "green": 1586,
+    "volume": 12107686,
+    "wood": 3965341,
+    "clearance": -2,
+    "loose": 198,
+    "detached": 0
+  },
+  {
+    "seed": 45,
+    "kind": "cypress",
+    "shoots": 4801,
+    "joints": 21680,
+    "radius": 50.62,
+    "spread": [
+      401.24,
+      321.88
+    ],
+    "height": 809.65,
+    "axis": 8,
+    "exposure": 0.1871,
+    "green": 1426,
+    "volume": 10855729,
+    "wood": 3465486,
+    "clearance": -2,
+    "loose": 910,
+    "detached": 0
+  }
+]

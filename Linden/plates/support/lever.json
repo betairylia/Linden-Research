@@ -1,0 +1,424 @@
+{
+ "close": {
+  "dx": 0,
+  "factor": 1.0,
+  "response": "hold",
+  "weight": 114.68748,
+  "body_count": 171933,
+  "wood_overlap": 0,
+  "position": [
+   241.223,
+   126.03,
+   117.121,
+   0.05
+  ],
+  "seed": 88,
+  "neutral_hash": "5a5b77076ccc645937a9ecbda2f387cd4be1e1160241c9f38b9eb02c99488369",
+  "center": [
+   249.03,
+   129.95
+  ],
+  "pier_share": 0.0,
+  "max_growth": 1.0,
+  "poles": [],
+  "raw": {
+   "peak": 0.76047,
+   "node": 8,
+   "root_bend": 9109.156,
+   "node_bend": 10694.538,
+   "nodes": [
+    8,
+    8,
+    9,
+    9,
+    8,
+    8
+   ],
+   "gaps": [
+    59.56,
+    84.62,
+    84.77,
+    37.94,
+    88.49,
+    55.59
+   ],
+   "above": 0
+  },
+  "final": {
+   "peak": 0.76047,
+   "node": 8,
+   "root_bend": 9109.156,
+   "node_bend": 10694.538,
+   "nodes": [
+    8,
+    8,
+    9,
+    9,
+    8,
+    8
+   ],
+   "gaps": [
+    59.56,
+    84.62,
+    84.77,
+    37.94,
+    88.49,
+    55.59
+   ],
+   "above": 0
+  }
+ },
+ "away": {
+  "dx": 46,
+  "factor": 1.0,
+  "response": "hold",
+  "weight": 114.68748,
+  "body_count": 171933,
+  "wood_overlap": 0,
+  "position": [
+   287.223,
+   126.03,
+   117.121,
+   0.05
+  ],
+  "seed": 88,
+  "neutral_hash": "5a5b77076ccc645937a9ecbda2f387cd4be1e1160241c9f38b9eb02c99488369",
+  "center": [
+   295.03,
+   129.95
+  ],
+  "pier_share": 0.0,
+  "max_growth": 1.0,
+  "poles": [],
+  "raw": {
+   "peak": 1.0543,
+   "node": 8,
+   "root_bend": 13736.251,
+   "node_bend": 15445.94,
+   "nodes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "gaps": [
+    100.35,
+    130.04,
+    118.45,
+    75.41,
+    130.25,
+    100.54
+   ],
+   "above": 2
+  },
+  "final": {
+   "peak": 1.0543,
+   "node": 8,
+   "root_bend": 13736.251,
+   "node_bend": 15445.94,
+   "nodes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "gaps": [
+    100.35,
+    130.04,
+    118.45,
+    75.41,
+    130.25,
+    100.54
+   ],
+   "above": 2
+  }
+ },
+ "heavy": {
+  "dx": 0,
+  "factor": 4.0,
+  "response": "hold",
+  "weight": 458.74992,
+  "body_count": 171933,
+  "wood_overlap": 0,
+  "position": [
+   241.223,
+   126.03,
+   117.121,
+   0.05
+  ],
+  "seed": 88,
+  "neutral_hash": "5a5b77076ccc645937a9ecbda2f387cd4be1e1160241c9f38b9eb02c99488369",
+  "center": [
+   249.03,
+   129.95
+  ],
+  "pier_share": 0.0,
+  "max_growth": 1.0,
+  "poles": [],
+  "raw": {
+   "peak": 2.99109,
+   "node": 8,
+   "root_bend": 37548.047,
+   "node_bend": 42887.343,
+   "nodes": [
+    8,
+    8,
+    9,
+    9,
+    8,
+    8
+   ],
+   "gaps": [
+    59.56,
+    84.62,
+    84.77,
+    37.94,
+    88.49,
+    55.59
+   ],
+   "above": 10
+  },
+  "final": {
+   "peak": 2.99109,
+   "node": 8,
+   "root_bend": 37548.047,
+   "node_bend": 42887.343,
+   "nodes": [
+    8,
+    8,
+    9,
+    9,
+    8,
+    8
+   ],
+   "gaps": [
+    59.56,
+    84.62,
+    84.77,
+    37.94,
+    88.49,
+    55.59
+   ],
+   "above": 10
+  }
+ },
+ "rings": {
+  "dx": 0,
+  "factor": 4.0,
+  "response": "rings",
+  "weight": 458.74992,
+  "body_count": 171933,
+  "wood_overlap": 0,
+  "position": [
+   241.223,
+   126.03,
+   117.121,
+   0.05
+  ],
+  "seed": 88,
+  "neutral_hash": "5a5b77076ccc645937a9ecbda2f387cd4be1e1160241c9f38b9eb02c99488369",
+  "center": [
+   249.03,
+   129.95
+  ],
+  "pier_share": 0.0,
+  "max_growth": 1.36,
+  "poles": [],
+  "raw": {
+   "peak": 2.99109,
+   "node": 8,
+   "root_bend": 37548.047,
+   "node_bend": 42887.343,
+   "nodes": [
+    8,
+    8,
+    9,
+    9,
+    8,
+    8
+   ],
+   "gaps": [
+    59.56,
+    84.62,
+    84.77,
+    37.94,
+    88.49,
+    55.59
+   ],
+   "above": 10
+  },
+  "final": {
+   "peak": 1.23813,
+   "node": 8,
+   "root_bend": 37503.343,
+   "node_bend": 42887.497,
+   "nodes": [
+    8,
+    8,
+    9,
+    9,
+    8,
+    8
+   ],
+   "gaps": [
+    59.56,
+    84.62,
+    84.77,
+    37.94,
+    88.49,
+    55.59
+   ],
+   "above": 5
+  }
+ },
+ "built": {
+  "dx": 0,
+  "factor": 4.0,
+  "response": "full",
+  "weight": 458.74992,
+  "body_count": 171933,
+  "wood_overlap": 0,
+  "position": [
+   241.223,
+   126.03,
+   117.121,
+   0.05
+  ],
+  "seed": 88,
+  "neutral_hash": "5a5b77076ccc645937a9ecbda2f387cd4be1e1160241c9f38b9eb02c99488369",
+  "center": [
+   249.03,
+   129.95
+  ],
+  "pier_share": 0.2066,
+  "max_growth": 1.36,
+  "poles": [
+   2
+  ],
+  "raw": {
+   "peak": 2.99109,
+   "node": 8,
+   "root_bend": 37548.047,
+   "node_bend": 42887.343,
+   "nodes": [
+    8,
+    8,
+    9,
+    9,
+    8,
+    8
+   ],
+   "gaps": [
+    59.56,
+    84.62,
+    84.77,
+    37.94,
+    88.49,
+    55.59
+   ],
+   "above": 10
+  },
+  "final": {
+   "peak": 0.95511,
+   "node": 8,
+   "root_bend": 28288.559,
+   "node_bend": 32834.446,
+   "nodes": [
+    8,
+    8,
+    9,
+    9,
+    8,
+    8
+   ],
+   "gaps": [
+    59.56,
+    84.62,
+    84.77,
+    37.94,
+    88.49,
+    55.59
+   ],
+   "above": 0
+  }
+ },
+ "braced": {
+  "dx": 46,
+  "factor": 1.0,
+  "response": "full",
+  "weight": 114.68748,
+  "body_count": 171933,
+  "wood_overlap": 0,
+  "position": [
+   287.223,
+   126.03,
+   117.121,
+   0.05
+  ],
+  "seed": 88,
+  "neutral_hash": "5a5b77076ccc645937a9ecbda2f387cd4be1e1160241c9f38b9eb02c99488369",
+  "center": [
+   295.03,
+   129.95
+  ],
+  "pier_share": 0.7661,
+  "max_growth": 1.0,
+  "poles": [
+   4,
+   1,
+   2,
+   5,
+   0
+  ],
+  "raw": {
+   "peak": 1.0543,
+   "node": 8,
+   "root_bend": 13736.251,
+   "node_bend": 15445.94,
+   "nodes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "gaps": [
+    100.35,
+    130.04,
+    118.45,
+    75.41,
+    130.25,
+    100.54
+   ],
+   "above": 2
+  },
+  "final": {
+   "peak": 0.24219,
+   "node": 12,
+   "root_bend": 2122.29,
+   "node_bend": 519.343,
+   "nodes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "gaps": [
+    100.35,
+    130.04,
+    118.45,
+    75.41,
+    130.25,
+    100.54
+   ],
+   "above": 0
+  }
+ }
+}

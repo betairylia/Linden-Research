@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linden · 让树、房子和玩法一起长出来</title>
+<style>
+:root{color:#183832;background:#f7f6ee;font:17px/1.97 "Microsoft YaHei UI","PingFang SC",sans-serif;--pine:#104940;--brass:#995226}
+*{box-sizing:border-box}body,figure{margin:0}header{position:sticky;top:0;background:#f7f6eef5;z-index:3;border-bottom:1px solid #224f4224}
+nav,footer,figcaption,.switch{display:flex;align-items:center;gap:7px}nav,footer,figcaption{justify-content:space-between;flex-wrap:wrap}
+nav{max-width:1170px;margin:auto;padding:13px 4%}nav a{font:700 21px Georgia;letter-spacing:4px;text-decoration:none}
+button,select,footer a{cursor:pointer;font:inherit;font-size:14px;line-height:1.55;background:none;border:1px solid #14443942;color:var(--pine);border-radius:8px;padding:6px 13px;text-decoration:none}
+button:hover,button[aria-pressed=true],footer a:hover{background:var(--pine);color:#fff}select{max-width:65%;text-overflow:ellipsis}
+main{width:min(92%,1120px);margin:0 auto}main>*{max-width:775px;margin:1em auto}h1,h2,h3{font-family:"Songti SC","SimSun",serif;line-height:1.45;letter-spacing:.02em}
+h1{font-size:clamp(29px,3.25vw,45px);margin:1.25em auto .45em;max-width:1050px;text-align:center}h1+p:has(a){text-align:center;font-size:15px}
+h2{margin:2em auto .65em;font-size:1.65em;padding-top:1.2em;border-top:1px solid #17473935}h3{font-size:1.3em}
+strong{color:var(--pine)}a{color:#08655f;text-underline-offset:4px;text-decoration-color:#99b7af}a:hover{color:var(--brass)}
+p{overflow-wrap:anywhere}li{margin:.7em 0}blockquote{border-left:3px solid #ca864f;padding-left:22px}
+img,video{display:block;max-width:100%;border-radius:12px;margin:auto}img{cursor:zoom-in}
+p:has(>img),video,figure,.scroller{max-width:1080px;width:100%;margin:28px auto}figure{margin-top:15px}figure img{width:100%}
+figcaption{padding:17px 0 8px}#info{font-size:15px;color:#526b60}#seeds button{font:600 15px/1.5 Consolas,monospace}
+.scroller{overflow:auto}table{border-collapse:collapse;min-width:70%;margin:auto;background:#fffdf8;font-size:15px;line-height:1.7}
+td,th{border:1px solid #deded2;padding:9px 15px}th{background:#e5eee6;color:#145347;white-space:nowrap}
+pre,code{font:14px/1.65 Consolas,monospace;background:#eeeee4;border-radius:6px}pre{padding:16px;overflow:auto}code{padding:.1em .3em}
+dialog{max-width:100vw;max-height:100vh;padding:0;border:0;background:none}dialog::backdrop{background:#081a19f2}
+dialog img{cursor:zoom-out;max-height:98vh;max-width:98vw}dialog img.full{max-width:none;max-height:none}
+dialog button{position:fixed;right:16px;top:16px;background:white}footer{margin:70px auto 120px;width:min(92%,800px)}footer a{max-width:46%}
+@media(max-width:710px){:root{font-size:16px}nav a{font-size:15px;letter-spacing:2px}button,select,#seeds button{padding:5px 8px;font-size:13px}
+.switch{gap:4px}td,th{min-width:90px;padding:8px}td:nth-last-child(1):not([style]){min-width:180px}h2{font-size:1.36em}ul,ol{padding-left:24px}}
+</style>
+<header><nav><a href="#home">LINDEN</a><select aria-label="章节">@OPTIONS@</select></nav></header>
+<main></main><footer></footer>
+<dialog><img alt="大图"><button>关闭 ×</button></dialog>
+@CONTENTS@
+<script>
+const list=@TOWNS@, q=s=>document.querySelector(s), select=q("select"), main=q("main"), light=q("dialog");
+let seed=0,angle=0;
+function show(index){
+ const [id,[islands,blocks,ways,stands,steps]]=list[index];
+ q("#town").src="plates/city/promenade/"+id+"/"+angle+".jpg";
+ q("#info").textContent=id+"　"+islands+" 座岛 · "+blocks+" 个街区 · "+ways+" 座桥 · "+stands+" 个操作站位 · 五站最短 "+steps.toLocaleString()+" 步";
+ for (const [group,n] of [["seeds",index],["angles",angle]]) [...q("#"+group).children].forEach((b,i)=>b.setAttribute("aria-pressed",i===n));
+}
+function group(name,labels,fn){
+ labels.forEach((s,i)=>{const b=document.createElement("button");b.textContent=s;b.onclick=()=>{fn(i);show(seed)};q("#"+name).append(b)});
+}
+function page(){
+ let id=location.hash.slice(1)||"home"; if(!document.getElementById("p-"+id))id="home";
+ select.value=id; main.replaceChildren(q("#p-"+id).content.cloneNode(true));
+ document.title=q("h1").innerText+" · Linden";q("footer").replaceChildren();
+ for(let delta of [-1,1]){
+ const opt=select.options[select.selectedIndex+delta];const a=document.createElement("a");
+ a.href="#"+(opt?.value||"home");a.textContent=opt?(delta<0?"← ":"")+opt.text+(delta>0?" →":""):"回到首页";q("footer").append(a);
+ }
+ if(id==="home"){group("seeds",list.map(a=>a[0]),i=>seed=i);group("angles",["正面","左上","右上","背面"],i=>angle=i);show(seed)}
+ window.scrollTo(0,0)
+}
+main.addEventListener("click",e=>{
+ const a=e.target.closest("a"),src=e.target.tagName==="IMG"?e.target.src:a?.href;
+ if(src&&/\.(png|jpg|webp|jpeg|gif)$/i.test(src)){e.preventDefault();const img=q("dialog img");img.src=src;img.className="";light.showModal()}
+});
+light.onclick=e=>{if(e.target.tagName==="IMG"&&!e.target.classList.contains("full"))e.target.className="full";else light.close()};
+select.onchange=()=>location.hash=select.value;window.onhashchange=page;page();
+</script></html>

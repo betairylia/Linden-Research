@@ -1,0 +1,161 @@
+{
+ "delta": {
+  "seed": 78,
+  "dimensions": [
+   186,
+   204,
+   176
+  ],
+  "margins": [
+   48,
+   42,
+   35
+  ],
+  "sha": "d99920c710736d2262b8",
+  "total": 535924,
+  "outside": 792,
+  "second": 790,
+  "large": [
+   [
+    790,
+    112.1,
+    267.4,
+    175.1,
+    12
+   ]
+  ],
+  "strokes": 5,
+  "punctures": 0,
+  "spires": 1,
+  "door": true,
+  "floors": [
+   {
+    "z": 40,
+    "free": 16679,
+    "open": 1,
+    "lobes": [
+     16679
+    ],
+    "max_diameter": 118.81
+   },
+   {
+    "z": 74,
+    "free": 16744,
+    "open": 1,
+    "lobes": [
+     16744
+    ],
+    "max_diameter": 118.07
+   },
+   {
+    "z": 108,
+    "free": 5048,
+    "open": 2,
+    "lobes": [
+     5048
+    ],
+    "max_diameter": 54.92
+   },
+   {
+    "z": 142,
+    "free": 742,
+    "open": 1,
+    "lobes": [
+     742
+    ],
+    "max_diameter": 26.83
+   }
+  ]
+ },
+ "span": {
+  "seed": 69,
+  "dimensions": [
+   277,
+   231,
+   252
+  ],
+  "margins": [
+   44,
+   14,
+   35
+  ],
+  "sha": "bf0fe7ffd4757a4d7f3b",
+  "total": 853022,
+  "outside": 678,
+  "second": 668,
+  "large": [
+   [
+    668,
+    122.4,
+    217.8,
+    72.0,
+    35
+   ]
+  ],
+  "strokes": 13,
+  "punctures": 3,
+  "spires": 6,
+  "door": true,
+  "floors": [
+   {
+    "z": 40,
+    "free": 10074,
+    "open": 4,
+    "lobes": [
+     4686,
+     3003,
+     1653,
+     732
+    ],
+    "max_diameter": 48.0
+   },
+   {
+    "z": 74,
+    "free": 12648,
+    "open": 3,
+    "lobes": [
+     5139,
+     4135,
+     3374
+    ],
+    "max_diameter": 54.15
+   },
+   {
+    "z": 108,
+    "free": 13285,
+    "open": 1,
+    "lobes": [
+     13285
+    ],
+    "max_diameter": 58.31
+   },
+   {
+    "z": 142,
+    "free": 8265,
+    "open": 1,
+    "lobes": [
+     7897
+    ],
+    "max_diameter": 50.04
+   },
+   {
+    "z": 176,
+    "free": 4305,
+    "open": 1,
+    "lobes": [
+     3834
+    ],
+    "max_diameter": 48.08
+   },
+   {
+    "z": 210,
+    "free": 366,
+    "open": 2,
+    "lobes": [
+     366
+    ],
+    "max_diameter": 19.7
+   }
+  ]
+ }
+}

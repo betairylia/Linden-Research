@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>树冠码头　·　Linden</title>
+<style>%CSS%</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="flag">
+    <svg width="50" height="50" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+      <path d="M26 2c-7 7-18 12-18 23 0 13 10 20 18 24 8-4 18-11 18-24C44 14 33 9 26 2Z" stroke="currentColor" stroke-width="2.5"/>
+      <path d="m26 10-1 31m1-5c0-7-6-12-12-13m12 1 7-8m-7 16c4-8 8-9 13-11" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M17 13c6 1 8 6 7 11-6-1-8-6-7-11Zm20 14c-1 6-4 9-9 9 2-7 4-8 9-9Z" fill="currentColor"/>
+    </svg>
+    <div><div class="word">LINDEN</div><h1>树冠码头</h1></div>
+  </div>
+  <div class="ports" id="ports" aria-label="选择码头"></div>
+  <button class="round" id="info" aria-label="查看实验说明" title="实验说明">i</button>
+</header>
+<div class="lab">
+  <section class="deck">
+    <canvas id="deck" width="1600" height="1600" aria-label="拖动货箱。也可按 A 或 B 选货物，用方向键移动。" tabindex="0"></canvas>
+    <button class="overlook" id="overview">
+      <svg width="17" height="17" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 7V2h5m4 0h5v5M2 11v5h5m4 0h5v-5" stroke="currentColor" stroke-width="1.7" fill="none"/></svg>
+      看全景
+    </button>
+    <div class="selection">
+      <button id="pick0" aria-pressed="true">A</button>
+      <button id="pick1" aria-pressed="false">B</button>
+      <span id="drag">拖动货箱，或点一下虚线区</span>
+    </div>
+  </section>
+  <section class="instrument">
+    <div class="headline">
+      <h2>让树枝轻松一点</h2>
+      <p>两批货一样重，可以放在同一边。挪一挪，试着降低树枝上最大的应力。</p>
+    </div>
+    <div class="panel">
+      <div class="key"><strong id="modeTitle">最不利风况</strong><span id="detail"></span></div>
+      <div class="reading">
+        <output id="value" aria-live="polite"></output>
+        <div class="compare"><span id="diff"></span><small id="since"></small></div>
+      </div>
+      <div class="windhead">
+        <label>侧向力的方向</label>
+        <button id="worst" aria-pressed="true">自动取最大</button>
+      </div>
+      <div class="rose" id="winds"></div>
+    </div>
+    <div class="diagram">
+      <button id="structure" title="放大树枝侧视图">
+        <canvas id="wood" width="928" height="510" aria-label="大厅下方树枝的受力情况"></canvas>
+        <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" fill="none"><circle cx="9.5" cy="9.5" r="6.5"/><path d="m15 15 5 5M6 9.5h7M9.5 6v7"/></g></svg>
+      </button>
+      <div class="legend"><span>主枝应力</span><span>低 <i></i> 高</span></div>
+    </div>
+    <div class="actions">
+      <button id="reset" title="重置两批货">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2-5L4 9M4 3v6h6" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        重置</button>
+      <button id="solve">找出最稳的摆法<span aria-hidden="true">↗</span></button>
+    </div>
+    <div class="status" id="status" role="status">共 1,221 种摆法，数字越小越好。</div>
+  </section>
+</div>
+<footer><span>树冠港　/　<span id="code"></span></span><span>相对应力　·　按形状比较，未校准树材强度</span></footer>
+</main>
+<dialog id="about">
+  <button class="close" aria-label="关掉说明">×</button>
+  <h2>哪一根树枝在吃力</h2>
+  <p>可以拖动 A、B 两批货。也可以点选一批，再点虚线区，或用方向键移动。中间要留给乘客通行。两批货可以摆在同一边。</p>
+  <p>两批货共重约为站厅和钟楼的四分之一。树干、树冠、码头和其他物件都固定。树本来就歪向一侧，货放得对称时，树枝受的力未必对称。</p>
+  <p>「静」只算重力，八支箭头给树冠施加不同方向的水平力。站在图下方朝钟楼看，向上指向飞艇，向左指向老树。点箭头可以单独比较。自动模式会取九项中最高的数字。</p>
+  <p>每批可停在 66 个位置，去掉互相重叠或过近的组合，共 1,221 种。按两批货的实际重心合并，得到 107 种不同的载荷。每项数值都来自同一棵树的线弹性模型。图中把叶子藏起来，仍计入它们传给主枝的重量和力矩。</p>
+  <p>每次选择都在本机读取预计算结果。深红色表示相对应力较高。换到另一座树冠港，树、托座和货物重量也会变。<a href="notes/strain.md">查看实验记录</a></p>
+</dialog>
+<dialog id="detailView"><button class="close" aria-label="关闭大图">×</button><div id="content"></div><p id="caption"></p></dialog>
+<script>const DATA=%CASES%</script>
+<script>%JS%</script>
+</body>
+</html>

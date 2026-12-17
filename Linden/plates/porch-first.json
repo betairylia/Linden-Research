@@ -1,0 +1,572 @@
+[
+  {
+    "seed": 1,
+    "heads": [
+      {
+        "bell": 0,
+        "center": [
+          243.56,
+          226.26
+        ],
+        "radius": 42.22,
+        "deck": 118,
+        "eave": 150,
+        "grip": 202.32,
+        "floors": 1,
+        "direction": 5.1159,
+        "family": "lily",
+        "petals": 10,
+        "weight": 19.691,
+        "mass_center": [
+          243.731,
+          225.657,
+          135.946
+        ]
+      },
+      {
+        "bell": 1,
+        "center": [
+          86.18,
+          251.82
+        ],
+        "radius": 33.52,
+        "deck": 122,
+        "eave": 154,
+        "grip": 194.02,
+        "floors": 1,
+        "direction": 4.4536,
+        "family": "lily",
+        "petals": 9,
+        "weight": 13.083,
+        "mass_center": [
+          86.098,
+          251.118,
+          138.091
+        ]
+      },
+      {
+        "bell": 2,
+        "center": [
+          196.95,
+          83.23
+        ],
+        "radius": 34.1,
+        "deck": 70,
+        "eave": 102,
+        "grip": 146.89,
+        "floors": 1,
+        "direction": 11.1164,
+        "family": "lily",
+        "petals": 6,
+        "weight": 13.152,
+        "mass_center": [
+          196.768,
+          83.004,
+          86.314
+        ]
+      }
+    ],
+    "dist": [
+      116.69,
+      117.43,
+      50.74
+    ],
+    "reachable": 1795
+  },
+  {
+    "seed": 2,
+    "heads": [
+      {
+        "bell": 0,
+        "center": [
+          217.43,
+          176.78
+        ],
+        "radius": 41.15,
+        "deck": 131,
+        "eave": 197,
+        "grip": 240.25,
+        "floors": 2,
+        "direction": 5.1778,
+        "family": "cup",
+        "petals": 11,
+        "weight": 22.712,
+        "mass_center": [
+          217.322,
+          176.638,
+          161.265
+        ]
+      },
+      {
+        "bell": 1,
+        "center": [
+          72.44,
+          102.22
+        ],
+        "radius": 33.55,
+        "deck": 67,
+        "eave": 99,
+        "grip": 148.21,
+        "floors": 1,
+        "direction": 5.2474,
+        "family": "cup",
+        "petals": 7,
+        "weight": 12.362,
+        "mass_center": [
+          72.67,
+          101.736,
+          83.925
+        ]
+      }
+    ],
+    "dist": [
+      130.92,
+      18.26
+    ],
+    "reachable": 2313
+  },
+  {
+    "seed": 4,
+    "heads": [
+      {
+        "bell": 0,
+        "center": [
+          199.79,
+          231.27
+        ],
+        "radius": 39.07,
+        "deck": 148,
+        "eave": 214,
+        "grip": 263.62,
+        "floors": 2,
+        "direction": 4.8352,
+        "family": "bell",
+        "petals": 7,
+        "weight": 20.223,
+        "mass_center": [
+          199.734,
+          230.841,
+          178.233
+        ]
+      },
+      {
+        "bell": 1,
+        "center": [
+          107.37,
+          100.33
+        ],
+        "radius": 32.16,
+        "deck": 78,
+        "eave": 110,
+        "grip": 154.14,
+        "floors": 1,
+        "direction": 4.7624,
+        "family": "bell",
+        "petals": 9,
+        "weight": 11.571,
+        "mass_center": [
+          107.171,
+          99.554,
+          93.546
+        ]
+      },
+      {
+        "bell": 2,
+        "center": [
+          276.17,
+          122.95
+        ],
+        "radius": 29.32,
+        "deck": 60,
+        "eave": 92,
+        "grip": 123.73,
+        "floors": 1,
+        "direction": 11.0147,
+        "family": "bell",
+        "petals": 6,
+        "weight": 9.486,
+        "mass_center": [
+          275.918,
+          122.28,
+          72.728
+        ]
+      }
+    ],
+    "dist": [
+      147.26,
+      100.32,
+      0.47
+    ],
+    "reachable": 1769
+  },
+  {
+    "seed": 5,
+    "heads": [
+      {
+        "bell": 0,
+        "center": [
+          146.11,
+          226.5
+        ],
+        "radius": 41.63,
+        "deck": 167,
+        "eave": 199,
+        "grip": 260.07,
+        "floors": 1,
+        "direction": 4.9271,
+        "family": "lily",
+        "petals": 9,
+        "weight": 20.026,
+        "mass_center": [
+          145.967,
+          226.321,
+          187.857
+        ]
+      },
+      {
+        "bell": 1,
+        "center": [
+          78.92,
+          94.53
+        ],
+        "radius": 27.4,
+        "deck": 105,
+        "eave": 137,
+        "grip": 164.32,
+        "floors": 1,
+        "direction": 5.0232,
+        "family": "lily",
+        "petals": 6,
+        "weight": 8.829,
+        "mass_center": [
+          79.227,
+          93.898,
+          117.954
+        ]
+      },
+      {
+        "bell": 2,
+        "center": [
+          253.52,
+          97.41
+        ],
+        "radius": 29.48,
+        "deck": 73,
+        "eave": 105,
+        "grip": 142.38,
+        "floors": 1,
+        "direction": 11.1124,
+        "family": "lily",
+        "petals": 9,
+        "weight": 10.321,
+        "mass_center": [
+          253.705,
+          96.786,
+          87.958
+        ]
+      }
+    ],
+    "dist": [
+      110.65,
+      18.38,
+      42.6
+    ],
+    "reachable": 2724
+  },
+  {
+    "seed": 7,
+    "heads": [
+      {
+        "bell": 0,
+        "center": [
+          206.93,
+          205.56
+        ],
+        "radius": 36.31,
+        "deck": 154,
+        "eave": 220,
+        "grip": 265.63,
+        "floors": 2,
+        "direction": 10.9923,
+        "family": "cup",
+        "petals": 10,
+        "weight": 18.378,
+        "mass_center": [
+          207.023,
+          205.116,
+          184.732
+        ]
+      },
+      {
+        "bell": 1,
+        "center": [
+          67.1,
+          182.86
+        ],
+        "radius": 28.23,
+        "deck": 144,
+        "eave": 176,
+        "grip": 215.8,
+        "floors": 1,
+        "direction": 11.8182,
+        "family": "cup",
+        "petals": 7,
+        "weight": 9.134,
+        "mass_center": [
+          67.643,
+          182.376,
+          158.413
+        ]
+      },
+      {
+        "bell": 2,
+        "center": [
+          163.19,
+          85.13
+        ],
+        "radius": 29.33,
+        "deck": 75,
+        "eave": 107,
+        "grip": 145.12,
+        "floors": 1,
+        "direction": 5.4008,
+        "family": "bell",
+        "petals": 7,
+        "weight": 9.504,
+        "mass_center": [
+          163.704,
+          84.378,
+          88.234
+        ]
+      },
+      {
+        "bell": 3,
+        "center": [
+          324.68,
+          193.07
+        ],
+        "radius": 25.87,
+        "deck": 142,
+        "eave": 174,
+        "grip": 198.27,
+        "floors": 1,
+        "direction": 11.4613,
+        "family": "bell",
+        "petals": 6,
+        "weight": 7.654,
+        "mass_center": [
+          325.019,
+          192.483,
+          153.185
+        ]
+      }
+    ],
+    "dist": [
+      91.19,
+      107.46,
+      41.98,
+      133.69
+    ],
+    "reachable": 2735
+  },
+  {
+    "seed": 10,
+    "heads": [
+      {
+        "bell": 0,
+        "center": [
+          191.34,
+          210.52
+        ],
+        "radius": 43.9,
+        "deck": 118,
+        "eave": 150,
+        "grip": 213.6,
+        "floors": 1,
+        "direction": 5.1714,
+        "family": "cup",
+        "petals": 12,
+        "weight": 21.165,
+        "mass_center": [
+          191.732,
+          210.254,
+          139.343
+        ]
+      },
+      {
+        "bell": 1,
+        "center": [
+          71.03,
+          102.85
+        ],
+        "radius": 27.26,
+        "deck": 74,
+        "eave": 106,
+        "grip": 145.1,
+        "floors": 1,
+        "direction": 4.624,
+        "family": "cup",
+        "petals": 8,
+        "weight": 8.782,
+        "mass_center": [
+          71.013,
+          102.115,
+          88.831
+        ]
+      }
+    ],
+    "dist": [
+      139.33,
+      18.47
+    ],
+    "reachable": 1755
+  },
+  {
+    "seed": 11,
+    "heads": [
+      {
+        "bell": 0,
+        "center": [
+          166.22,
+          208.02
+        ],
+        "radius": 45.56,
+        "deck": 144,
+        "eave": 176,
+        "grip": 224.13,
+        "floors": 1,
+        "direction": 10.9905,
+        "family": "cup",
+        "petals": 12,
+        "weight": 21.872,
+        "mass_center": [
+          166.13,
+          207.501,
+          160.869
+        ]
+      },
+      {
+        "bell": 1,
+        "center": [
+          312.9,
+          152.56
+        ],
+        "radius": 31.54,
+        "deck": 136,
+        "eave": 168,
+        "grip": 201.8,
+        "floors": 1,
+        "direction": 4.9517,
+        "family": "cup",
+        "petals": 7,
+        "weight": 10.651,
+        "mass_center": [
+          313.043,
+          151.837,
+          148.884
+        ]
+      },
+      {
+        "bell": 2,
+        "center": [
+          92.57,
+          85.98
+        ],
+        "radius": 28.86,
+        "deck": 80,
+        "eave": 112,
+        "grip": 142.99,
+        "floors": 1,
+        "direction": 5.5911,
+        "family": "lily",
+        "petals": 6,
+        "weight": 9.477,
+        "mass_center": [
+          93.154,
+          85.636,
+          92.966
+        ]
+      }
+    ],
+    "dist": [
+      15.12,
+      61.68,
+      18.27
+    ],
+    "reachable": 4624
+  },
+  {
+    "seed": 12,
+    "heads": [
+      {
+        "bell": 0,
+        "center": [
+          133.78,
+          193.03
+        ],
+        "radius": 43.54,
+        "deck": 156,
+        "eave": 222,
+        "grip": 279.18,
+        "floors": 2,
+        "direction": 5.0491,
+        "family": "lily",
+        "petals": 11,
+        "weight": 26.807,
+        "mass_center": [
+          133.998,
+          192.848,
+          190.995
+        ]
+      },
+      {
+        "bell": 1,
+        "center": [
+          265.15,
+          82.51
+        ],
+        "radius": 34.96,
+        "deck": 78,
+        "eave": 110,
+        "grip": 153.5,
+        "floors": 1,
+        "direction": 4.9639,
+        "family": "lily",
+        "petals": 8,
+        "weight": 13.684,
+        "mass_center": [
+          265.259,
+          82.174,
+          93.881
+        ]
+      },
+      {
+        "bell": 2,
+        "center": [
+          305.93,
+          245.37
+        ],
+        "radius": 33.03,
+        "deck": 132,
+        "eave": 164,
+        "grip": 197.66,
+        "floors": 1,
+        "direction": 4.9753,
+        "family": "lily",
+        "petals": 9,
+        "weight": 12.304,
+        "mass_center": [
+          306.14,
+          244.709,
+          146.18
+        ]
+      }
+    ],
+    "dist": [
+      133.03,
+      18.76,
+      174.1
+    ],
+    "reachable": 2081
+  }
+]

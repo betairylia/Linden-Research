@@ -1,0 +1,469 @@
+{
+ "subjects": 68,
+ "methods": {
+  "prior": {
+   "foliage": {
+    "mean": 0.348598,
+    "median": 0.353038,
+    "p10": 0.249424,
+    "minimum": 0.131128
+   },
+   "whole": {
+    "mean": 0.362592,
+    "median": 0.371209,
+    "p10": 0.258609,
+    "minimum": 0.13157
+   },
+   "side": {
+    "mean": 0.523196,
+    "median": 0.525429,
+    "p10": 0.417734,
+    "minimum": 0.283239
+   },
+   "nodes": {
+    "mean": 523.632353,
+    "median": 516.0,
+    "p10": 440.8,
+    "minimum": 383
+   },
+   "leafy": {
+    "mean": 219.588235,
+    "median": 215.0,
+    "p10": 182.7,
+    "minimum": 161
+   }
+  },
+  "draw": {
+   "foliage": {
+    "mean": 0.533632,
+    "median": 0.532052,
+    "p10": 0.479824,
+    "minimum": 0.357765
+   },
+   "whole": {
+    "mean": 0.540074,
+    "median": 0.534112,
+    "p10": 0.477557,
+    "minimum": 0.356918
+   },
+   "side": {
+    "mean": 0.602964,
+    "median": 0.603511,
+    "p10": 0.506996,
+    "minimum": 0.46122
+   },
+   "nodes": {
+    "mean": 508.117647,
+    "median": 517.5,
+    "p10": 427.9,
+    "minimum": 387
+   },
+   "leafy": {
+    "mean": 213.382353,
+    "median": 218.0,
+    "p10": 178.8,
+    "minimum": 158
+   }
+  },
+  "greedy": {
+   "foliage": {
+    "mean": 0.874237,
+    "median": 0.884956,
+    "p10": 0.807611,
+    "minimum": 0.682902
+   },
+   "whole": {
+    "mean": 0.797473,
+    "median": 0.80099,
+    "p10": 0.716768,
+    "minimum": 0.58508
+   },
+   "side": {
+    "mean": 0.777383,
+    "median": 0.791891,
+    "p10": 0.64795,
+    "minimum": 0.479672
+   },
+   "nodes": {
+    "mean": 485.602941,
+    "median": 483.5,
+    "p10": 409.7,
+    "minimum": 329
+   },
+   "leafy": {
+    "mean": 203.705882,
+    "median": 205.0,
+    "p10": 168.7,
+    "minimum": 134
+   }
+  },
+  "uniform": {
+   "foliage": {
+    "mean": 0.844239,
+    "median": 0.85809,
+    "p10": 0.765874,
+    "minimum": 0.561897
+   },
+   "whole": {
+    "mean": 0.764464,
+    "median": 0.778736,
+    "p10": 0.691531,
+    "minimum": 0.500702
+   },
+   "side": {
+    "mean": 0.714255,
+    "median": 0.727987,
+    "p10": 0.574458,
+    "minimum": 0.42279
+   },
+   "nodes": {
+    "mean": 441.882353,
+    "median": 454.0,
+    "p10": 352.0,
+    "minimum": 268
+   },
+   "leafy": {
+    "mean": 179.808824,
+    "median": 186.5,
+    "p10": 139.8,
+    "minimum": 101
+   }
+  },
+  "weighted": {
+   "foliage": {
+    "mean": 0.874158,
+    "median": 0.876134,
+    "p10": 0.807347,
+    "minimum": 0.658574
+   },
+   "whole": {
+    "mean": 0.79763,
+    "median": 0.804338,
+    "p10": 0.718508,
+    "minimum": 0.566629
+   },
+   "side": {
+    "mean": 0.760962,
+    "median": 0.777658,
+    "p10": 0.603179,
+    "minimum": 0.435311
+   },
+   "nodes": {
+    "mean": 468.529412,
+    "median": 470.0,
+    "p10": 398.0,
+    "minimum": 280
+   },
+   "leafy": {
+    "mean": 196.073529,
+    "median": 198.5,
+    "p10": 161.4,
+    "minimum": 102
+   }
+  },
+  "cool": {
+   "foliage": {
+    "mean": 0.916498,
+    "median": 0.924737,
+    "p10": 0.887324,
+    "minimum": 0.822152
+   },
+   "whole": {
+    "mean": 0.840865,
+    "median": 0.847424,
+    "p10": 0.774704,
+    "minimum": 0.693066
+   },
+   "side": {
+    "mean": 0.816931,
+    "median": 0.819266,
+    "p10": 0.756224,
+    "minimum": 0.580743
+   },
+   "nodes": {
+    "mean": 497.897059,
+    "median": 493.5,
+    "p10": 430.0,
+    "minimum": 322
+   },
+   "leafy": {
+    "mean": 213.161765,
+    "median": 214.0,
+    "p10": 182.4,
+    "minimum": 137
+   }
+  },
+  "top": {
+   "foliage": {
+    "mean": 0.921896,
+    "median": 0.932335,
+    "p10": 0.901523,
+    "minimum": 0.841023
+   },
+   "whole": {
+    "mean": 0.831395,
+    "median": 0.840236,
+    "p10": 0.757287,
+    "minimum": 0.6683
+   },
+   "side": {
+    "mean": 0.510128,
+    "median": 0.501481,
+    "p10": 0.388141,
+    "minimum": 0.210292
+   },
+   "nodes": {
+    "mean": 493.161765,
+    "median": 490.0,
+    "p10": 427.2,
+    "minimum": 329
+   },
+   "leafy": {
+    "mean": 208.941176,
+    "median": 210.0,
+    "p10": 177.0,
+    "minimum": 140
+   }
+  },
+  "branches": {
+   "foliage": {
+    "mean": 0.91431,
+    "median": 0.929552,
+    "p10": 0.861646,
+    "minimum": 0.775939
+   },
+   "whole": {
+    "mean": 0.842628,
+    "median": 0.847422,
+    "p10": 0.775031,
+    "minimum": 0.675962
+   },
+   "side": {
+    "mean": 0.481448,
+    "median": 0.492742,
+    "p10": 0.335459,
+    "minimum": 0.224454
+   },
+   "nodes": {
+    "mean": 479.573529,
+    "median": 482.0,
+    "p10": 406.9,
+    "minimum": 339
+   },
+   "leafy": {
+    "mean": 204.632353,
+    "median": 203.5,
+    "p10": 171.0,
+    "minimum": 142
+   }
+  },
+  "crown": {
+   "foliage": {
+    "mean": 0.918427,
+    "median": 0.928246,
+    "p10": 0.88749,
+    "minimum": 0.849816
+   },
+   "whole": {
+    "mean": 0.828543,
+    "median": 0.834243,
+    "p10": 0.757286,
+    "minimum": 0.656756
+   },
+   "side": {
+    "mean": 0.826724,
+    "median": 0.836012,
+    "p10": 0.763883,
+    "minimum": 0.615414
+   },
+   "nodes": {
+    "mean": 514.0,
+    "median": 513.5,
+    "p10": 441.3,
+    "minimum": 385
+   },
+   "leafy": {
+    "mean": 219.470588,
+    "median": 218.5,
+    "p10": 183.7,
+    "minimum": 161
+   }
+  }
+ },
+ "paired": {
+  "weighted-uniform": {
+   "foliage": {
+    "wins": 49,
+    "ties": 0,
+    "mean": 0.029919,
+    "interval": [
+     0.017154,
+     0.042912
+    ]
+   },
+   "whole": {
+    "wins": 50,
+    "ties": 0,
+    "mean": 0.033166,
+    "interval": [
+     0.021724,
+     0.044803
+    ]
+   },
+   "side": {
+    "wins": 49,
+    "ties": 0,
+    "mean": 0.046707,
+    "interval": [
+     0.027534,
+     0.065744
+    ]
+   }
+  },
+  "cool-weighted": {
+   "foliage": {
+    "wins": 60,
+    "ties": 0,
+    "mean": 0.042341,
+    "interval": [
+     0.031615,
+     0.054248
+    ]
+   },
+   "whole": {
+    "wins": 57,
+    "ties": 0,
+    "mean": 0.043236,
+    "interval": [
+     0.033769,
+     0.053222
+    ]
+   },
+   "side": {
+    "wins": 50,
+    "ties": 0,
+    "mean": 0.055969,
+    "interval": [
+     0.037466,
+     0.075537
+    ]
+   }
+  },
+  "cool-greedy": {
+   "foliage": {
+    "wins": 56,
+    "ties": 0,
+    "mean": 0.042262,
+    "interval": [
+     0.031082,
+     0.054547
+    ]
+   },
+   "whole": {
+    "wins": 54,
+    "ties": 0,
+    "mean": 0.043392,
+    "interval": [
+     0.03198,
+     0.05517
+    ]
+   },
+   "side": {
+    "wins": 47,
+    "ties": 0,
+    "mean": 0.039547,
+    "interval": [
+     0.023908,
+     0.056185
+    ]
+   }
+  },
+  "branches-top": {
+   "foliage": {
+    "wins": 29,
+    "ties": 0,
+    "mean": -0.007586,
+    "interval": [
+     -0.016003,
+     0.00041
+    ]
+   },
+   "whole": {
+    "wins": 54,
+    "ties": 0,
+    "mean": 0.011232,
+    "interval": [
+     0.005054,
+     0.017263
+    ]
+   },
+   "side": {
+    "wins": 24,
+    "ties": 0,
+    "mean": -0.02868,
+    "interval": [
+     -0.052657,
+     -0.004974
+    ]
+   }
+  },
+  "cool-branches": {
+   "foliage": {
+    "wins": 31,
+    "ties": 0,
+    "mean": 0.002188,
+    "interval": [
+     -0.005442,
+     0.010386
+    ]
+   },
+   "whole": {
+    "wins": 29,
+    "ties": 0,
+    "mean": -0.001762,
+    "interval": [
+     -0.008008,
+     0.004513
+    ]
+   },
+   "side": {
+    "wins": 68,
+    "ties": 0,
+    "mean": 0.335483,
+    "interval": [
+     0.314258,
+     0.356406
+    ]
+   }
+  },
+  "cool-crown": {
+   "foliage": {
+    "wins": 31,
+    "ties": 0,
+    "mean": -0.001929,
+    "interval": [
+     -0.007431,
+     0.003612
+    ]
+   },
+   "whole": {
+    "wins": 46,
+    "ties": 0,
+    "mean": 0.012322,
+    "interval": [
+     0.00673,
+     0.018318
+    ]
+   },
+   "side": {
+    "wins": 26,
+    "ties": 0,
+    "mean": -0.009794,
+    "interval": [
+     -0.02045,
+     0.001412
+    ]
+   }
+  }
+ }
+}

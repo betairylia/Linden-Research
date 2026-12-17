@@ -1,0 +1,6938 @@
+{
+ "description": "Before allowing optional deletions. First twelve embedding and complete stair tests with the original branch support and bridge.",
+ "cases": [
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.4,
+      "aim": [
+       222,
+       163,
+       73
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.05,
+      "aim": [
+       246,
+       221,
+       71
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.9,
+      "aim": [
+       285,
+       185,
+       73
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.17,
+      "aim": [
+       314,
+       180,
+       73
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.06,
+      "aim": [
+       149,
+       166,
+       72
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.81,
+      "aim": [
+       248,
+       182,
+       70
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.17,
+      "aim": [
+       312,
+       249,
+       73
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.7,
+      "aim": [
+       298,
+       142,
+       73
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 44,
+      "direct": 44,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 76,
+      "direct": 76,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 59,
+      "direct": 59,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 61,
+      "direct": 61,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 37,
+      "direct": 37,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 28,
+      "direct": 28,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 79,
+      "direct": 79,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 6,
+      "b": 8,
+      "reached": true,
+      "steps": 80,
+      "direct": 80,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 261,
+     "error": 0.0
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 1,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Water",
+      "Crates",
+      "Crates"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       206,
+       130,
+       62
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       206.0,
+       130.0,
+       63
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       214,
+       166,
+       62
+      ],
+      "look": [
+       0.92947,
+       -0.3688977
+      ],
+      "socket": [
+       224.2242,
+       161.9421,
+       63
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       244,
+       212,
+       62
+      ],
+      "look": [
+       0.2687572,
+       0.963208
+      ],
+      "socket": [
+       246.9563,
+       222.5953,
+       63
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       290,
+       197,
+       62
+      ],
+      "look": [
+       -0.3630428,
+       -0.9317725
+      ],
+      "socket": [
+       284.5544,
+       183.0234,
+       63
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       310,
+       189,
+       62
+      ],
+      "look": [
+       0.3474138,
+       -0.9377119
+      ],
+      "socket": [
+       314.169,
+       177.7475,
+       63
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       158,
+       163,
+       62
+      ],
+      "look": [
+       -0.9468457,
+       0.3216882
+      ],
+      "socket": [
+       147.5847,
+       166.5386,
+       63
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Water",
+      "name": "水槽",
+      "stand": [
+       258,
+       189,
+       62
+      ],
+      "look": [
+       -0.8108033,
+       -0.5853187
+      ],
+      "socket": [
+       246.6488,
+       180.8055,
+       63
+      ],
+      "size": [
+       21,
+       17,
+       10
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Crates",
+      "name": "货箱",
+      "stand": [
+       322,
+       244,
+       62
+      ],
+      "look": [
+       -0.8643014,
+       0.5029743
+      ],
+      "socket": [
+       310.7641,
+       250.5387,
+       63
+      ],
+      "size": [
+       21,
+       15,
+       15
+      ]
+     },
+     {
+      "id": 8,
+      "role": "Crates",
+      "name": "货箱",
+      "stand": [
+       288,
+       139,
+       62
+      ],
+      "look": [
+       0.9743051,
+       0.2252324
+      ],
+      "socket": [
+       300.666,
+       141.928,
+       63
+      ],
+      "size": [
+       21,
+       15,
+       15
+      ]
+     }
+    ],
+    "score": 28.15907,
+    "terms": {
+     "aisle": 4.1561,
+     "bark": 0.3405,
+     "site": 0.0,
+     "entry": 0.867,
+     "graph": 7.0887,
+     "support": 15.5037,
+     "light": 0.0,
+     "prior": 0.2029
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 460.678,
+    "before": {
+     "peak": 0.7969,
+     "node": 0,
+     "root_bend": 34522.104,
+     "node_bend": 34522.104,
+     "nodes": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "gaps": [
+      41.48,
+      31.49,
+      86.4,
+      43.55,
+      95.93,
+      76.75,
+      1.54,
+      14.64
+     ],
+     "above": 0
+    },
+    "after": {
+     "peak": 0.63784,
+     "node": 0,
+     "root_bend": 26833.66,
+     "node_bend": 26833.66,
+     "nodes": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "gaps": [
+      41.48,
+      31.49,
+      86.4,
+      43.55,
+      95.93,
+      76.75,
+      1.54,
+      14.64
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     4
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 0,
+   "z": 62,
+   "pieces": [
+    [
+     13,
+     2
+    ],
+    [
+     12,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 1
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.16,
+      "aim": [
+       246,
+       136,
+       82
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.43,
+      "aim": [
+       300,
+       94,
+       80
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.64,
+      "aim": [
+       322,
+       167,
+       82
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.48,
+      "aim": [
+       276,
+       169,
+       82
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.49,
+      "aim": [
+       205,
+       132,
+       81
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.68,
+      "aim": [
+       282,
+       132,
+       79
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.63,
+      "aim": [
+       327,
+       134,
+       82
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.9,
+      "aim": [
+       197,
+       88,
+       81
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 44,
+      "direct": 44,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 77,
+      "direct": 77,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 36,
+      "direct": 36,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 82,
+      "direct": 82,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 44,
+      "direct": 44,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 41,
+      "direct": 41,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 35,
+      "direct": 35,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 4,
+      "b": 7,
+      "reached": true,
+      "steps": 76,
+      "direct": 76,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 8,
+      "a": 6,
+      "b": 8,
+      "reached": true,
+      "steps": 115,
+      "direct": 115,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 239,
+     "error": 0.0
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 2,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Water",
+      "Shelf",
+      "Crates"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       255,
+       93,
+       71
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       255.0,
+       93.0,
+       72
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       245,
+       127,
+       71
+      ],
+      "look": [
+       0.0866839,
+       0.9962359
+      ],
+      "socket": [
+       245.9535,
+       137.9586,
+       72
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       292,
+       97,
+       71
+      ],
+      "look": [
+       0.9439309,
+       -0.3301431
+      ],
+      "socket": [
+       302.3832,
+       93.3684,
+       72
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       311,
+       160,
+       71
+      ],
+      "look": [
+       0.8569673,
+       0.5153708
+      ],
+      "socket": [
+       323.8545,
+       167.7306,
+       72
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       284,
+       174,
+       71
+      ],
+      "look": [
+       -0.8782844,
+       -0.4781385
+      ],
+      "socket": [
+       273.4606,
+       168.2623,
+       72
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       214,
+       132,
+       71
+      ],
+      "look": [
+       -0.9996265,
+       -0.0273292
+      ],
+      "socket": [
+       203.0041,
+       131.6994,
+       72
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Water",
+      "name": "水槽",
+      "stand": [
+       274,
+       123,
+       71
+      ],
+      "look": [
+       0.6344705,
+       0.772947
+      ],
+      "socket": [
+       282.8826,
+       133.8213,
+       72
+      ],
+      "size": [
+       21,
+       17,
+       10
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Shelf",
+      "name": "货柜",
+      "stand": [
+       317,
+       131,
+       71
+      ],
+      "look": [
+       0.9820491,
+       0.1886255
+      ],
+      "socket": [
+       327.8025,
+       133.0749,
+       72
+      ],
+      "size": [
+       27,
+       11,
+       24
+      ]
+     },
+     {
+      "id": 8,
+      "role": "Crates",
+      "name": "货箱",
+      "stand": [
+       203,
+       79,
+       71
+      ],
+      "look": [
+       -0.5449177,
+       0.8384895
+      ],
+      "socket": [
+       195.9161,
+       89.9004,
+       72
+      ],
+      "size": [
+       21,
+       15,
+       15
+      ]
+     }
+    ],
+    "score": 49.34975,
+    "terms": {
+     "aisle": 0.3999,
+     "bark": 0.0002,
+     "site": 0.0,
+     "entry": 1.335,
+     "graph": 26.1641,
+     "support": 21.038,
+     "light": 0.0,
+     "prior": 0.4125
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 387.308,
+    "before": {
+     "peak": 0.51907,
+     "node": 0,
+     "root_bend": 32749.739,
+     "node_bend": 32749.739,
+     "nodes": [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ],
+     "gaps": [
+      26.38,
+      74.13,
+      84.9,
+      7.63,
+      87.3,
+      61.48,
+      17.42,
+      54.25
+     ],
+     "above": 0
+    },
+    "after": {
+     "peak": 0.51907,
+     "node": 0,
+     "root_bend": 32749.739,
+     "node_bend": 32749.739,
+     "nodes": [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ],
+     "gaps": [
+      26.38,
+      74.13,
+      84.9,
+      7.63,
+      87.3,
+      61.48,
+      17.42,
+      54.25
+     ],
+     "above": 0
+    },
+    "added_piers": [],
+    "max_growth": 1.0
+   },
+   "habit": 4,
+   "z": 71,
+   "pieces": [
+    [
+     7,
+     322
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "margin": 0,
+   "bad": [
+    [
+     325,
+     275,
+     3
+    ],
+    [
+     332,
+     279,
+     12
+    ],
+    [
+     145,
+     146,
+     152,
+     153,
+     154,
+     155,
+     156
+    ]
+   ],
+   "seed": 2
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.08,
+      "aim": [
+       209,
+       142,
+       95
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.06,
+      "aim": [
+       170,
+       126,
+       93
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.9,
+      "aim": [
+       135,
+       183,
+       95
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.0,
+      "aim": [
+       137,
+       142,
+       94
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.05,
+      "aim": [
+       253,
+       138,
+       95
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.87,
+      "aim": [
+       214,
+       177,
+       92
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.2,
+      "aim": [
+       83,
+       153,
+       95
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.34,
+      "aim": [
+       174,
+       175,
+       94
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 33,
+      "direct": 33,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 38,
+      "direct": 38,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 36,
+      "direct": 36,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 79,
+      "direct": 79,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 76,
+      "direct": 76,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 22,
+      "direct": 22,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 67,
+      "direct": 67,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 6,
+      "b": 8,
+      "reached": true,
+      "steps": 35,
+      "direct": 35,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 218,
+     "error": 0.0
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 3,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Water",
+      "Shelf",
+      "Crates"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       213,
+       104,
+       84
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       213.0,
+       104.0,
+       85
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       209,
+       133,
+       84
+      ],
+      "look": [
+       0.0124247,
+       0.9999228
+      ],
+      "socket": [
+       209.1367,
+       143.9992,
+       85
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       173,
+       135,
+       84
+      ],
+      "look": [
+       -0.3068676,
+       -0.9517522
+      ],
+      "socket": [
+       169.6245,
+       124.5307,
+       85
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       130,
+       171,
+       84
+      ],
+      "look": [
+       0.3472933,
+       0.9377565
+      ],
+      "socket": [
+       135.2094,
+       185.0663,
+       85
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       130,
+       149,
+       84
+      ],
+      "look": [
+       0.693663,
+       -0.7202997
+      ],
+      "socket": [
+       138.324,
+       140.3564,
+       85
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       244,
+       134,
+       84
+      ],
+      "look": [
+       0.9154505,
+       0.4024306
+      ],
+      "socket": [
+       254.07,
+       138.4267,
+       85
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Water",
+      "name": "水槽",
+      "stand": [
+       203,
+       181,
+       84
+      ],
+      "look": [
+       0.9541436,
+       -0.2993492
+      ],
+      "socket": [
+       216.358,
+       176.8091,
+       85
+      ],
+      "size": [
+       21,
+       17,
+       10
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Shelf",
+      "name": "货柜",
+      "stand": [
+       89,
+       145,
+       84
+      ],
+      "look": [
+       -0.5443735,
+       0.838843
+      ],
+      "socket": [
+       83.0119,
+       154.2273,
+       85
+      ],
+      "size": [
+       27,
+       11,
+       24
+      ]
+     },
+     {
+      "id": 8,
+      "role": "Crates",
+      "name": "货箱",
+      "stand": [
+       182,
+       167,
+       84
+      ],
+      "look": [
+       -0.6919367,
+       0.7219582
+      ],
+      "socket": [
+       173.0048,
+       176.3855,
+       85
+      ],
+      "size": [
+       21,
+       15,
+       15
+      ]
+     }
+    ],
+    "score": 33.48285,
+    "terms": {
+     "aisle": 0.0049,
+     "bark": 0.0,
+     "site": 0.0,
+     "entry": 1.468,
+     "graph": 10.9881,
+     "support": 19.8334,
+     "light": 0.0,
+     "prior": 1.1884
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 367.321,
+    "before": {
+     "peak": 1.34954,
+     "node": 4,
+     "root_bend": 32155.703,
+     "node_bend": 30636.117,
+     "nodes": [
+      4,
+      4,
+      5,
+      5,
+      4,
+      4,
+      4,
+      4
+     ],
+     "gaps": [
+      51.74,
+      101.76,
+      95.58,
+      34.06,
+      52.57,
+      84.51,
+      94.53,
+      9.98
+     ],
+     "above": 4
+    },
+    "after": {
+     "peak": 0.72207,
+     "node": 4,
+     "root_bend": 16820.476,
+     "node_bend": 15711.587,
+     "nodes": [
+      4,
+      4,
+      5,
+      5,
+      4,
+      4,
+      4,
+      4
+     ],
+     "gaps": [
+      51.74,
+      101.76,
+      95.58,
+      34.06,
+      52.57,
+      84.51,
+      94.53,
+      9.98
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     1,
+     2,
+     6
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 2,
+   "z": 84,
+   "pieces": [
+    [
+     3,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 3
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.16,
+      "aim": [
+       162,
+       168,
+       89
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.43,
+      "aim": [
+       247,
+       146,
+       87
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.05,
+      "aim": [
+       259,
+       201,
+       89
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.43,
+      "aim": [
+       307,
+       191,
+       89
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.54,
+      "aim": [
+       112,
+       142,
+       88
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.68,
+      "aim": [
+       204,
+       101,
+       86
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 8.77,
+      "aim": [
+       298,
+       134,
+       89
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.27,
+      "aim": [
+       102,
+       190,
+       89
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 40,
+      "direct": 40,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 88,
+      "direct": 88,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 56,
+      "direct": 56,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 59,
+      "direct": 59,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 69,
+      "direct": 69,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 53,
+      "direct": 53,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 87,
+      "direct": 87,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 5,
+      "b": 8,
+      "reached": true,
+      "steps": 55,
+      "direct": 55,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": false,
+     "steps": 159,
+     "error": 72.45
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 4,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Water",
+      "Crates",
+      "Desk"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       155,
+       125,
+       78
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       155.0,
+       125.0,
+       79
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       161,
+       159,
+       78
+      ],
+      "look": [
+       0.1447753,
+       0.9894646
+      ],
+      "socket": [
+       162.5925,
+       169.8841,
+       79
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       239,
+       149,
+       78
+      ],
+      "look": [
+       0.9399448,
+       -0.3413265
+      ],
+      "socket": [
+       249.3394,
+       145.2454,
+       79
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       259,
+       188,
+       78
+      ],
+      "look": [
+       -0.0161822,
+       0.9998691
+      ],
+      "socket": [
+       258.7573,
+       202.998,
+       79
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       305,
+       181,
+       78
+      ],
+      "look": [
+       0.2767317,
+       0.9609472
+      ],
+      "socket": [
+       308.3208,
+       192.5314,
+       79
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       121,
+       143,
+       78
+      ],
+      "look": [
+       -0.9928002,
+       -0.1197818
+      ],
+      "socket": [
+       110.0792,
+       141.6824,
+       79
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Water",
+      "name": "水槽",
+      "stand": [
+       216,
+       103,
+       78
+      ],
+      "look": [
+       -0.9915012,
+       -0.1300979
+      ],
+      "socket": [
+       202.119,
+       101.1786,
+       79
+      ],
+      "size": [
+       21,
+       17,
+       10
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Crates",
+      "name": "货箱",
+      "stand": [
+       302,
+       144,
+       78
+      ],
+      "look": [
+       -0.4339767,
+       -0.9009241
+      ],
+      "socket": [
+       296.3583,
+       132.288,
+       79
+      ],
+      "size": [
+       21,
+       15,
+       15
+      ]
+     },
+     {
+      "id": 8,
+      "role": "Desk",
+      "name": "书桌",
+      "stand": [
+       112,
+       189,
+       78
+      ],
+      "look": [
+       -0.9944074,
+       0.105612
+      ],
+      "socket": [
+       100.0671,
+       190.2673,
+       79
+      ],
+      "size": [
+       27,
+       13,
+       17
+      ]
+     }
+    ],
+    "score": 27.57006,
+    "terms": {
+     "aisle": 0.4682,
+     "bark": 0.1146,
+     "site": 0.0,
+     "entry": 0.503,
+     "graph": 4.5526,
+     "support": 13.9534,
+     "light": 0.3129,
+     "prior": 7.6653
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 470.312,
+    "before": {
+     "peak": 1.46186,
+     "node": 4,
+     "root_bend": 36201.827,
+     "node_bend": 32910.386,
+     "nodes": [
+      4,
+      4,
+      0,
+      4,
+      0,
+      4,
+      4,
+      4
+     ],
+     "gaps": [
+      64.52,
+      114.51,
+      46.49,
+      39.6,
+      72.72,
+      95.29,
+      95.53,
+      32.55
+     ],
+     "above": 5
+    },
+    "after": {
+     "peak": 0.59216,
+     "node": 4,
+     "root_bend": 17820.154,
+     "node_bend": 12484.429,
+     "nodes": [
+      4,
+      4,
+      0,
+      4,
+      0,
+      4,
+      4,
+      4
+     ],
+     "gaps": [
+      64.52,
+      114.51,
+      46.49,
+      39.6,
+      72.72,
+      95.29,
+      95.53,
+      32.55
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     1,
+     6,
+     5
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 2,
+   "z": 78,
+   "pieces": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 4
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.08,
+      "aim": [
+       193,
+       141,
+       90
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.9,
+      "aim": [
+       261,
+       174,
+       88
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.1,
+      "aim": [
+       289,
+       156,
+       90
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 8.31,
+      "aim": [
+       313,
+       200,
+       90
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.05,
+      "aim": [
+       244,
+       89,
+       90
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.81,
+      "aim": [
+       253,
+       118,
+       87
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.49,
+      "aim": [
+       266,
+       224,
+       90
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.39,
+      "aim": [
+       220,
+       165,
+       86
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 37,
+      "direct": 37,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 84,
+      "direct": 84,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 81,
+      "direct": 81,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 29,
+      "direct": 29,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 41,
+      "direct": 41,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 2,
+      "b": 8,
+      "reached": true,
+      "steps": 41,
+      "direct": 41,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 44,
+      "direct": 44,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 62,
+      "direct": 62,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 8,
+      "a": 4,
+      "b": 7,
+      "reached": true,
+      "steps": 60,
+      "direct": 60,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 9,
+      "a": 5,
+      "b": 8,
+      "reached": true,
+      "steps": 74,
+      "direct": 74,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 237,
+     "error": 0.0
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 5,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Water",
+      "Shelf",
+      "Bench"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       205,
+       107,
+       79
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       205.0,
+       107.0,
+       80
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       202,
+       141,
+       79
+      ],
+      "look": [
+       -0.9998452,
+       -0.0175938
+      ],
+      "socket": [
+       191.0017,
+       140.8065,
+       80
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       262,
+       165,
+       79
+      ],
+      "look": [
+       -0.1139173,
+       0.9934902
+      ],
+      "socket": [
+       260.7469,
+       175.9284,
+       80
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       287,
+       169,
+       79
+      ],
+      "look": [
+       0.1468371,
+       -0.9891607
+      ],
+      "socket": [
+       289.2026,
+       154.1626,
+       80
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       308,
+       192,
+       79
+      ],
+      "look": [
+       0.5871117,
+       0.8095059
+      ],
+      "socket": [
+       315.0453,
+       201.7141,
+       80
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       235,
+       93,
+       79
+      ],
+      "look": [
+       0.9363516,
+       -0.3510636
+      ],
+      "socket": [
+       245.2999,
+       89.1383,
+       80
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Water",
+      "name": "水槽",
+      "stand": [
+       263,
+       125,
+       79
+      ],
+      "look": [
+       -0.8386335,
+       -0.5446962
+      ],
+      "socket": [
+       251.2591,
+       117.3743,
+       80
+      ],
+      "size": [
+       21,
+       17,
+       10
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Shelf",
+      "name": "货柜",
+      "stand": [
+       271,
+       215,
+       79
+      ],
+      "look": [
+       -0.4357519,
+       0.9000668
+      ],
+      "socket": [
+       266.2067,
+       224.9007,
+       80
+      ],
+      "size": [
+       27,
+       11,
+       24
+      ]
+     },
+     {
+      "id": 8,
+      "role": "Bench",
+      "name": "长凳",
+      "stand": [
+       227,
+       159,
+       79
+      ],
+      "look": [
+       -0.7766983,
+       0.6298728
+      ],
+      "socket": [
+       218.4563,
+       165.9286,
+       80
+      ],
+      "size": [
+       27,
+       11,
+       11
+      ]
+     }
+    ],
+    "score": 37.35806,
+    "terms": {
+     "aisle": 0.0,
+     "bark": 0.0507,
+     "site": 0.0,
+     "entry": 0.2844,
+     "graph": 8.5715,
+     "support": 25.9198,
+     "light": 2.2576,
+     "prior": 0.2741
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 386.99,
+    "before": {
+     "peak": 0.63694,
+     "node": 4,
+     "root_bend": 41969.226,
+     "node_bend": 30027.891,
+     "nodes": [
+      0,
+      0,
+      4,
+      0,
+      5,
+      4,
+      4,
+      4
+     ],
+     "gaps": [
+      59.47,
+      96.59,
+      113.43,
+      37.0,
+      49.36,
+      100.97,
+      23.55,
+      73.59
+     ],
+     "above": 0
+    },
+    "after": {
+     "peak": 0.28095,
+     "node": 0,
+     "root_bend": 17490.68,
+     "node_bend": 17490.68,
+     "nodes": [
+      0,
+      0,
+      4,
+      0,
+      5,
+      4,
+      4,
+      4
+     ],
+     "gaps": [
+      59.47,
+      96.59,
+      113.43,
+      37.0,
+      49.36,
+      100.97,
+      23.55,
+      73.59
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     2,
+     5,
+     1
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 3,
+   "z": 79,
+   "pieces": [
+    [
+     6,
+     3
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 5
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.4,
+      "aim": [
+       196,
+       133,
+       100
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.05,
+      "aim": [
+       193,
+       193,
+       98
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.1,
+      "aim": [
+       242,
+       242,
+       100
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 8.31,
+      "aim": [
+       231,
+       194,
+       100
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.54,
+      "aim": [
+       117,
+       146,
+       99
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.05,
+      "aim": [
+       166,
+       153,
+       96
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.95,
+      "aim": [
+       287,
+       226,
+       100
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 45,
+      "direct": 45,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 62,
+      "direct": 62,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 70,
+      "direct": 70,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 84,
+      "direct": 84,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 58,
+      "direct": 58,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 31,
+      "direct": 31,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 56,
+      "direct": 56,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 4,
+      "b": 7,
+      "reached": true,
+      "steps": 61,
+      "direct": 61,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": false,
+     "steps": 165,
+     "error": 20.1
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 6,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Bench",
+      "Shelf"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       4,
+       7
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       179,
+       99,
+       89
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       179.0,
+       99.0,
+       90
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       187,
+       136,
+       89
+      ],
+      "look": [
+       0.9506549,
+       -0.3102505
+      ],
+      "socket": [
+       197.4572,
+       132.5872,
+       90
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       199,
+       186,
+       89
+      ],
+      "look": [
+       -0.6629087,
+       0.7487003
+      ],
+      "socket": [
+       191.708,
+       194.2357,
+       90
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       240,
+       229,
+       89
+      ],
+      "look": [
+       0.1488943,
+       0.9888531
+      ],
+      "socket": [
+       242.2334,
+       243.8328,
+       90
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       236,
+       202,
+       89
+      ],
+      "look": [
+       -0.5931923,
+       -0.8050608
+      ],
+      "socket": [
+       228.8817,
+       192.3393,
+       90
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       118,
+       137,
+       89
+      ],
+      "look": [
+       -0.0972388,
+       0.9952611
+      ],
+      "socket": [
+       116.9304,
+       147.9479,
+       90
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Bench",
+      "name": "长凳",
+      "stand": [
+       165,
+       162,
+       89
+      ],
+      "look": [
+       0.0821883,
+       -0.9966168
+      ],
+      "socket": [
+       165.9041,
+       151.0372,
+       90
+      ],
+      "size": [
+       27,
+       11,
+       11
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Shelf",
+      "name": "货柜",
+      "stand": [
+       283,
+       216,
+       89
+      ],
+      "look": [
+       0.4343338,
+       0.900752
+      ],
+      "socket": [
+       287.7777,
+       225.9083,
+       90
+      ],
+      "size": [
+       27,
+       11,
+       24
+      ]
+     }
+    ],
+    "score": 28.27639,
+    "terms": {
+     "aisle": 0.7505,
+     "bark": 0.5191,
+     "site": 0.0,
+     "entry": 0.972,
+     "graph": 6.832,
+     "support": 16.7263,
+     "light": 0.613,
+     "prior": 1.8635
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 410.856,
+    "before": {
+     "peak": 0.8404,
+     "node": 5,
+     "root_bend": 33404.836,
+     "node_bend": 26408.169,
+     "nodes": [
+      5,
+      6,
+      5,
+      6,
+      0,
+      6,
+      6,
+      5
+     ],
+     "gaps": [
+      29.72,
+      77.94,
+      37.59,
+      107.39,
+      73.8,
+      38.72,
+      94.73,
+      74.53
+     ],
+     "above": 0
+    },
+    "after": {
+     "peak": 0.54862,
+     "node": 5,
+     "root_bend": 24033.338,
+     "node_bend": 16419.861,
+     "nodes": [
+      5,
+      6,
+      5,
+      6,
+      0,
+      6,
+      6,
+      5
+     ],
+     "gaps": [
+      29.72,
+      77.94,
+      37.59,
+      107.39,
+      73.8,
+      38.72,
+      94.73,
+      74.53
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     3,
+     6
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 4,
+   "z": 89,
+   "pieces": [
+    [
+     10,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 6
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.4,
+      "aim": [
+       219,
+       157,
+       98
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.8,
+      "aim": [
+       283,
+       123,
+       96
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.64,
+      "aim": [
+       265,
+       187,
+       98
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.06,
+      "aim": [
+       257,
+       155,
+       97
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.54,
+      "aim": [
+       173,
+       134,
+       97
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.68,
+      "aim": [
+       314,
+       184,
+       95
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.1,
+      "aim": [
+       298,
+       225,
+       98
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 46,
+      "direct": 46,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 80,
+      "direct": 80,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 47,
+      "direct": 47,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 52,
+      "direct": 52,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 87,
+      "direct": 87,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 31,
+      "direct": 31,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 67,
+      "direct": 67,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 241,
+     "error": 0.0
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 7,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Water",
+      "Shelf"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      26.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       226,
+       112,
+       87
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       226.0,
+       112.0,
+       88
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       216,
+       148,
+       87
+      ],
+      "look": [
+       0.2817953,
+       0.9594745
+      ],
+      "socket": [
+       219.0997,
+       158.5542,
+       88
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       279,
+       131,
+       87
+      ],
+      "look": [
+       0.4388334,
+       -0.8985684
+      ],
+      "socket": [
+       283.8272,
+       121.1157,
+       88
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       276,
+       180,
+       87
+      ],
+      "look": [
+       -0.8187565,
+       0.5741409
+      ],
+      "socket": [
+       263.7187,
+       188.6121,
+       88
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       267,
+       158,
+       87
+      ],
+      "look": [
+       -0.9601634,
+       -0.2794391
+      ],
+      "socket": [
+       255.478,
+       154.6467,
+       88
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       174,
+       143,
+       87
+      ],
+      "look": [
+       -0.0581694,
+       -0.9983067
+      ],
+      "socket": [
+       173.3601,
+       132.0186,
+       88
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Water",
+      "name": "水槽",
+      "stand": [
+       322,
+       175,
+       87
+      ],
+      "look": [
+       -0.6683072,
+       0.7438854
+      ],
+      "socket": [
+       312.6437,
+       185.4144,
+       88
+      ],
+      "size": [
+       21,
+       17,
+       10
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Shelf",
+      "name": "货柜",
+      "stand": [
+       305,
+       218,
+       87
+      ],
+      "look": [
+       -0.6501669,
+       0.7597914
+      ],
+      "socket": [
+       297.8482,
+       226.3577,
+       88
+      ],
+      "size": [
+       27,
+       11,
+       24
+      ]
+     }
+    ],
+    "score": 32.38657,
+    "terms": {
+     "aisle": 0.0,
+     "bark": 0.0,
+     "site": 0.0,
+     "entry": 1.335,
+     "graph": 7.717,
+     "support": 21.7542,
+     "light": 0.0,
+     "prior": 1.5804
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 355.795,
+    "before": {
+     "peak": 0.95022,
+     "node": 5,
+     "root_bend": 31403.916,
+     "node_bend": 32218.272,
+     "nodes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "gaps": [
+      62.95,
+      84.37,
+      89.31,
+      89.57,
+      47.87,
+      104.19,
+      40.8,
+      32.09
+     ],
+     "above": 0
+    },
+    "after": {
+     "peak": 0.5092,
+     "node": 5,
+     "root_bend": 15947.838,
+     "node_bend": 16333.148,
+     "nodes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "gaps": [
+      62.95,
+      84.37,
+      89.31,
+      89.57,
+      47.87,
+      104.19,
+      40.8,
+      32.09
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     5,
+     2,
+     3
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 2,
+   "z": 87,
+   "pieces": [
+    [
+     10,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 7
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.4,
+      "aim": [
+       213,
+       106,
+       77
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.49,
+      "aim": [
+       237,
+       176,
+       75
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.95,
+      "aim": [
+       242,
+       140,
+       77
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.55,
+      "aim": [
+       299,
+       170,
+       77
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.11,
+      "aim": [
+       170,
+       131,
+       76
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.68,
+      "aim": [
+       278,
+       116,
+       74
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.05,
+      "aim": [
+       262,
+       196,
+       77
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.39,
+      "aim": [
+       191,
+       157,
+       73
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 49,
+      "direct": 49,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 86,
+      "direct": 86,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 45,
+      "direct": 45,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 38,
+      "direct": 38,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 84,
+      "direct": 84,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 2,
+      "b": 8,
+      "reached": true,
+      "steps": 52,
+      "direct": 52,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 58,
+      "direct": 58,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 53,
+      "direct": 53,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 8,
+      "a": 4,
+      "b": 7,
+      "reached": true,
+      "steps": 43,
+      "direct": 43,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 9,
+      "a": 5,
+      "b": 8,
+      "reached": true,
+      "steps": 45,
+      "direct": 45,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 162,
+     "error": 0.0
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 8,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Water",
+      "Shelf",
+      "Bench"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       195,
+       70,
+       66
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       195.0,
+       70.0,
+       67
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       205,
+       109,
+       66
+      ],
+      "look": [
+       0.942106,
+       -0.3353151
+      ],
+      "socket": [
+       215.3632,
+       105.3115,
+       67
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       232,
+       168,
+       66
+      ],
+      "look": [
+       0.5355108,
+       0.8445284
+      ],
+      "socket": [
+       237.8906,
+       177.2898,
+       67
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       251,
+       149,
+       66
+      ],
+      "look": [
+       -0.7198475,
+       -0.6941322
+      ],
+      "socket": [
+       240.2023,
+       138.588,
+       67
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       290,
+       168,
+       66
+      ],
+      "look": [
+       0.9871039,
+       0.1600809
+      ],
+      "socket": [
+       301.8452,
+       169.921,
+       67
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       177,
+       126,
+       66
+      ],
+      "look": [
+       -0.8331984,
+       0.5529741
+      ],
+      "socket": [
+       167.8348,
+       132.0827,
+       67
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Water",
+      "name": "水槽",
+      "stand": [
+       276,
+       128,
+       66
+      ],
+      "look": [
+       0.1728672,
+       -0.9849451
+      ],
+      "socket": [
+       278.4201,
+       114.2108,
+       67
+      ],
+      "size": [
+       21,
+       17,
+       10
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Shelf",
+      "name": "货柜",
+      "stand": [
+       266,
+       187,
+       66
+      ],
+      "look": [
+       -0.3042842,
+       0.9525813
+      ],
+      "socket": [
+       262.6529,
+       197.4784,
+       67
+      ],
+      "size": [
+       27,
+       11,
+       24
+      ]
+     },
+     {
+      "id": 8,
+      "role": "Bench",
+      "name": "长凳",
+      "stand": [
+       197,
+       151,
+       66
+      ],
+      "look": [
+       -0.7087351,
+       0.7054747
+      ],
+      "socket": [
+       189.2039,
+       158.7602,
+       67
+      ],
+      "size": [
+       27,
+       11,
+       11
+      ]
+     }
+    ],
+    "score": 34.37527,
+    "terms": {
+     "aisle": 0.5494,
+     "bark": 0.5736,
+     "site": 0.0,
+     "entry": 1.86,
+     "graph": 8.4385,
+     "support": 20.2176,
+     "light": 0.0,
+     "prior": 2.7362
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 385.571,
+    "before": {
+     "peak": 1.35997,
+     "node": 2,
+     "root_bend": 36251.973,
+     "node_bend": 34851.269,
+     "nodes": [
+      3,
+      3,
+      2,
+      3,
+      3,
+      2,
+      3,
+      3
+     ],
+     "gaps": [
+      59.73,
+      110.21,
+      84.48,
+      63.88,
+      111.35,
+      34.78,
+      14.11,
+      95.59
+     ],
+     "above": 4
+    },
+    "after": {
+     "peak": 0.83812,
+     "node": 2,
+     "root_bend": 21592.652,
+     "node_bend": 20675.712,
+     "nodes": [
+      3,
+      3,
+      2,
+      3,
+      3,
+      2,
+      3,
+      3
+     ],
+     "gaps": [
+      59.73,
+      110.21,
+      84.48,
+      63.88,
+      111.35,
+      34.78,
+      14.11,
+      95.59
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     4,
+     1,
+     7
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 1,
+   "z": 66,
+   "pieces": [
+    [
+     6,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 8
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 5.92,
+      "aim": [
+       219,
+       130,
+       85
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.85,
+      "aim": [
+       150,
+       167,
+       83
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.49,
+      "aim": [
+       124,
+       139,
+       85
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 8.49,
+      "aim": [
+       128,
+       180,
+       84
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.54,
+      "aim": [
+       168,
+       187,
+       84
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.2,
+      "aim": [
+       166,
+       115,
+       81
+      ]
+     },
+     {
+      "lost": 6,
+      "extra": 3,
+      "sight": 9.43,
+      "aim": [
+       76,
+       190,
+       84
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.7,
+      "aim": [
+       202,
+       156,
+       81
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 36,
+      "direct": 36,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 93,
+      "direct": 93,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 94,
+      "direct": 94,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 36,
+      "direct": 36,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 52,
+      "direct": 52,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 2,
+      "b": 8,
+      "reached": true,
+      "steps": 49,
+      "direct": 49,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 28,
+      "direct": 28,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 67,
+      "direct": 67,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 8,
+      "a": 5,
+      "b": 8,
+      "reached": true,
+      "steps": 50,
+      "direct": 50,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 225,
+     "error": 0.0
+    },
+    "complete": false
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 9,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Bench",
+      "Crates",
+      "Bench"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       212,
+       91,
+       74
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       212.0,
+       91.0,
+       75
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       211,
+       126,
+       74
+      ],
+      "look": [
+       0.9084063,
+       0.4180886
+      ],
+      "socket": [
+       220.9925,
+       130.599,
+       75
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       150,
+       158,
+       74
+      ],
+      "look": [
+       -0.0093477,
+       0.9999563
+      ],
+      "socket": [
+       149.8972,
+       168.9995,
+       75
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       120,
+       152,
+       74
+      ],
+      "look": [
+       0.2705781,
+       -0.962698
+      ],
+      "socket": [
+       124.0587,
+       137.5595,
+       75
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       118,
+       178,
+       74
+      ],
+      "look": [
+       0.9864653,
+       0.1639702
+      ],
+      "socket": [
+       129.8376,
+       179.9676,
+       75
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       169,
+       178,
+       74
+      ],
+      "look": [
+       -0.087563,
+       0.996159
+      ],
+      "socket": [
+       168.0368,
+       188.9577,
+       75
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Bench",
+      "name": "长凳",
+      "stand": [
+       157,
+       113,
+       74
+      ],
+      "look": [
+       0.9761966,
+       0.2168873
+      ],
+      "socket": [
+       167.7382,
+       115.3858,
+       75
+      ],
+      "size": [
+       27,
+       11,
+       11
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Crates",
+      "name": "货箱",
+      "stand": [
+       81,
+       180,
+       74
+      ],
+      "look": [
+       -0.4483603,
+       0.8938529
+      ],
+      "socket": [
+       75.1713,
+       191.6201,
+       75
+      ],
+      "size": [
+       21,
+       15,
+       15
+      ]
+     },
+     {
+      "id": 8,
+      "role": "Bench",
+      "name": "长凳",
+      "stand": [
+       194,
+       153,
+       74
+      ],
+      "look": [
+       0.9277663,
+       0.3731617
+      ],
+      "socket": [
+       204.2054,
+       157.1048,
+       75
+      ],
+      "size": [
+       27,
+       11,
+       11
+      ]
+     }
+    ],
+    "score": 31.77455,
+    "terms": {
+     "aisle": 0.5851,
+     "bark": 0.92,
+     "site": 0.0,
+     "entry": 0.013,
+     "graph": 7.2785,
+     "support": 20.1254,
+     "light": 0.0,
+     "prior": 2.8525
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 376.444,
+    "before": {
+     "peak": 0.66986,
+     "node": 0,
+     "root_bend": 34665.018,
+     "node_bend": 34665.018,
+     "nodes": [
+      0,
+      4,
+      0,
+      0,
+      3,
+      0,
+      0,
+      2
+     ],
+     "gaps": [
+      44.76,
+      72.16,
+      94.01,
+      79.59,
+      28.35,
+      81.44,
+      0.0,
+      86.62
+     ],
+     "above": 0
+    },
+    "after": {
+     "peak": 0.5172,
+     "node": 0,
+     "root_bend": 26397.271,
+     "node_bend": 26397.271,
+     "nodes": [
+      0,
+      4,
+      0,
+      0,
+      3,
+      0,
+      0,
+      2
+     ],
+     "gaps": [
+      44.76,
+      72.16,
+      94.01,
+      79.59,
+      28.35,
+      81.44,
+      0.0,
+      86.62
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     2
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 4,
+   "z": 74,
+   "pieces": [
+    [
+     3,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 9
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.4,
+      "aim": [
+       216,
+       126,
+       70
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.05,
+      "aim": [
+       213,
+       170,
+       68
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 8.6,
+      "aim": [
+       158,
+       179,
+       70
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 8.06,
+      "aim": [
+       99,
+       183,
+       69
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.2,
+      "aim": [
+       251,
+       162,
+       70
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.35,
+      "aim": [
+       186,
+       114,
+       67
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.43,
+      "aim": [
+       114,
+       160,
+       70
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.7,
+      "aim": [
+       179,
+       152,
+       66
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 49,
+      "direct": 49,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 51,
+      "direct": 51,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 46,
+      "direct": 46,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 57,
+      "direct": 57,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 54,
+      "direct": 54,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 2,
+      "b": 8,
+      "reached": true,
+      "steps": 28,
+      "direct": 28,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 69,
+      "direct": 69,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 49,
+      "direct": 49,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 8,
+      "a": 5,
+      "b": 8,
+      "reached": true,
+      "steps": 65,
+      "direct": 65,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 234,
+     "error": 0.0
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 10,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Water",
+      "Crates",
+      "Bench"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       239,
+       95,
+       59
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       239.0,
+       95.0,
+       60
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       224,
+       129,
+       59
+      ],
+      "look": [
+       -0.9367379,
+       -0.3500316
+      ],
+      "socket": [
+       213.6959,
+       125.1497,
+       60
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       207,
+       163,
+       59
+      ],
+      "look": [
+       0.6875823,
+       0.7261064
+      ],
+      "socket": [
+       214.5634,
+       170.9872,
+       60
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       154,
+       167,
+       59
+      ],
+      "look": [
+       0.2905406,
+       0.9568627
+      ],
+      "socket": [
+       158.3581,
+       181.3529,
+       60
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       107,
+       189,
+       59
+      ],
+      "look": [
+       -0.8264735,
+       -0.5629756
+      ],
+      "socket": [
+       97.0823,
+       182.2443,
+       60
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       243,
+       156,
+       59
+      ],
+      "look": [
+       0.8046348,
+       0.59377
+      ],
+      "socket": [
+       251.851,
+       162.5315,
+       60
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Water",
+      "name": "水槽",
+      "stand": [
+       191,
+       125,
+       59
+      ],
+      "look": [
+       -0.3826442,
+       -0.9238958
+      ],
+      "socket": [
+       185.643,
+       112.0655,
+       60
+      ],
+      "size": [
+       21,
+       17,
+       10
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Crates",
+      "name": "货箱",
+      "stand": [
+       121,
+       151,
+       59
+      ],
+      "look": [
+       -0.5675556,
+       0.8233351
+      ],
+      "socket": [
+       113.6218,
+       161.7034,
+       60
+      ],
+      "size": [
+       21,
+       15,
+       15
+      ]
+     },
+     {
+      "id": 8,
+      "role": "Bench",
+      "name": "长凳",
+      "stand": [
+       182,
+       160,
+       59
+      ],
+      "look": [
+       -0.3556347,
+       -0.934625
+      ],
+      "socket": [
+       178.088,
+       149.7191,
+       60
+      ],
+      "size": [
+       27,
+       11,
+       11
+      ]
+     }
+    ],
+    "score": 43.98989,
+    "terms": {
+     "aisle": 4.163,
+     "bark": 0.6871,
+     "site": 0.0,
+     "entry": 3.7554,
+     "graph": 21.1103,
+     "support": 13.8236,
+     "light": 0.3394,
+     "prior": 0.1111
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 353.897,
+    "before": {
+     "peak": 0.64783,
+     "node": 0,
+     "root_bend": 27219.179,
+     "node_bend": 27219.179,
+     "nodes": [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2
+     ],
+     "gaps": [
+      48.68,
+      63.16,
+      93.58,
+      55.6,
+      70.92,
+      86.72,
+      15.24,
+      21.42
+     ],
+     "above": 0
+    },
+    "after": {
+     "peak": 0.54529,
+     "node": 0,
+     "root_bend": 22578.493,
+     "node_bend": 22578.493,
+     "nodes": [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2
+     ],
+     "gaps": [
+      48.68,
+      63.16,
+      93.58,
+      55.6,
+      70.92,
+      86.72,
+      15.24,
+      21.42
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     2
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 3,
+   "z": 59,
+   "pieces": [
+    [
+     15,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 10
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 6.16,
+      "aim": [
+       266,
+       175,
+       86
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.9,
+      "aim": [
+       255,
+       244,
+       84
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.9,
+      "aim": [
+       285,
+       206,
+       86
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.87,
+      "aim": [
+       296,
+       249,
+       86
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.7,
+      "aim": [
+       277,
+       112,
+       85
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.2,
+      "aim": [
+       212,
+       182,
+       82
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.2,
+      "aim": [
+       259,
+       278,
+       86
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 56,
+      "direct": 56,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 65,
+      "direct": 65,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 74,
+      "direct": 74,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 53,
+      "direct": 53,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 84,
+      "direct": 84,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 42,
+      "direct": 42,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 81,
+      "direct": 81,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 256,
+     "error": 0.0
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 11,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Bench",
+      "Shelf"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      26.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       237,
+       137,
+       75
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       237.0,
+       137.0,
+       76
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       257,
+       173,
+       75
+      ],
+      "look": [
+       0.9779769,
+       0.2087133
+      ],
+      "socket": [
+       267.7577,
+       175.2958,
+       76
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       254,
+       235,
+       75
+      ],
+      "look": [
+       0.0939509,
+       0.9955768
+      ],
+      "socket": [
+       255.0335,
+       245.9513,
+       76
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       290,
+       218,
+       75
+      ],
+      "look": [
+       -0.3973488,
+       -0.9176677
+      ],
+      "socket": [
+       284.0398,
+       204.235,
+       76
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       305,
+       245,
+       75
+      ],
+      "look": [
+       -0.8813528,
+       0.4724588
+      ],
+      "socket": [
+       294.4238,
+       250.6695,
+       76
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       279,
+       121,
+       75
+      ],
+      "look": [
+       -0.1817989,
+       -0.9833357
+      ],
+      "socket": [
+       277.0002,
+       110.1833,
+       76
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Bench",
+      "name": "长凳",
+      "stand": [
+       221,
+       184,
+       75
+      ],
+      "look": [
+       -0.9669539,
+       -0.2549513
+      ],
+      "socket": [
+       210.3635,
+       181.1955,
+       76
+      ],
+      "size": [
+       27,
+       11,
+       11
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Shelf",
+      "name": "货柜",
+      "stand": [
+       269,
+       278,
+       75
+      ],
+      "look": [
+       -0.9984152,
+       0.0562772
+      ],
+      "socket": [
+       258.0174,
+       278.619,
+       76
+      ],
+      "size": [
+       27,
+       11,
+       24
+      ]
+     }
+    ],
+    "score": 33.65346,
+    "terms": {
+     "aisle": 2.5215,
+     "bark": 0.1601,
+     "site": 0.0,
+     "entry": 5.5049,
+     "graph": 1.5315,
+     "support": 23.7641,
+     "light": 0.0,
+     "prior": 0.1714
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 386.628,
+    "before": {
+     "peak": 0.82903,
+     "node": 3,
+     "root_bend": 39290.381,
+     "node_bend": 39335.348,
+     "nodes": [
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4
+     ],
+     "gaps": [
+      74.02,
+      42.89,
+      136.56,
+      78.69,
+      83.46,
+      27.95,
+      20.99,
+      98.96
+     ],
+     "above": 0
+    },
+    "after": {
+     "peak": 0.61501,
+     "node": 3,
+     "root_bend": 28221.727,
+     "node_bend": 28422.315,
+     "nodes": [
+      4,
+      3,
+      4,
+      4,
+      3,
+      4,
+      4,
+      4
+     ],
+     "gaps": [
+      74.02,
+      42.89,
+      136.56,
+      78.69,
+      83.46,
+      27.95,
+      20.99,
+      98.96
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     2,
+     7
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 0,
+   "z": 75,
+   "pieces": [
+    [
+     7,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 11
+  },
+  {
+   "audit": {
+    "nodes": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "seats": [
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 5.92,
+      "aim": [
+       232,
+       145,
+       96
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.49,
+      "aim": [
+       294,
+       165,
+       94
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.64,
+      "aim": [
+       304,
+       238,
+       96
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.43,
+      "aim": [
+       291,
+       210,
+       96
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.43,
+      "aim": [
+       284,
+       123,
+       95
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 7.81,
+      "aim": [
+       252,
+       187,
+       93
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 10.2,
+      "aim": [
+       336,
+       167,
+       96
+      ]
+     },
+     {
+      "lost": 0,
+      "extra": 0,
+      "sight": 9.43,
+      "aim": [
+       261,
+       239,
+       96
+      ]
+     }
+    ],
+    "edges": [
+     {
+      "edge": 0,
+      "a": 0,
+      "b": 1,
+      "reached": true,
+      "steps": 40,
+      "direct": 40,
+      "preferred": 35.0,
+      "extra": 0
+     },
+     {
+      "edge": 1,
+      "a": 1,
+      "b": 2,
+      "reached": true,
+      "steps": 83,
+      "direct": 83,
+      "preferred": 54.0,
+      "extra": 0
+     },
+     {
+      "edge": 2,
+      "a": 1,
+      "b": 5,
+      "reached": true,
+      "steps": 66,
+      "direct": 66,
+      "preferred": 44.0,
+      "extra": 0
+     },
+     {
+      "edge": 3,
+      "a": 2,
+      "b": 3,
+      "reached": true,
+      "steps": 85,
+      "direct": 85,
+      "preferred": 32.0,
+      "extra": 0
+     },
+     {
+      "edge": 4,
+      "a": 2,
+      "b": 6,
+      "reached": true,
+      "steps": 53,
+      "direct": 53,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 5,
+      "a": 3,
+      "b": 4,
+      "reached": true,
+      "steps": 38,
+      "direct": 38,
+      "preferred": 26.0,
+      "extra": 0
+     },
+     {
+      "edge": 6,
+      "a": 3,
+      "b": 7,
+      "reached": true,
+      "steps": 88,
+      "direct": 88,
+      "preferred": 42.0,
+      "extra": 0
+     },
+     {
+      "edge": 7,
+      "a": 6,
+      "b": 8,
+      "reached": true,
+      "steps": 49,
+      "direct": 49,
+      "preferred": 42.0,
+      "extra": 0
+     }
+    ],
+    "street": {
+     "reached": true,
+     "steps": 228,
+     "error": 0.0
+    },
+    "complete": true
+   },
+   "work": {
+    "graph": {
+     "source": "smith",
+     "seed": 12,
+     "nodes": [
+      "Entrance",
+      "Counter",
+      "Anvil",
+      "Furnace",
+      "Bellows",
+      "Showcase",
+      "Water",
+      "Shelf",
+      "Crates"
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "rest": [
+      35.0,
+      54.0,
+      44.0,
+      32.0,
+      42.0,
+      26.0,
+      42.0,
+      42.0
+     ]
+    },
+    "anchors": [
+     {
+      "id": 0,
+      "role": "Entrance",
+      "name": "入口",
+      "stand": [
+       243,
+       104,
+       85
+      ],
+      "look": [
+       -0.0,
+       -1.0
+      ],
+      "socket": [
+       243.0,
+       104.0,
+       86
+      ],
+      "size": [
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "id": 1,
+      "role": "Counter",
+      "name": "前台",
+      "stand": [
+       239,
+       140,
+       85
+      ],
+      "look": [
+       -0.8082828,
+       0.5887944
+      ],
+      "socket": [
+       230.1089,
+       146.4767,
+       86
+      ],
+      "size": [
+       29,
+       11,
+       16
+      ]
+     },
+     {
+      "id": 2,
+      "role": "Anvil",
+      "name": "铁砧",
+      "stand": [
+       289,
+       173,
+       85
+      ],
+      "look": [
+       0.5342509,
+       -0.8453259
+      ],
+      "socket": [
+       294.8768,
+       163.7014,
+       86
+      ],
+      "size": [
+       17,
+       11,
+       12
+      ]
+     },
+     {
+      "id": 3,
+      "role": "Furnace",
+      "name": "锻炉",
+      "stand": [
+       315,
+       232,
+       85
+      ],
+      "look": [
+       -0.8691501,
+       0.4945483
+      ],
+      "socket": [
+       301.9627,
+       239.4182,
+       86
+      ],
+      "size": [
+       27,
+       19,
+       30
+      ]
+     },
+     {
+      "id": 4,
+      "role": "Bellows",
+      "name": "鼓风机",
+      "stand": [
+       301,
+       208,
+       85
+      ],
+      "look": [
+       -0.9590514,
+       0.2832322
+      ],
+      "socket": [
+       289.4914,
+       211.3988,
+       86
+      ],
+      "size": [
+       21,
+       13,
+       16
+      ]
+     },
+     {
+      "id": 5,
+      "role": "Showcase",
+      "name": "陈列架",
+      "stand": [
+       280,
+       115,
+       85
+      ],
+      "look": [
+       0.4954188,
+       0.8686543
+      ],
+      "socket": [
+       285.4496,
+       124.5552,
+       86
+      ],
+      "size": [
+       25,
+       11,
+       19
+      ]
+     },
+     {
+      "id": 6,
+      "role": "Water",
+      "name": "水槽",
+      "stand": [
+       259,
+       196,
+       85
+      ],
+      "look": [
+       -0.6194599,
+       -0.7850283
+      ],
+      "socket": [
+       250.3276,
+       185.0096,
+       86
+      ],
+      "size": [
+       21,
+       17,
+       10
+      ]
+     },
+     {
+      "id": 7,
+      "role": "Shelf",
+      "name": "货柜",
+      "stand": [
+       344,
+       173,
+       85
+      ],
+      "look": [
+       -0.8750215,
+       -0.4840841
+      ],
+      "socket": [
+       334.3748,
+       167.6751,
+       86
+      ],
+      "size": [
+       27,
+       11,
+       24
+      ]
+     },
+     {
+      "id": 8,
+      "role": "Crates",
+      "name": "货箱",
+      "stand": [
+       251,
+       237,
+       85
+      ],
+      "look": [
+       0.9891602,
+       0.1468404
+      ],
+      "socket": [
+       263.8591,
+       238.9089,
+       86
+      ],
+      "size": [
+       21,
+       15,
+       15
+      ]
+     }
+    ],
+    "score": 33.61814,
+    "terms": {
+     "aisle": 0.0,
+     "bark": 0.0035,
+     "site": 0.0,
+     "entry": 0.243,
+     "graph": 8.7835,
+     "support": 23.1697,
+     "light": 0.0,
+     "prior": 1.4184
+    },
+    "rejected": []
+   },
+   "gravity": {
+    "weight": 367.325,
+    "before": {
+     "peak": 1.53584,
+     "node": 5,
+     "root_bend": 36469.792,
+     "node_bend": 37637.489,
+     "nodes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "gaps": [
+      67.68,
+      86.92,
+      69.51,
+      113.65,
+      125.48,
+      33.86,
+      33.69,
+      98.34
+     ],
+     "above": 5
+    },
+    "after": {
+     "peak": 0.84296,
+     "node": 5,
+     "root_bend": 19326.656,
+     "node_bend": 19882.832,
+     "nodes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "gaps": [
+      67.68,
+      86.92,
+      69.51,
+      113.65,
+      125.48,
+      33.86,
+      33.69,
+      98.34
+     ],
+     "above": 0
+    },
+    "added_piers": [
+     4,
+     3,
+     7
+    ],
+    "max_growth": 1.0
+   },
+   "habit": 4,
+   "z": 85,
+   "pieces": [
+    [
+     11,
+     3
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "margin": 0,
+   "seed": 12
+  }
+ ]
+}
