@@ -39,6 +39,8 @@ h2{font-size:19px;font-weight:600}
 .flow{font-size:14px;margin-bottom:8px;min-height:1.7em}
 .small{color:var(--ash);font-size:13px}
 .actions{display:flex;gap:17px;margin-top:10px;font-size:14px}
+.actions button{border:none;border-radius:0;padding:0;text-decoration:underline;text-underline-offset:4px}
+.actions button:hover{color:var(--gold);background:transparent}
 .actions a:first-child{font-weight:600}
 #note{border-top:1px solid var(--line);margin-top:24px;padding:18px 0;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
 #note b{color:var(--gold)}#note span{max-width:76em;flex:1 1 330px}
@@ -66,6 +68,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--ash)}
 </main>
 <footer><span>144 个体素场景　·　3 种规划方法　·　6 组种子</span><span>图中步数按 8 × 8 × 14 体素的角色计算。货梯仅演示运动。</span></footer>
 <script src="out/index.js"></script>
+<script src="compact.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 const modes={
@@ -133,10 +136,11 @@ function refresh(){
   distances.push(route.steps);
   const sign=r.places[route.src].pod===r.places[route.dst].pod?"同室":"跨房间";
   const caption=r.layout.pods.map(q=>q.tasks.map(t=>names[t]).join("、")).join("　/　");
-  a.innerHTML='<a class="art" href="'+url+'"><img src="preview/'+r.id+(plan?'-plan':'')+'.png" alt="'+title+'"></a>'+
+  a.innerHTML='<a class="art" href="'+url+'"><img src="preview/'+r.id+(plan?'-plan':'')+'.webp" alt="'+title+'"></a>'+
    '<div class="head"><h2>'+title+'</h2><span class="metric">'+r.layout.pods.length+' 间 · '+r.routes.length+' 段连接</span></div>'+
    '<div class="flow">'+names[route.src]+' → '+names[route.dst]+'　'+route.steps+' 步 · '+sign+'</div>'+
-   '<div class="small">'+caption+'</div><div class="actions"><a href="'+url+'">旋转与剖切 ↗</a><a href="out/'+r.id+'.vox" download>VOX ↓</a><a href="out/'+r.id+'.json">布局数据</a></div>';
+   '<div class="small">'+caption+'</div><div class="actions"><a href="'+url+'">旋转与剖切 ↗</a><button type="button" title="在浏览器中生成原始 VOX 文件" aria-live="polite">VOX ↓</button><a href="out/'+r.id+'.json">布局数据</a></div>';
+  Sylva.bind(a.querySelector('button'),r.id);
   $("cards").append(a)
  }
  let title="观察点",txt="";

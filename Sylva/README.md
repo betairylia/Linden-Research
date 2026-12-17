@@ -56,7 +56,7 @@
 
 ## 复跑
 
-在 Sylva 目录运行。已用 Windows、Python 3.13 和 Rust 2021 edition 工具链。完整输出约 1.3 GB。仓库只跟踪源码、原始美术、结果表和精选图。out、preview、build 为生成目录。完整压缩包内含所有 out 和 preview 文件。
+在 Sylva 目录运行。已用 Windows、Python 3.13 和 Rust 2021 edition 工具链。完整输出约 1.3 GB。网页分发版保存了 144 个压缩后的场景及预览。点击 VOX 时会在本机还原原始文件，全部 144 个下载结果都做过逐字节核对。为保留分发版，请在副本里重跑实验，完成后运行 `python compact.py . ../Sylva-web` 生成新的网页数据。
 
 ```powershell
 python -m pip install -r requirements.txt

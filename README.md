@@ -1,5 +1,7 @@
 # Linden　夜钟节
 
+[阅读图文报告](https://betairylia.github.io/Linden-Research/Linden/Report.html)　·　[试着移动货物](https://betairylia.github.io/Linden-Research/Linden/Freight.html)　·　[浏览 144 座工坊](https://betairylia.github.io/Linden-Research/Sylva/)
+
 一片树冠能托住多大的市集？从一份给铁匠的订单开始，沿着地板、屋檐和树枝，试着让整座城市从玩家要做的事里长出来。
 
 [图文研究报告](Linden/README.md)　·　[夜钟节的街道](Linden/notes/city.md)　·　[把树冠长成字](Linden/notes/condition.md)　·　[重物与支点](Linden/notes/constellation.md)　·　[最初的三种规划法](Sylva/README.md)
