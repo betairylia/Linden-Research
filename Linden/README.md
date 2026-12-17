@@ -1,12 +1,14 @@
 # Linden · 让树、房子和玩法一起长出来
 
-[打开离线图文报告](Report.html) · [50 秒有声短片《解缆》](plates/harbor/cast-off.mp4) · [试着移动重物](Freight.html) · [看 84 个同光白模](plates/lineup.jpg)
+[走进夜钟节](Nightfall.html) · [50 秒有声短片《解缆》](plates/harbor/cast-off.mp4) · [试着移动重物](Freight.html) · [看 84 个同光白模](plates/lineup.jpg)
 
 ![夜钟节，002 号六岛树冠城](plates/city/promenade/002/0.jpg)
 
 **我会把“房间”从输入里拿掉，保留“谁要去哪里、什么必须连上、哪里一定要空着、重量最后落到哪里”。** 楼的形状让这些关系和场地一起决定。树、花、岩石和建筑各自有长得像自己的习性。它们互相打听的事情却很相似，所以能一起改。
 
-图里那朵红花是温室，发光的星仪下面有书桌，磨坊下面有铁砧，最右边的钟塔是最后一站。玩家从船埠出发，跑完三份委托再去敲钟。六座城共 87 个街区、102 座桥、541 个交互站位。把树、岩层、水和所有家具都画进去以后，从船埠仍能走到全部指定位置。这里完成了几何、任务顺序与路径验证。取物和敲钟还没有做成可操作的 Unity 任务。
+图里那朵红花是温室，发光的星仪下面有书桌，磨坊下面有铁砧，最右边的钟塔是最后一站。玩家从船埠出发，跑完三份委托再去敲钟。六座城共 87 个街区、102 座桥、541 个工位。把树、岩层、水和所有家具都画进去以后，从船埠仍能走到全部指定位置。
+
+**现在可以自己进去走了。** 六座城里共 93 个位置有互动。按 E 接委托，WASD 行走，M 点地图，G 自动带路。你在铸坊敲的节奏、书楼选的曲子、途中收集的票印都会改变最后的钟声。[打开第一人称演示](Nightfall.html) · [操作和重建说明](stroll/README.md) · [第一轮 Sylva 的 144 份样本](../Sylva/index.html)
 
 ## 先看三个我最想给你看的地方
 
@@ -95,4 +97,4 @@
 - 海岸与交通　[海崖](notes/shore.md) · [海蚀洞](notes/reef.md) · [飞艇](notes/flight.md) · [跳板](notes/boarding.md) · [树冠港](notes/harbor.md) · [风与货物](notes/strain.md)
 - 城市　[路网](notes/city.md) · [承重](notes/constellation.md) · [地标与树冠](notes/lagoon.md)
 
-本目录是独立的研究工程。Python 依赖在 [requirements.txt](requirements.txt)，原生绘制和搜索需要 Rust，编码需 FFmpeg。各篇附原始数据或代码入口。运行 `python -m unittest discover -s tests` 验证几何、寻路、刚体与结构求解。大场景使用 `build/` 中按需生成的临时体积，网页读成品图片和短片。
+本目录是独立的研究工程。Python 依赖在 [requirements.txt](requirements.txt)，原生绘制和搜索需要 Rust，短片编码需 FFmpeg。各篇附原始数据或代码入口。运行 `python -m unittest discover -s tests` 验证几何、寻路、刚体与结构求解。大场景使用 `build/` 中按需生成的临时体积。可在安装 Pandoc 后运行 `python -m studies.report`，把这些 Markdown 重新排成 [离线图文报告](Report.html)。

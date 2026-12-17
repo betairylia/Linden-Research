@@ -58,7 +58,7 @@ def chapter(name):
 def gallery():
     return """<figure id="album"><img id="town" alt="树冠城全景" src="plates/city/promenade/002/0.jpg">
     <figcaption><div class="switch" id="seeds"></div><div class="switch" id="angles"></div></figcaption>
-    <div id="info"></div></figure>"""
+    <div class="enter"><div id="info"></div><a id="play" target="_blank" rel="noopener" href="Nightfall.html">走进这座城　→</a></div></figure>"""
 
 
 def build():

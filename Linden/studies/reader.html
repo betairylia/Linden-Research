@@ -24,6 +24,9 @@ dialog img{cursor:zoom-out;max-height:98vh;max-width:98vw}dialog img.full{max-wi
 dialog button{position:fixed;right:16px;top:16px;background:white}footer{margin:70px auto 120px;width:min(92%,800px)}footer a{max-width:46%}
 @media(max-width:710px){:root{font-size:16px}nav a{font-size:15px;letter-spacing:2px}button,select,#seeds button{padding:5px 8px;font-size:13px}
 .switch{gap:4px}td,th{min-width:90px;padding:8px}td:nth-last-child(1):not([style]){min-width:180px}h2{font-size:1.36em}ul,ol{padding-left:24px}}
+.enter{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#play{padding:6px 17px;background:var(--pine);color:#fff6dc;border-radius:7px;text-decoration:none;font-size:15px}
+#play:hover{background:#87502a}
 </style>
 <header><nav><a href="#home">LINDEN</a><select aria-label="章节">@OPTIONS@</select></nav></header>
 <main></main><footer></footer>
@@ -35,6 +38,7 @@ let seed=0,angle=0;
 function show(index){
  const [id,[islands,blocks,ways,stands,steps]]=list[index];
  q("#town").src="plates/city/promenade/"+id+"/"+angle+".jpg";
+ q("#play").href="Nightfall.html?seed="+id;
  q("#info").textContent=id+"　"+islands+" 座岛 · "+blocks+" 个街区 · "+ways+" 座桥 · "+stands+" 个操作站位 · 五站最短 "+steps.toLocaleString()+" 步";
  for (const [group,n] of [["seeds",index],["angles",angle]]) [...q("#"+group).children].forEach((b,i)=>b.setAttribute("aria-pressed",i===n));
 }

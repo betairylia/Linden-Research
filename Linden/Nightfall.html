@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#163f3b">
+<title>夜钟节 · Linden</title>
+<link rel="stylesheet" href="stroll/play.css">
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <symbol id="bell" viewBox="0 0 40 40"><path d="M5 30c10-7 0-23 15-23s5 16 15 23zM11 24h18M20 3v4M16 34q4 7 8 0M8 5C7 12 2 10 2 10s0-7 6-5m24 0q0 6 6 5-1-7-6-5Z"/><path d="m20 12 1.6 4 3.4 1-3.4 1.2L20 22l-1.6-3.8L15 17l3.4-1Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h20m-7-6 7 6-7 6"/></symbol>
+  <symbol id="hammer" viewBox="0 0 24 24"><path d="m4 3 9 1 7 6-4 4L6 7Zm6 8-8 9 3 2 8-9m5 6h4m-2-2v4"/></symbol>
+  <symbol id="score" viewBox="0 0 24 24"><path d="M9 17V6l11-3v11M9 10l11-3"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="15" rx="3" ry="2.5"/></symbol>
+  <symbol id="flower" viewBox="0 0 24 24"><path d="M12 6C10-2 2 4 7 9c-9-3-8 8 0 6-5 7 5 10 5 3 4 8 11 0 5-3 9 1 8-9 0-6 6-7-4-10-5-3Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 16 2-6 6-2-2 6Zm2-6 4 4"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zm13-2q5 5 0 10m3-13q8 8 0 16"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M3 21 15 9M6 18Q-3 3 21 3q0 21-15 15Z"/></symbol>
+  <symbol id="day" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+  <symbol id="gear" viewBox="0 0 24 24"><path d="M2 6h3m4 0h13M2 18h13m4 0h3"/><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="18" r="2.5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ </defs>
+</svg>
+<canvas id="scene" tabindex="0" aria-label="第一人称树冠城"></canvas>
+<div id="play" hidden>
+  <div id="task" class="glass">
+    <div class="minihead"><span id="where"></span><i></i><span id="stamps"></span></div>
+    <b id="objective"></b><div id="hint"></div>
+    <div id="inventory"><span><svg><use href="#hammer"/></svg>音锤</span><span><svg><use href="#score"/></svg>乐谱</span><span><svg><use href="#flower"/></svg>月见花</span></div>
+  </div>
+  <div id="corner"><button id="mapButton" title="打开地图 M"><canvas id="radar"></canvas><small>地图　M</small></button>
+    <div id="tools" class="glass">
+      <button id="dayButton" title="昼夜 N" aria-label="昼夜"><svg><use href="#day"/></svg></button>
+      <button id="volume" title="声音 B" aria-label="声音"><svg><use href="#sound"/></svg></button>
+      <button id="menuButton" title="菜单 Esc" aria-label="菜单"><svg><use href="#gear"/></svg></button>
+    </div>
+  </div>
+  <div id="aim"></div>
+  <div id="destination" class="glass"><span id="bearing">↑</span><span id="goal"></span><small id="away"></small></div>
+  <div id="actionArea"><button id="interact" hidden><kbd>E</kbd><span></span></button></div>
+  <div id="notice" class="glass" hidden role="status"><strong></strong><p></p></div>
+  <div id="keys" class="glass"><span><kbd>WASD</kbd>行走</span><span><kbd>Shift</kbd>快跑</span><button id="look">单击画面环顾</button><button id="follow"><kbd>G</kbd><span>自动带路</span></button><button id="vista"><kbd>V</kbd>俯瞰</button><button id="more"><kbd>Esc</kbd>菜单</button></div>
+  <div id="touch" hidden><div id="stick"><span></span></div><button id="run" class="glass">快跑</button></div>
+  <div id="reticle" hidden>拖动环顾　·　滚轮调远近　·　V 回到街面</div>
+  <div id="errorChip" hidden></div>
+</div>
+<div id="cover" class="layer">
+  <img id="islands" src="plates/city/promenade/002/0.jpg" alt="六岛树冠城">
+  <div class="veil"></div>
+  <div id="logo"><svg><use href="#bell"/></svg>LINDEN <i></i> 旅人手记</div>
+  <article>
+    <div class="overline">树 冠 城　 /　第一人称漫游</div>
+    <h1>夜钟节</h1>
+    <p>海雾升起，末班船还没回来。<br>穿过树梢的街市，替它敲响引路的钟。</p>
+    <div class="seedhead">选一座城 <span id="progress"></span></div><div id="seeds"></div>
+    <p id="about"></p>
+    <button class="primary" id="embark"><span>走进树冠城</span><svg><use href="#arrow"/></svg></button>
+    <div id="loading" hidden><div></div></div><p id="message" role="status"></p>
+  </article>
+  <footer><span>WASD 行走　·　鼠标环顾　·　E 互动　·　G 自动带路</span><button id="coverSound"><svg><use href="#sound"/></svg><span>声音开</span></button></footer>
+</div>
+<div id="menu" class="layer shade" hidden>
+  <article class="paper">
+    <div class="minihead"><span id="chapter"></span><i></i><button id="leaveMenu" aria-label="继续"><svg><use href="#close"/></svg></button></div>
+    <h2>夜钟节</h2><p id="summary"></p>
+    <div class="sheetkeys">
+    <span><kbd>WASD</kbd>行走　<kbd>Shift</kbd>快跑</span><span><kbd>E</kbd>互动　<kbd>G</kbd>自动带路</span>
+    <span><kbd>↑↓←→</kbd>环顾　或拖动鼠标</span><span><kbd>V</kbd>俯瞰　<kbd>H</kbd>隐藏界面</span>
+    <span><kbd>M</kbd>地图　<kbd>T</kbd>引路灯</span><span><kbd>N</kbd>昼夜　<kbd>B</kbd>声音　<kbd>F</kbd>全屏</span>
+    </div>
+    <div class="settings"><button id="clockMode"></button><button id="music"></button><button id="trail"></button><button id="quality"></button><button id="full">全屏</button><button id="photo">俯瞰全城</button></div>
+    <button id="resume" class="primary">继续漫游 <svg><use href="#arrow"/></svg></button>
+    <div class="buttons"><button id="selectSeed">换一座城</button><button id="dock">回到船埠</button><button id="restart">重新开始</button></div>
+    <small id="autosave"></small>
+  </article>
+</div>
+<div id="map" class="layer shade" hidden>
+  <section>
+    <div id="atlas"><canvas id="chart"></canvas></div>
+    <aside class="paper">
+      <div class="minihead"><span>旅人的船票</span><i></i><button id="closeMap" aria-label="关闭地图"><svg><use href="#close"/></svg></button></div>
+      <h2 id="mapTitle"></h2><p id="mapHint"></p>
+      <div id="stations"></div>
+      <div id="pinInfo"></div>
+      <button class="primary" id="guideTo">带我走过去 <svg><use href="#arrow"/></svg></button>
+      <div class="buttons"><button id="backMap">自己走</button><button id="autoGoal">跟随委托</button></div>
+    </aside>
+  </section>
+</div>
+<script src="stroll/feet.js"></script>
+<script src="stroll/chart.js"></script>
+<script src="stroll/festival.js"></script>
+<script src="stroll/guide.js"></script>
+<script src="stroll/lens.js"></script>
+<script src="stroll/world.js"></script>
+<script src="stroll/play.js"></script>
+</body></html>
