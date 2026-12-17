@@ -177,7 +177,7 @@
     noticeUntil=time+seconds;
   }
   function sync(){
-    const st=game.status();
+    const st=game.status(currentPin);
     $("where").textContent=selected()[1]+"　"+id3(seed);
     $("stamps").textContent="票印 "+st.extra+" / "+progress();
     $("objective").textContent=st.title;
@@ -406,7 +406,7 @@
       $("away").textContent=Math.max(0,path.length-1).toLocaleString()+" 步";
     }
     radar.draw(chartState());
-    if(game.status().hint!==$("hint").textContent)sync();
+    if(game.status(currentPin).hint!==$("hint").textContent)sync();
   }
   let drawn=0,lastHud=0;
   function frame(now){

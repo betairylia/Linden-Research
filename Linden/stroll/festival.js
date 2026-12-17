@@ -103,9 +103,17 @@
       return kind === "Hothouse" && !state.dew ? at.Water : at[kind];
     }
 
-    function status() {
-      const next = goal();
+    function status(pin = null) {
+      const next = pin || goal();
       const { intro, complete, stamps, taps, reading } = state;
+      // A visit on the map can be a detour. Keep the underlying quest intact.
+      if (pin && (!pin.main || pin.done || (!intro && pin !== at.Landing) ||
+          (pin === at.Belfry && count() < 3))) {
+        return {
+          title: "地图 · " + pin.name, hint: "走近后按 E " + pin.title + "。按 M 可跟随委托。",
+          intro, count: count(), complete, extra: stamps.length,
+        };
+      }
       const [title, hint] = {
         Landing: ["末班船的委托", "到船埠票台按 E，领取三张委托。"],
         Mint: ["铸坊 · 打制音锤", taps ? "按 E 再敲" + (3 - taps) + "次，夜钟会记住你的节奏。" :

@@ -42,6 +42,15 @@ function test(marks, order, song) {
   assert.equal(game.status().intro, true);
   const firstDistrict = marks.graph.nodes[marks.graph.best.route[1]];
   assert.equal(game.goal().district, firstDistrict);
+  // Choosing a different destination must update the HUD without changing the quest.
+  const recommended = game.goal();
+  assert.match(game.status(get("Scriptorium")).title, /书楼/);
+  assert.match(game.status(get("Mint")).title, /铸坊/);
+  assert.match(game.status(get("Water")).hint, /取露/);
+  assert.match(game.status(get("Belfry")).hint, /查看钟座/);
+  const stall = game.targets.find(t => !t.main);
+  assert.ok(game.status(stall).hint.includes(stall.title));
+  assert.equal(game.goal(), recommended);
   play("Belfry", false);
   for (const [i, kind] of order.entries()) {
     if (kind === "Mint") {
@@ -75,6 +84,8 @@ function test(marks, order, song) {
   assert.equal(play("Belfry").finale, true);
   assert.equal(game.goal(), null);
   assert.equal(game.status().complete, true);
+  assert.match(game.status(get("Mint")).hint, /试敲音锤/);
+  assert.match(game.status(get("Belfry")).hint, /重奏夜钟/);
   const side = game.targets.filter(t => !t.main);
   for (const [i, target] of side.entries()) {
     game.use(target);
